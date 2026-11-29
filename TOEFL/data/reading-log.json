@@ -5229,5 +5229,43 @@
   "method_version": 1,
   "source": "截图 2026-11-28 16:44",
   "note": "2021 套 Passage 4 的 4-3（Passage 4 最后一段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 11-28（16:44 发来）。截图录入问题，T 里还原：Contnental 补成 Continental；fleet. which 改成 fleet, which；woolens producers. the British 改成逗号；protective tariffs or imported silk 的 or 还原成 on；reduced trade tariffs. with those states 的句号去掉；liberalism-that is 补成破折号。词性标注把 woolens 标成专名没统计，手动 +1 词 +1 生词（woolen 在 4-1 高亮过，这次又高亮，按生词计）。按每个 token 计生词：tariffs 2 个（protective tariffs 高亮，reduced trade tariffs 没高亮但同词按生词计）。Bowing（bow to pressure 屈服于）、operations（in operations of 运转、运作）按熟词僻义。高亮了但按已会处理（基础词、短语，没计入）：Agreements、rarely、in operations of 里的 in 和 of。prescribed（规定、主张）我按生词计；prevailing、liberalism、intervention 也按生词计。"
+ },
+ {
+  "date": "2026-11-29",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "5-1",
+  "title": "Characteristics of Sixteenth-Century European Towns",
+  "kind": "日常",
+  "topic": "历史/城市",
+  "tokens": 28,
+  "unknown": 4,
+  "polysemy": 0,
+  "rate": 14.3,
+  "unclear_rate": 14.3,
+  "content_types": 26,
+  "unknown_types": 4,
+  "polysemy_types": 0,
+  "high": 100.0,
+  "mid": 60.0,
+  "low": 0.0,
+  "band_types": {
+   "high": 19,
+   "mid": 5,
+   "low": 2
+  },
+  "words": "criterion, distinction, distinguish, fortification",
+  "poly_words": "",
+  "unknown_lemmas": [
+   "criterion",
+   "distinction",
+   "distinguish",
+   "fortification"
+  ],
+  "poly_lemmas": [],
+  "text": "Size, legal status, or presence of fortifications (walls or other defensive barriers) might seem natural criteria in defining the distinction between town and village in sixteenth-century Europe. Ultimately, however, it was none of these, but rather \"urban\" functions that distinguished even the smallest towns from villages.",
+  "method_version": 1,
+  "source": "截图 2026-11-29 22:28",
+  "note": "2021 套 Passage 5 的 5-1。她没写意思，生词是我按词义判断。学习日 11-29（22:29 发来）。标题在截图里被工具栏挡住一部分，只看到 …racteristics of … European Towns，我按正文（sixteenth-century Europe）推测是 Characteristics of Sixteenth-Century European Towns，请她对照原文确认。截图里 sixteenth-century- Europe 多了一个连字符，T 里去掉。高亮了但按已会处理（基础词或短语，没计入）：legal status、presence of、rather、urban、even。distinction 和 distinguished 是不同词条，都高亮了，按生词计。5-2 的开头出现在截图下半部分，被键盘和工具栏挡住，只看到一小段，没算，等她发完整截图再记。"
  }
 ]
