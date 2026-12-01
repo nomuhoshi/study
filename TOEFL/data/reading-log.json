@@ -5331,5 +5331,51 @@
   "method_version": 1,
   "source": "截图 2026-11-30 21:55",
   "note": "2021 套 Passage 5 的 5-2（Five economic functions…）。她没写意思，生词/熟词僻义是我按词义判断。学习日 11-30（21:55 发来）。她在截图里把这一段标成 5-2，所以我才发现之前把 Some villages… 误记成 5-2，已合并进 5-1（见 5-1 的合并说明）。截图录入问题，T 里还原：processionals 改成 professionals（lawyers or schoolteachers 在举例）；reinforced. by 的句号去掉；schoolteachers. and of 的句号改成逗号；societies.By 补空格；no quite 改成 not quite；considered belong 补 to；artisans shopkeepers 补逗号。末句 At the height of its prosperity at the end of the sixteenth century. 是原样保留的残句。按每个 token 计生词：indicators 3 个（只高亮了第一个）、artisans 2 个（The others were artisans 那个没高亮，同词按生词计）。orders（religious orders 修会，共 2 个 token）、height（at the height of 鼎盛时期）按熟词僻义。Sicilian 是专有形容词，词性标注把它当普通形容词算了 1 个词，我扣掉了。Venice、Gangi 专名不计。高亮了但按已会处理（基础词、短语或常见词，没计入）：professionals、servants、urban、As time passed、while not quite at the opposite ends of…（里的基础词）。"
+ },
+ {
+  "date": "2026-12-01",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "5-3",
+  "title": "Characteristics of Sixteenth-Century European Towns",
+  "kind": "日常",
+  "topic": "历史/城市",
+  "tokens": 114,
+  "unknown": 11,
+  "polysemy": 1,
+  "rate": 9.6,
+  "unclear_rate": 10.5,
+  "content_types": 93,
+  "unknown_types": 10,
+  "polysemy_types": 1,
+  "high": 97.0,
+  "mid": 69.6,
+  "low": 50.0,
+  "band_types": {
+   "high": 67,
+   "mid": 23,
+   "low": 4
+  },
+  "words": "contrast, extensive, hospitality, household, maritime, pilgrim, rentier, sector, substantial, swell",
+  "poly_words": "square",
+  "unknown_lemmas": [
+   "contrast",
+   "extensive",
+   "hospitality",
+   "household",
+   "maritime",
+   "pilgrim",
+   "rentier",
+   "sector",
+   "substantial",
+   "swell"
+  ],
+  "poly_lemmas": [
+   "square"
+  ],
+  "text": "On the other hand, Venice had a population of 190,000. It was a major international trading center, supported by a substantial industrial sector, and was the capital of an extensive maritime and land-based empire. It had a significant number of merchants, rentiers, and professionals among its permanent population. As a point of departure for pilgrims and a point of arrival for tourists, it also functioned as a center of hospitality. Servants and others engaged in the business of food, drink, and hotels swelled the already large numbers who worked in the households of the permanent residents. In spite of these substantial contrasts both Gangi and Venice shared the basic economic functions and the social and cultural indicators that have already been discussed. Both functioned above all as centers of exchange, which linked their rural hinterlands to long-distance trading networks. Gangi lay on the old Roman road between Palermo and Messina and was an important center for the export of livestock and wine. Venice's strategic location at the head of the Adriatic Sea enabled it to link the eastern and western Mediterranean with the producers and consumers of central Europe. It was also a center of exchange for goods emanating from northern Italy. Each town had its important public buildings and churches, a central square, and large houses belonging to an elite. Each had its cultural identity. Comparisons of similar kind could be made from any region of Europe.",
+  "method_version": 1,
+  "source": "截图 2026-12-01 16:36（16:51 发来）",
+  "note": "2021 套 Passage 5 的 5-3（Passage 5 最后一段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-01（16:51 发来）。截图录入问题，T 里还原：开头 on the other hand. Venice had… 改成 On the other hand, Venice had…；高亮的 renters 推测原文是 rentiers（5-2 学过，merchants, rentiers, and professionals 并列），T 里写 rentiers，请她对照原文。按每个 token 计生词：substantial 2 个（industrial sector 前那个高亮，In spite of these substantial contrasts 里的没高亮，同词按生词计）。swelled 在 4-1 的 Hamlets swell 高亮过，这次又高亮，按生词计；contrasts 在复习词 contrast 里出现过，这次高亮，按生词计；households、pilgrims、hospitality、sector、extensive、maritime 也按生词计。square（central square 广场）按熟词僻义。Roman 是专有形容词，词性标注把它当普通形容词算了 1 个词，我扣掉了。Adriatic、Venice、Gangi、Palermo、Messina、Mediterranean 是专名，不计。高亮了但按已会处理（基础词、短语或常见词，没计入）：industrial、permanent（2 个）、departure、arrival、Servants、above all as、rural、churches、Comparisons、similar kind。emanating 没高亮，按已会。5-2 的意思她只发了一部分（截图顶部），没记。"
  }
 ]
