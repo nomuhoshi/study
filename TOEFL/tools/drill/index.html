@@ -183,15 +183,63 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
     return o;
   }
 
-  /* ---------- passage ---------- */
+  /* ---------- passage, one sentence at a time ---------- */
+  function splitSents(t){
+    var out=[],start=0,n=t.length;
+    for(var i=0;i<n;i++){
+      var c=t[i];
+      if(c!=='.'&&c!=='?'&&c!=='!')continue;
+      var j=i+1;
+      while(j<n&&/["'”’)\]]/.test(t[j]))j++;
+      if(j>=n)break;
+      if(!/\s/.test(t[j]))continue;
+      var k=j;while(k<n&&/\s/.test(t[k]))k++;
+      if(k>=n)break;
+      if(!/[A-Z"“‘(\d]/.test(t[k]))continue;
+      var w=t.slice(Math.max(0,i-4),i+1);
+      if(/(?:^|[\s(])(?:[A-Z]|Mr|Mrs|Ms|Dr|St|No|vs|etc|e\.g|i\.e|U\.S)\.$/.test(w))continue;
+      out.push([start,j]);start=k;i=k-1;
+    }
+    if(start<n)out.push([start,n]);
+    return out;
+  }
   function showPassage(p){
     S.cur=p;S.last=p;S.state={};S.locked=false;
-    $('pid').textContent=p.id;
+    if(!p.sents)p.sents=splitSents(p.text);
     var marks=[];
     for(var i=p.first;i<p.first+p.count;i++){S.items[i].spans.forEach(function(sp){marks.push([sp[0],sp[1],i])})}
     marks.sort(function(a,b){return a[0]-b[0]});
-    var box=$('text');box.textContent='';
-    var pos=0;
+    var clean=[],end=0;
+    marks.forEach(function(m){if(m[0]>=end){clean.push(m);end=m[1]}});
+    p.marks=clean;
+    p.sm=p.sents.map(function(r){return clean.filter(function(m){return m[0]>=r[0]&&m[1]<=r[1]})});
+    $('pid').textContent=p.id;
+    goSentence(0);
+  }
+  function sentItems(){
+    var seen={},out=[];
+    S.cur.sm[S.si].forEach(function(m){if(!seen[m[2]]){seen[m[2]]=1;out.push(m[2])}});
+    return out;
+  }
+  function goSentence(from){
+    var p=S.cur;
+    for(var k=from;k<p.sents.length;k++){
+      var open=p.sm[k].some(function(m){return !S.state[m[2]]});
+      if(open){
+        S.si=k;
+        renderRange(p.sents[k][0],p.sents[k][1],p.sm[k]);
+        var first=nextOpen(-1);
+        activate(first);
+        return;
+      }
+    }
+    S.si=-1;S.active=-1;
+    renderRange(0,p.text.length,p.marks);
+    paint();finish();
+  }
+  function renderRange(a,b,marks){
+    var p=S.cur,box=$('text');box.textContent='';
+    var pos=a;
     marks.forEach(function(m){
       if(m[0]<pos)return;
       if(m[0]>pos)box.appendChild(document.createTextNode(p.text.slice(pos,m[0])));
@@ -200,14 +248,14 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
       s.dataset.i=m[2];s.textContent=p.text.slice(m[0],m[1]);
       box.appendChild(s);pos=m[1];
     });
-    box.appendChild(document.createTextNode(p.text.slice(pos)));
-    var first=nextOpen(p.first-1);
-    activate(first);
+    if(pos<b)box.appendChild(document.createTextNode(p.text.slice(pos,b)));
   }
   function nextOpen(from){
-    var p=S.cur,n=p.count;
-    for(var k=1;k<=n;k++){
-      var i=p.first+((from-p.first+k)%n+n)%n;
+    if(S.si<0)return -1;
+    var list=sentItems(),at=list.indexOf(from);
+    for(var k=1;k<=list.length;k++){
+      var i=list[(at+k+list.length)%list.length];
+      if(at<0&&k===list.length+1)break;
       if(!S.state[i])return i;
     }
     return -1;
@@ -218,25 +266,23 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
       var e=els[k],i=+e.dataset.i,st=S.state[i];
       e.className='w'+(st?(st.right?' ok':' bad'):'')+(i===S.active?' active':'');
     }
-    var done=Object.keys(S.state).length;
-    $('prog').textContent='已答 '+done+' / '+S.cur.count;
+    var p=S.cur,done=Object.keys(S.state).length;
+    $('prog').textContent=S.si<0?('本段完成 · 已答 '+done+' / '+p.count):('第 '+(S.si+1)+' / '+p.sents.length+' 句 · 段内已答 '+done+' / '+p.count);
   }
   function activate(i){
     S.active=i;S.locked=false;
     paint();
-    if(i<0){return finish()}
+    if(i<0){return goSentence(S.si+1)}
     var it=S.items[i];
     S.opts=makeOptions(it);
     renderQuestion(it,null);
-    var el=document.querySelector('.w[data-i="'+i+'"]');
-    if(el&&el.scrollIntoView&&!matchMedia('(prefers-reduced-motion: reduce)').matches)el.scrollIntoView({block:'center',behavior:'smooth'});
   }
 
   /* ---------- panel ---------- */
   function renderQuestion(it,res){
     var panel=$('panel');panel.textContent='';
     var top=document.createElement('div');top.className='q-top';
-    var a=document.createElement('span');a.textContent='第 '+(S.active-S.cur.first+1)+' / '+S.cur.count+' 个词';
+    var a=document.createElement('span');var sl=sentItems();a.textContent='本句第 '+(sl.indexOf(S.active)+1)+' / '+sl.length+' 个词';
     var b=document.createElement('span');b.textContent=S.cur.id;
     top.appendChild(a);top.appendChild(b);panel.appendChild(top);
     var w=document.createElement('div');w.className='q-word';w.textContent=it.s;panel.appendChild(w);
@@ -267,7 +313,7 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
       if(it.n){var l4=document.createElement('div');l4.textContent=it.n;fb.appendChild(l4)}
       panel.appendChild(fb);
       var nb=document.createElement('button');nb.type='button';nb.className='btn';nb.id='nextWord';
-      nb.textContent=nextOpen(S.active)<0?'看本段结果':'下一个词';
+      var more=nextOpen(S.active)>=0;nb.textContent=more?'下一个词':(hasMoreSentences()?'下一句':'看本段结果');
       nb.addEventListener('click',advance);
       panel.appendChild(nb);
     }
@@ -306,13 +352,18 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
     S.days[dk]=dd;put('days',dk,dd);
     paint();renderQuestion(it,S.state[i]);
     renderStats();
-    if(right){
+    if(right&&nextOpen(i)>=0){
       setTimeout(function(){if(S.locked&&S.active===i)advance()},900);
     }
   }
+  function hasMoreSentences(){
+    var p=S.cur;
+    for(var k=S.si+1;k<p.sents.length;k++){if(p.sm[k].some(function(m){return !S.state[m[2]]}))return true}
+    return false;
+  }
   function advance(){
     var n=nextOpen(S.active);
-    activate(n);
+    if(n>=0)activate(n);else goSentence(S.si+1);
   }
   function nextPassage(){var p=pick();if(p)showPassage(p);window.scrollTo({top:0})}
 
