@@ -1,0 +1,376 @@
+<title>段落刷词</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: reading column on the left, the question panel on the right (sticky at the bottom on phones). */
+:root{
+  --bg:#f3f6f7; --panel:#ffffff; --fg:#16212a; --muted:#5a6b78; --line:#d8e0e5;
+  --hl:#cdeee3; --hl-line:#2f9d84; --active:#8edcc4; --ring:#0f6e63;
+  --ok:#17794f; --okbg:#d5f0e2; --bad:#b83a2c; --badbg:#f8dbd6; --accent:#0f6e63; --accent-fg:#ffffff;
+  --font-ui:'Inter',system-ui,-apple-system,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif;
+  --font-read:'Source Serif 4','Iowan Old Style',Georgia,'Songti SC',serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1316; --panel:#161d22; --fg:#e5ecf0; --muted:#8fa0ab; --line:#26323a;
+  --hl:#17433b; --hl-line:#2fbf9d; --active:#21705f; --ring:#5fe0c0;
+  --ok:#52d391; --okbg:#133b2a; --bad:#ff8173; --badbg:#431d18; --accent:#38c9a8; --accent-fg:#06211b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1316; --panel:#161d22; --fg:#e5ecf0; --muted:#8fa0ab; --line:#26323a;
+  --hl:#17433b; --hl-line:#2fbf9d; --active:#21705f; --ring:#5fe0c0;
+  --ok:#52d391; --okbg:#133b2a; --bad:#ff8173; --badbg:#431d18; --accent:#38c9a8; --accent-fg:#06211b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-ui);font-size:15px;line-height:1.5;
+  padding-block:20px 28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
+h1{font-size:20px;font-weight:700;margin:0;letter-spacing:.01em}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;min-width:92px}
+.stat b{display:block;font-size:18px;font-variant-numeric:tabular-nums;line-height:1.2}
+.stat span{font-size:12px;color:var(--muted)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:transparent;color:var(--muted);font:inherit;padding:7px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);font-weight:600}
+button{font-family:inherit}
+button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.btn{border:1px solid var(--accent);background:var(--accent);color:var(--accent-fg);font:inherit;font-weight:600;padding:8px 16px;border-radius:10px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+@media (min-width:900px){.main{grid-template-columns:minmax(0,1fr) 360px}.panel{position:sticky;top:16px}}
+.read{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px;margin-bottom:10px}
+.text{font-family:var(--font-read);font-size:19px;line-height:1.85;margin:0;overflow-wrap:anywhere}
+.w{background:var(--hl);border-bottom:2px solid var(--hl-line);border-radius:3px;padding:0 2px;cursor:pointer}
+.w.active{background:var(--active);box-shadow:0 0 0 2px var(--ring)}
+.w.ok{background:var(--okbg);border-bottom-color:var(--ok)}
+.w.bad{background:var(--badbg);border-bottom-color:var(--bad)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0;display:flex;flex-direction:column;gap:12px}
+@media (max-width:899px){.panel{position:sticky;bottom:max(8px,env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px rgba(0,0,0,.18)}}
+.q-top{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted)}
+.q-word{font-family:var(--font-read);font-size:26px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+@media (max-width:899px){.opts{grid-template-columns:1fr 1fr}}
+.opt{display:flex;gap:10px;align-items:baseline;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--fg);
+  border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;cursor:pointer;min-width:0;overflow-wrap:anywhere}
+.opt kbd{font:600 12px var(--font-ui);color:var(--muted);flex:none}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.fb{font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.fb strong{color:var(--fg)}
+.fb .good{color:var(--ok)} .fb .miss{color:var(--bad)}
+.sum{display:flex;flex-direction:column;gap:6px}
+.sum .big{font-size:32px;font-weight:700;font-variant-numeric:tabular-nums}
+.weak{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.weak h2{font-size:14px;margin:0 0 8px}
+.weak ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 18px;font-size:14px}
+.weak li{display:flex;justify-content:space-between;gap:10px;min-width:0}
+.weak li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.weak li em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.note{font-size:12.5px;color:var(--muted)}
+.empty{color:var(--muted);font-size:14px}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>段落刷词</h1>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="sToday">0 / 0</b><span>今日 对 / 答</span></div>
+      <div class="stat"><b id="sTodayPct">–</b><span>今日正确率</span></div>
+      <div class="stat"><b id="sAllPct">–</b><span>累计正确率</span></div>
+      <div class="stat"><b id="sAll">0</b><span>累计作答</span></div>
+    </div>
+  </header>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="题库范围" id="seg">
+      <button type="button" data-f="all" aria-pressed="true">全部</button>
+      <button type="button" data-f="2021" aria-pressed="false">2021 套</button>
+      <button type="button" data-f="2020" aria-pressed="false">2020 套</button>
+    </div>
+    <button type="button" class="btn" id="next">下一段（随机）</button>
+    <span class="note" id="status">正在读取记录…</span>
+  </div>
+
+  <div class="main">
+    <section class="read" aria-label="段落">
+      <div class="meta"><span id="pid">—</span><span id="prog">—</span></div>
+      <p class="text" id="text"></p>
+    </section>
+    <aside class="panel" aria-label="选择意思" id="panel"></aside>
+  </div>
+
+  <section class="weak" id="weakBox" hidden>
+    <h2>还不熟的词</h2>
+    <ul id="weak"></ul>
+  </section>
+</div>
+
+<script>
+(function(){
+  var S={items:[],pass:[],stats:{},days:{},cur:null,active:-1,state:{},locked:false,filter:'all',db:null,ready:false,last:null,opts:[],chain:{}};
+  var $=function(id){return document.getElementById(id)};
+  var LSK='drill-v1';
+
+  function dayKey(){var d=new Date(Date.now()-6*3600*1000);
+    return d.getFullYear()+'_'+String(d.getMonth()+1).padStart(2,'0')+'_'+String(d.getDate()).padStart(2,'0')}
+  function slug(it){return 'w_'+(it.p+'_'+it.s.toLowerCase()).replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'').slice(0,100)}
+  function pct(r,t){return t?Math.round(r*100/t)+'%':'–'}
+
+  /* ---------- storage: shared db, with a copy in this browser ---------- */
+  function lsGet(){try{return JSON.parse(localStorage.getItem(LSK)||'null')}catch(e){return null}}
+  function lsPut(){try{localStorage.setItem(LSK,JSON.stringify({stats:S.stats,days:S.days}))}catch(e){}}
+  async function loadStore(){
+    var local=lsGet();
+    try{
+      var use=window.claude&&window.claude.use;
+      var db=use?await window.claude.use('db'):null;
+      if(db){
+        S.db=db;
+        var a=await db.collection('drill').get();
+        a.docs.forEach(function(d){S.stats[d.id]=d.data()});
+        var b=await db.collection('days').get();
+        b.docs.forEach(function(d){S.days[d.id]=d.data()});
+        $('status').textContent='记录已同步，换设备也能接着用';
+        return;
+      }
+    }catch(e){}
+    if(local){S.stats=local.stats||{};S.days=local.days||{}}
+    $('status').textContent='记录只保存在这台设备上';
+  }
+  function put(coll,id,obj){
+    lsPut();
+    if(!S.db)return;
+    var k=coll+'/'+id;
+    var prev=S.chain[k]||Promise.resolve();
+    S.chain[k]=prev.then(function(){return S.db.collection(coll).doc(id).set(obj)}).catch(function(){
+      $('status').textContent='这次没存上云端，已先存在本机';
+    });
+  }
+
+  /* ---------- data ---------- */
+  function pool(){
+    return S.pass.filter(function(p){return S.filter==='all'||p.id.indexOf(S.filter)===0});
+  }
+  function pick(){
+    var list=pool(); if(!list.length)return null;
+    var c=list[Math.floor(Math.random()*list.length)];
+    if(list.length>1){var t=0;while(c===S.last&&t++<20)c=list[Math.floor(Math.random()*list.length)]}
+    return c;
+  }
+  function kind(m){var e=m.charAt(m.length-1);return e==='的'?1:e==='地'?2:0}
+  function makeOptions(it){
+    var correct=it.m, seen={}, cands=[];
+    seen[correct]=1;
+    S.items.forEach(function(x){
+      var m=x.m;
+      if(!m||seen[m]||m.length>16)return;
+      if(m.indexOf(correct)>=0||correct.indexOf(m)>=0)return;
+      seen[m]=1;
+      var sc=Math.random();
+      if(kind(m)===kind(correct))sc+=2;
+      if(Math.abs(m.length-correct.length)<=2)sc+=1;
+      if((m.indexOf('x')>=0)===(correct.indexOf('x')>=0))sc+=1;
+      cands.push([sc,m]);
+    });
+    cands.sort(function(a,b){return b[0]-a[0]});
+    var top=cands.slice(0,14).map(function(c){return c[1]});
+    for(var i=top.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=top[i];top[i]=top[j];top[j]=t}
+    var o=top.slice(0,3).concat([correct]);
+    for(var k=o.length-1;k>0;k--){var r=Math.floor(Math.random()*(k+1));var u=o[k];o[k]=o[r];o[r]=u}
+    return o;
+  }
+
+  /* ---------- passage ---------- */
+  function showPassage(p){
+    S.cur=p;S.last=p;S.state={};S.locked=false;
+    $('pid').textContent=p.id;
+    var marks=[];
+    for(var i=p.first;i<p.first+p.count;i++){S.items[i].spans.forEach(function(sp){marks.push([sp[0],sp[1],i])})}
+    marks.sort(function(a,b){return a[0]-b[0]});
+    var box=$('text');box.textContent='';
+    var pos=0;
+    marks.forEach(function(m){
+      if(m[0]<pos)return;
+      if(m[0]>pos)box.appendChild(document.createTextNode(p.text.slice(pos,m[0])));
+      var s=document.createElement('span');
+      s.className='w';s.tabIndex=0;s.setAttribute('role','button');
+      s.dataset.i=m[2];s.textContent=p.text.slice(m[0],m[1]);
+      box.appendChild(s);pos=m[1];
+    });
+    box.appendChild(document.createTextNode(p.text.slice(pos)));
+    var first=nextOpen(p.first-1);
+    activate(first);
+  }
+  function nextOpen(from){
+    var p=S.cur,n=p.count;
+    for(var k=1;k<=n;k++){
+      var i=p.first+((from-p.first+k)%n+n)%n;
+      if(!S.state[i])return i;
+    }
+    return -1;
+  }
+  function paint(){
+    var els=document.querySelectorAll('.w');
+    for(var k=0;k<els.length;k++){
+      var e=els[k],i=+e.dataset.i,st=S.state[i];
+      e.className='w'+(st?(st.right?' ok':' bad'):'')+(i===S.active?' active':'');
+    }
+    var done=Object.keys(S.state).length;
+    $('prog').textContent='已答 '+done+' / '+S.cur.count;
+  }
+  function activate(i){
+    S.active=i;S.locked=false;
+    paint();
+    if(i<0){return finish()}
+    var it=S.items[i];
+    S.opts=makeOptions(it);
+    renderQuestion(it,null);
+    var el=document.querySelector('.w[data-i="'+i+'"]');
+    if(el&&el.scrollIntoView&&!matchMedia('(prefers-reduced-motion: reduce)').matches)el.scrollIntoView({block:'center',behavior:'smooth'});
+  }
+
+  /* ---------- panel ---------- */
+  function renderQuestion(it,res){
+    var panel=$('panel');panel.textContent='';
+    var top=document.createElement('div');top.className='q-top';
+    var a=document.createElement('span');a.textContent='第 '+(S.active-S.cur.first+1)+' / '+S.cur.count+' 个词';
+    var b=document.createElement('span');b.textContent=S.cur.id;
+    top.appendChild(a);top.appendChild(b);panel.appendChild(top);
+    var w=document.createElement('div');w.className='q-word';w.textContent=it.s;panel.appendChild(w);
+    var box=document.createElement('div');box.className='opts';
+    S.opts.forEach(function(m,k){
+      var btn=document.createElement('button');btn.type='button';btn.className='opt';
+      var kb=document.createElement('kbd');kb.textContent=String(k+1);
+      var tx=document.createElement('span');tx.textContent=m;
+      btn.appendChild(kb);btn.appendChild(tx);
+      if(res){
+        btn.disabled=true;
+        if(m===it.m)btn.classList.add('ok');
+        else if(m===res.chosen)btn.classList.add('bad');
+      }else{btn.addEventListener('click',function(){answer(k)})}
+      box.appendChild(btn);
+    });
+    panel.appendChild(box);
+    if(res){
+      var fb=document.createElement('div');fb.className='fb';
+      var l1=document.createElement('div');
+      l1.className=res.right?'good':'miss';
+      l1.textContent=res.right?'答对了':'答错了';
+      var l2=document.createElement('div');
+      var st=document.createElement('strong');st.textContent=it.s+'：'+it.m;
+      l2.appendChild(st);
+      fb.appendChild(l1);fb.appendChild(l2);
+      if(it.o){var l3=document.createElement('div');l3.textContent='你原来记的是：'+it.o;fb.appendChild(l3)}
+      if(it.n){var l4=document.createElement('div');l4.textContent=it.n;fb.appendChild(l4)}
+      panel.appendChild(fb);
+      var nb=document.createElement('button');nb.type='button';nb.className='btn';nb.id='nextWord';
+      nb.textContent=nextOpen(S.active)<0?'看本段结果':'下一个词';
+      nb.addEventListener('click',advance);
+      panel.appendChild(nb);
+    }
+  }
+  function finish(){
+    var p=S.cur,r=0,t=0;
+    for(var i=p.first;i<p.first+p.count;i++){var st=S.state[i];if(st){t++;if(st.right)r++}}
+    var panel=$('panel');panel.textContent='';
+    var s=document.createElement('div');s.className='sum';
+    var h=document.createElement('div');h.className='q-top';h.textContent=p.id+' 本段结果';
+    var big=document.createElement('div');big.className='big';big.textContent=pct(r,t);
+    var d=document.createElement('div');d.className='note';d.textContent='答对 '+r+' / '+t+' 个词';
+    s.appendChild(h);s.appendChild(big);s.appendChild(d);panel.appendChild(s);
+    var nb=document.createElement('button');nb.type='button';nb.className='btn';nb.textContent='下一段（随机）';
+    nb.addEventListener('click',nextPassage);panel.appendChild(nb);
+    var rb=document.createElement('button');rb.type='button';rb.className='btn ghost';rb.textContent='再练一遍这一段';
+    rb.addEventListener('click',function(){showPassage(S.cur)});panel.appendChild(rb);
+    renderWeak();
+  }
+
+  /* ---------- answering ---------- */
+  function answer(k){
+    if(!S.ready){$('status').textContent='记录还在读取，请稍等一下';return}
+    if(S.locked||S.active<0)return;
+    var i=S.active,it=S.items[i];
+    var chosen=S.opts[k],right=chosen===it.m;
+    S.locked=true;
+    S.state[i]={right:right,chosen:chosen};
+    var id=slug(it);
+    var o=S.stats[id]||{p:it.p,s:it.s,r:0,w:0,streak:0};
+    if(right){o.r++;o.streak=(o.streak||0)+1}else{o.w++;o.streak=0}
+    o.last=Date.now();
+    S.stats[id]=o;put('drill',id,o);
+    var dk=dayKey(),dd=S.days[dk]||{r:0,w:0};
+    if(right)dd.r++;else dd.w++;
+    S.days[dk]=dd;put('days',dk,dd);
+    paint();renderQuestion(it,S.state[i]);
+    renderStats();
+    if(right){
+      setTimeout(function(){if(S.locked&&S.active===i)advance()},900);
+    }
+  }
+  function advance(){
+    var n=nextOpen(S.active);
+    activate(n);
+  }
+  function nextPassage(){var p=pick();if(p)showPassage(p);window.scrollTo({top:0})}
+
+  /* ---------- stats ---------- */
+  function renderStats(){
+    var dk=dayKey(),d=S.days[dk]||{r:0,w:0};
+    $('sToday').textContent=d.r+' / '+(d.r+d.w);
+    $('sTodayPct').textContent=pct(d.r,d.r+d.w);
+    var r=0,w=0;
+    Object.keys(S.days).forEach(function(k){r+=S.days[k].r||0;w+=S.days[k].w||0});
+    $('sAllPct').textContent=pct(r,r+w);
+    $('sAll').textContent=String(r+w);
+  }
+  function renderWeak(){
+    var arr=[];
+    Object.keys(S.stats).forEach(function(k){var o=S.stats[k];if(o.w>0)arr.push(o)});
+    arr.sort(function(a,b){var pa=a.r/(a.r+a.w),pb=b.r/(b.r+b.w);return pa-pb||b.w-a.w});
+    var ul=$('weak');ul.textContent='';
+    arr.slice(0,12).forEach(function(o){
+      var li=document.createElement('li');
+      var a=document.createElement('span');a.textContent=o.s;
+      var b=document.createElement('em');b.textContent=o.r+'/'+(o.r+o.w)+' · '+o.p;
+      li.appendChild(a);li.appendChild(b);ul.appendChild(li);
+    });
+    $('weakBox').hidden=!arr.length;
+  }
+
+  /* ---------- events ---------- */
+  $('next').addEventListener('click',nextPassage);
+  $('seg').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    S.filter=b.dataset.f;
+    var bs=$('seg').querySelectorAll('button');
+    for(var k=0;k<bs.length;k++)bs[k].setAttribute('aria-pressed',bs[k]===b?'true':'false');
+    nextPassage();
+  });
+  $('text').addEventListener('click',function(e){
+    var w=e.target.closest('.w');if(!w)return;
+    var i=+w.dataset.i;
+    if(S.state[i])return;
+    activate(i);
+  });
+  $('text').addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){var w=e.target.closest('.w');if(w){e.preventDefault();var i=+w.dataset.i;if(!S.state[i])activate(i)}}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey)return;
+    if(e.key>='1'&&e.key<='4'&&!S.locked&&S.active>=0){answer(+e.key-1)}
+    else if((e.key==='Enter'||e.key===' ')&&S.locked&&e.target.tagName!=='BUTTON'){e.preventDefault();advance()}
+  });
+
+  /* ---------- start ---------- */
+  fetch('data.json').then(function(r){return r.json()}).then(function(d){
+    S.items=d.items;S.pass=d.passages;
+    renderStats();
+    var p=pick();if(p)showPassage(p);
+    loadStore().then(function(){S.ready=true;renderStats();renderWeak()});
+  }).catch(function(){
+    $('status').textContent='题库没有读到，请刷新页面。';
+  });
+})();
+</script>
