@@ -89,7 +89,7 @@ for r in recs:
         fx=p['fix']
         ov=OVR.get((pid,surf.lower()))
         if ov: fx=ov
-        items.append(dict(p=pid,s=surf,m=fx or p['m'],o=p['m'] if fx else '',n=p['note'],spans=mine))
+        items.append(dict(p=pid,s=surf,m=fx or p['m'],o=p['m'] if fx else '',n=p['note'],d=r.get('date') or '2026-11-01',spans=mine))
     passages.append(dict(id=pid,text=text,first=base,count=len(keep)))
 json.dump(dict(passages=passages,items=items),open(SP+'data.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(passages),len(items))
