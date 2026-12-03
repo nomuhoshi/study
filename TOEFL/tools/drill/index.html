@@ -56,6 +56,8 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
 @media (max-width:899px){.opts{grid-template-columns:1fr 1fr}}
 .opt{display:flex;gap:10px;align-items:baseline;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--fg);
   border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;cursor:pointer;min-width:0;overflow-wrap:anywhere}
+.opt.unk{justify-content:center;color:var(--muted);background:transparent;border-style:dashed}
+.opt.unk kbd{margin-right:2px}
 .opt kbd{font:600 12px var(--font-ui);color:var(--muted);flex:none}
 .opt:hover:not(:disabled){border-color:var(--accent)}
 .opt.ok{background:var(--okbg);border-color:var(--ok)}
@@ -120,7 +122,7 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
 (function(){
   var S={items:[],pass:[],stats:{},days:{},cur:null,quiz:[],qi:0,state:{},opts:{},active:-1,done:false,filter:'all',n:4,db:null,ready:false,last:null,chain:{}};
   var $=function(id){return document.getElementById(id)};
-  var LSK='drill-v1';
+  var LSK='drill-v1';var UNK='__unknown__';
 
   function dayKey(){var d=new Date(Date.now()-6*3600*1000);
     return d.getFullYear()+'_'+String(d.getMonth()+1).padStart(2,'0')+'_'+String(d.getDate()).padStart(2,'0')}
@@ -325,11 +327,18 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
       box.appendChild(btn);
     });
     panel.appendChild(box);
+    var ub=document.createElement('button');ub.type='button';ub.className='opt unk';
+    var uk=document.createElement('kbd');uk.textContent='5';
+    var ut=document.createElement('span');ut.textContent='不认识';
+    ub.appendChild(uk);ub.appendChild(ut);
+    if(res){ub.disabled=true;if(res.chosen===UNK)ub.classList.add('bad')}
+    else{ub.addEventListener('click',function(){answer(4)})}
+    panel.appendChild(ub);
     if(res){
       var fb=document.createElement('div');fb.className='fb';
       var l1=document.createElement('div');
       l1.className=res.right?'good':'miss';
-      l1.textContent=res.right?'答对了':'答错了';
+      l1.textContent=res.right?'答对了':(res.chosen===UNK?'不认识，已记为答错':'答错了');
       var l2=document.createElement('div');
       var st=document.createElement('strong');st.textContent=it.s+'：'+it.m;
       l2.appendChild(st);
@@ -373,12 +382,12 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
     if(!S.ready){$('status').textContent='记录还在读取，请稍等一下';return}
     var i=S.active;
     if(S.done||i<0||S.state[i])return;
-    var it=S.items[i],q=S.qi;
-    var chosen=S.opts[i][k],right=chosen===it.m;
+    var it=S.items[i];
+    var chosen=k===4?UNK:S.opts[i][k],right=chosen===it.m;
     S.state[i]={right:right,chosen:chosen};
     var id=slug(it);
     var o=S.stats[id]||{p:it.p,s:it.s,r:0,w:0,streak:0};
-    if(right){o.r++;o.streak=(o.streak||0)+1}else{o.w++;o.streak=0}
+    if(right){o.r++;o.streak=(o.streak||0)+1}else{o.w++;o.streak=0;if(chosen===UNK)o.u=(o.u||0)+1}
     o.last=Date.now();
     S.stats[id]=o;put('drill',id,o);
     var dk=dayKey(),dd=S.days[dk]||{r:0,w:0};
@@ -386,9 +395,6 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
     S.days[dk]=dd;put('days',dk,dd);
     paint();renderQuestion();
     renderStats();
-    if(right&&q<S.quiz.length-1){
-      setTimeout(function(){if(!S.done&&S.qi===q&&S.active===i)next()},1000);
-    }
   }
   function nextPassage(){var p=pick();if(p)showPassage(p);window.scrollTo({top:0})}
 
@@ -445,7 +451,7 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
   document.addEventListener('keydown',function(e){
     if(e.metaKey||e.ctrlKey||e.altKey)return;
     var tag=e.target.tagName;
-    if(e.key>='1'&&e.key<='4'&&!S.done&&S.active>=0&&!S.state[S.active]){answer(+e.key-1)}
+    if(e.key>='1'&&e.key<='5'&&!S.done&&S.active>=0&&!S.state[S.active]){answer(+e.key-1)}
     else if(e.key==='ArrowLeft'){prev()}
     else if((e.key==='ArrowRight'||((e.key==='Enter'||e.key===' ')&&tag!=='BUTTON'))){
       e.preventDefault();
