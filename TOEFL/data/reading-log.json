@@ -5431,5 +5431,59 @@
   "note": "2021 套 Passage 6 Origins of Earth's Salty Oceans 的 6-1。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-02。她 16:08 先发了一部分（高亮到 comparisons），16:10 又发了更新版，多了 notably、krypton、xenon、nonmetallic、that do、manner 的高亮，这里按 16:10 的完整版记录。manner 在截图里是选中状态（黄色选区），我按她要高亮来算。截图录入问题，T 里还原：salty There has been 补句号；gas-and water-rich 改成 gas- and water-rich；that do. not react 的句号去掉。establishing（查明、确定；常见义建立）、stream（一股；常见义小溪）、manner（方式；常见义礼貌）按熟词僻义；stripped（strip away 剥离）、retain（保留住）、notably（尤其是）、nonmetallic（非金属的）按生词。词性标注把 krypton（氪）、xenon（氙）标成专名没统计，手动 +2 词 +2 生词。高亮了但按已会处理（基础词、短语，没计入）：not have been freely available、comparisons（5-3 出现过）、that do。Earth、Sun 是专名不计。6-2 的大部分在截图里出现，但底部没拍完，没看到高亮，没算，等她发完整截图再记。",
   "own_meanings": "esrablishing why 查明; stripped away 被剥离走; stream 一束; not have been freely available 就不会是随手可得的; retain 保留; comparisons 对比; notably 尤其是; krypton 氪; xenon 稀有气体; nonmetallic 非金属的; manner 方法。核对：esrablishing 拼错，应为 establishing；xenon 是“氙”，稀有气体的一种，不是泛指稀有气体；retain 更准确是“保留住”。这张截图也确认 manner 是高亮的。漏写：that do（do 是助动词 do not 的前半，不需要写意思）。",
   "own_meanings_source": "截图 2026-12-02 16:16"
+ },
+ {
+  "date": "2026-12-03",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "6-2",
+  "title": "Origins of Earth's Salty Oceans",
+  "kind": "日常",
+  "topic": "地球科学",
+  "tokens": 128,
+  "unknown": 18,
+  "polysemy": 3,
+  "rate": 14.1,
+  "unclear_rate": 16.4,
+  "content_types": 96,
+  "unknown_types": 16,
+  "polysemy_types": 3,
+  "high": 89.3,
+  "mid": 77.4,
+  "low": 33.3,
+  "band_types": {
+   "high": 56,
+   "mid": 31,
+   "low": 9
+  },
+  "words": "alternative, clump(×3 token), discrete, distribution, incorporate, ingredient, intriguingly(手动 1 token), isotope, percentage, planetesimal, primordial, probe, ready-made(手动，ready 和 made 合并为 1 个 token), resemble, thaw, traction",
+  "poly_words": "constant, content, favor",
+  "unknown_lemmas": [
+   "alternative",
+   "clump(×3 token)",
+   "discrete",
+   "distribution",
+   "incorporate",
+   "ingredient",
+   "intriguingly(手动 1 token)",
+   "isotope",
+   "percentage",
+   "planetesimal",
+   "primordial",
+   "probe",
+   "ready-made(手动，ready 和 made 合并为 1 个 token)",
+   "resemble",
+   "thaw",
+   "traction"
+  ],
+  "poly_lemmas": [
+   "constant",
+   "content",
+   "favor"
+  ],
+  "text": "In July 2015, the space probe Philae, which landed on comet Churi, discovered not only ice and dust, but also 16 types of organic compounds, present not in a loose distribution but in discrete clumps. Suddenly, the idea gained lots of traction that comets brought not only water, but also the ingredients for life, even in ready-made clumps. Intriguingly, in October 2015 it was reported that—as this comet slowly thaws—molecular oxygen (O₂) escapes in a constant and high proportion (1% to 10%) relative to water, which suggests that the comet also contains a surprising amount of primordial (ancient) oxygen, which was incorporated during the comet's formation. Other work favors an alternative explanation. This work found that the hydrogen isotope ratio (the proportion of different forms of hydrogen) of ice in comets may be different from that of water on Earth. It instead emphasizes that the chemical composition of water on Earth resembles that of the small percentage of water contained within rocky meteorites, and thus in asteroids, which are essentially very large meteorites. Thus, a theory was developed that the asteroids, planetesimals, and protoplanets that clumped together to form Earth had carried enough water in their rock minerals to explain our oceans. It would have escaped from the planet's interior as steam, which in turn would have condensed into water at the surface and in the early atmosphere. Calculations indicate that this mechanism can also provide plenty of water to explain water content.",
+  "method_version": 1,
+  "source": "截图 2026-12-03 16:53（笔记创建于 14:55）",
+  "note": "2021 套 Passage 6 Origins of Earth's Salty Oceans 的 6-2（共 3 段里的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-03。截图录入问题，T 里还原：(02) 改为 (O₂)（氧气）；“discrete clumps.”和“ready-made clumps.”“alternative explanation.”后面的句号是高亮选区带进去的，按句末标点处理。最后一句 to explain ▢ water content 中间有一小段被工具栏挡住，T 里只录了可见部分（to explain water content），所以 tokens 比实际少几个。clump 共 3 个 token：discrete clumps、ready-made clumps 两处高亮，加上 clumped together（没高亮，按同一词元计生词）。再次高亮按生词计：alternative（2020 26-1、2021 1-1）、percentage（2020 15-5）、resembles（2020 20-1）、intriguingly（intriguing 在 2020 26-4、2021 1-1 是生词）。favors 按熟词僻义：favor 在 2020 18-1 是生词、21-1 是熟词僻义，这里是动词“倾向于、更支持”，沿用最近一次的判断。constant（恒定的）、content（含量）按熟词僻义。高亮了但按已会处理（基础词、连接词或词组，没计入）：loose（loose distribution 里的 loose）、explanation、ratio（isotope ratio 里的 ratio）、instead、in turn。没有高亮的 protoplanets、asteroids、meteorites 按已会。词性标注手动修正：Intriguingly 被标成专名（句首大写），手动 +1 词 +1 生词；ready-made 被拆成 ready 和 made 两个词，合并为 1 个生词（词数 -1，生词 +1）。"
  }
 ]
