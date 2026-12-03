@@ -52,6 +52,7 @@ def mkpat(c):
     ws=c.split()
     return re.compile(r'(?<![A-Za-z])'+r'\s+'.join(wpat(w) if len(w)>2 else re.escape(w) for w in ws)+r'(?![A-Za-z])',re.I)
 OVR={('2021 5-1','demographic'):'人口(统计)的',('2021 5-1','rural'):'乡村的',('2021 3-2','predominantly'):'主要地、占优势地',('2021 3-2','consume'):'吃掉',('2021 3-2','halted'):'被暂时中止'}
+ALIAS={'gain traction':['traction']}
 passages=[];items=[]
 for r in recs:
     om=r.get('own_meanings')
@@ -59,6 +60,9 @@ for r in recs:
     pid=f"{r['set']} {r['passage']}"
     text=r['text'].strip()
     ps=parse(om)
+    for p_ in ps:
+        for c_ in list(p_['c']):
+            p_['c']+=ALIAS.get(c_.lower(),[])
     found=[]
     for k,p in enumerate(ps):
         spans=[]
