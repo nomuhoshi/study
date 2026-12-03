@@ -130,6 +130,28 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
   /* ---------- storage: shared db, with a copy in this browser ---------- */
   function lsGet(){try{return JSON.parse(localStorage.getItem(LSK)||'null')}catch(e){return null}}
   function lsPut(){try{localStorage.setItem(LSK,JSON.stringify({stats:S.stats,days:S.days}))}catch(e){}}
+  function ingest(map,snap){
+    snap.docs.forEach(function(d){
+      var v=d.data();if(!v)return;
+      v=Object.assign({},v);
+      var cur=map[d.id];
+      if(!cur||((v.r||0)+(v.w||0))>=((cur.r||0)+(cur.w||0)))map[d.id]=v;
+    });
+  }
+  function subscribe(db){
+    return new Promise(function(resolve){
+      var got=0,t=setTimeout(resolve,8000);
+      function one(){got++;if(got===2){clearTimeout(t);resolve()}}
+      db.collection('drill').limit(1000).onSnapshot(function(snap){
+        ingest(S.stats,snap);
+        if(S.ready){renderStats();renderWeak()}else one();
+      },function(){one()});
+      db.collection('days').limit(1000).onSnapshot(function(snap){
+        ingest(S.days,snap);
+        if(S.ready)renderStats();else one();
+      },function(){one()});
+    });
+  }
   async function loadStore(){
     var local=lsGet();
     try{
@@ -137,11 +159,8 @@ button:focus-visible,.w:focus-visible{outline:2px solid var(--ring);outline-offs
       var db=use?await window.claude.use('db'):null;
       if(db){
         S.db=db;
-        var a=await db.collection('drill').get();
-        a.docs.forEach(function(d){S.stats[d.id]=d.data()});
-        var b=await db.collection('days').get();
-        b.docs.forEach(function(d){S.days[d.id]=d.data()});
-        $('status').textContent='记录已同步，换设备也能接着用';
+        await subscribe(db);
+        $('status').textContent='记录实时同步中，换设备也能接着用';
         return;
       }
     }catch(e){}
