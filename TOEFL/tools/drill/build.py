@@ -91,6 +91,8 @@ for r in recs:
         if ov: fx=ov
         items.append(dict(p=pid,s=surf,m=fx or p['m'],o=p['m'] if fx else '',n=p['note'],d=r.get('date') or '2026-11-01',spans=mine))
     passages.append(dict(id=pid,text=text,first=base,count=len(keep)))
+from ipa import ipa as _ipa
+for _it in items: _it['i']=_ipa(_it['s'])
 json.dump(dict(passages=passages,items=items),open(SP+'data.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(passages),len(items))
 for it in items:
