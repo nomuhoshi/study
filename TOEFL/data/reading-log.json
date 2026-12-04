@@ -5487,5 +5487,55 @@
   "note": "2021 套 Passage 6 Origins of Earth's Salty Oceans 的 6-2（共 3 段里的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-03。截图录入问题，T 里还原：(02) 改为 (O₂)（氧气）；“discrete clumps.”和“ready-made clumps.”“alternative explanation.”后面的句号是高亮选区带进去的，按句末标点处理。最后一句原先被工具栏挡住一小段，她 18:37 的新截图补全：to explain Earth's observed water content。已按完整句子重新计算（词数 128→129）。clump 共 3 个 token：discrete clumps、ready-made clumps 两处高亮，加上 clumped together（没高亮，按同一词元计生词）。再次高亮按生词计：alternative（2020 26-1、2021 1-1）、percentage（2020 15-5）、resembles（2020 20-1）、intriguingly（intriguing 在 2020 26-4、2021 1-1 是生词）。favors 按熟词僻义：favor 在 2020 18-1 是生词、21-1 是熟词僻义，这里是动词“倾向于、更支持”，沿用最近一次的判断。constant（恒定的）、content（含量）按熟词僻义。高亮了但按已会处理（基础词、连接词或词组，没计入）：loose（loose distribution 里的 loose）、explanation、ratio（isotope ratio 里的 ratio）、instead、in turn。没有高亮的 protoplanets、asteroids、meteorites 按已会。词性标注手动修正：Intriguingly 被标成专名（句首大写），手动 +1 词 +1 生词；ready-made 被拆成 ready 和 made 两个词，合并为 1 个生词（词数 -1，生词 +1）。 意思表（18:37 的笔记，12-03 21:30 发来）见 own_meanings：她漏写 constant；拼写错 reday-made、intriguningly。",
   "own_meanings": "probe 探测(名词，应为“探测器”); distribution 分布; loose distribution 松散的分布; discrete 离散的; clumps 团块; gain traction 获得支持; ingredients 成分; reday-made(应为 ready-made) 现成的; intriguningly(应为 intriguingly) 令人好奇的(intriguingly 是副词，应为“令人好奇地”); thaws 融化; primordial 原始的; incorporated 被纳入; favors 更支持(此处是动词，应为“倾向于、更支持”); alternative 另一个(应为“另一种的”); alternative explanation 另一种解释; iso-相同; isotope ratio 同位素比值; instead 反而; resembles 与 x 类似; percentage 百分比(这里是“占比”，应为“占比、比例”); -esimal 微小; planetesimals 微行星; in turn 接着(应为“反过来、依次”); content 含量。漏写：constant（恒定的，这里是熟词僻义）。单独没写的还有 traction（只写了 gain traction）和 isotope（只写了 isotope ratio）。",
   "own_meanings_source": "截图 2026-12-03 21:30（笔记写于 2026-12-03 18:37）"
+ },
+ {
+  "date": "2026-12-04",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "6-3",
+  "title": "Origins of Earth's Salty Oceans",
+  "kind": "日常",
+  "topic": "地球科学",
+  "tokens": 174,
+  "unknown": 12,
+  "polysemy": 13,
+  "rate": 6.9,
+  "unclear_rate": 14.4,
+  "content_types": 105,
+  "unknown_types": 10,
+  "polysemy_types": 6,
+  "high": 94.5,
+  "mid": 76.2,
+  "low": 36.4,
+  "band_types": {
+   "high": 73,
+   "mid": 21,
+   "low": 11
+  },
+  "words": "basin, chloride, corrosive(×2 token), evaporate(×2 token), mildly, onward, pit, sodium, sulfur, volcanic",
+  "poly_words": "fresh, smooth, store, table, weathering",
+  "unknown_lemmas": [
+   "basin",
+   "chloride",
+   "corrosive(×2 token)",
+   "evaporate(×2 token)",
+   "mildly",
+   "onward",
+   "pit",
+   "sodium",
+   "sulfur",
+   "volcanic"
+  ],
+  "poly_lemmas": [
+   "fresh",
+   "smooth",
+   "store",
+   "table",
+   "weathering"
+  ],
+  "text": "We have a more complete understanding of the origin of salt in our oceans. It represents an accumulation of dissolved minerals over tens of millions to hundreds of millions of years. These minerals were broken up and dissolved during chemical weathering. We are all familiar with this process from limestone buildings that become pitted or smoothed by the action of water, wind, and weather; this is where the term weathering comes from. The key process at work is one of chemical reactions between the rock and the water, with an important role for gases that are dissolved in water, such as carbon dioxide or sulfur dioxide, since these make the water more corrosive. The chemical weathering reactions break up rock minerals into charged atoms or molecules, called ions, which are removed in solution by river water and groundwater. This is exactly what happens when you dissolve table salt in water: the mineral salt breaks down into sodium and chloride ions that are held in a solution. The early atmosphere contained high levels of carbon dioxide, or CO2. This gas is easily dissolved in water, forming a mildly acid solution. In the CO2-rich early atmosphere, this resulted in a corrosive acid rain that was highly effective at chemically weathering rocks, and fresh volcanic rocks are especially easily weathered. The intense weathering released dissolved minerals in the form of ions into river water and groundwater. From early times onward, river and groundwater flow has transported the dissolved minerals to their final collection point, the ocean basins. Given the extremely slow input and removal of salts, it becomes clear that the oceans' vast store of salt has accumulated because the oceans have for ages been the end station for salt transport. Meanwhile water itself continually evaporates from the oceans—concentrating its salts—and the evaporated fresh water continues the weathering cycle.",
+  "method_version": 1,
+  "source": "截图 2026-12-04 17:02（共 3 张）",
+  "note": "2021 套 Passage 6 Origins of Earth's Salty Oceans 的 6-3（共 3 段里的第 3 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-04（17:02 的截图）。截图录入问题，T 里还原：Co2 改为 CO2。corrosive 共 2 个 token（sulfur dioxide 句里高亮 1 处，acid rain 句里没高亮 1 处，按同一词元计生词）；evaporate 共 2 个 token（evaporates 高亮，evaporated fresh water 没高亮，同样计 2 个生词）。volcanic 再次高亮按生词计（2020 26-1 是生词）。sulfur、sodium、chloride、pit(pitted)、mildly、onward、basin 按生词。熟词僻义：weathering（风化；常见义天气；2020 25-3、25-4 沿用熟词僻义；weather 名词“天气”的 1 个 token 因同词元一并归入熟词僻义，不影响识词率）、smoothed（被磨平；smooth 常见义光滑）、fresh（fresh volcanic rocks：刚形成、未风化的；2020 29-2 同样按熟词僻义）、table（table salt 食盐；常见义桌子）、store（储量；常见义商店、储存）。高亮了但按已会处理（短语，没计入）：broken up、held in、have for ages been the end station for。没有高亮的 accumulation/accumulated（2020 29-3 是生词）、dissolve、ion、limestone、groundwater、carbon、transport 等按已知算。"
  }
 ]
