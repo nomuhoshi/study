@@ -5537,5 +5537,54 @@
   "method_version": 1,
   "source": "截图 2026-12-04 17:02（共 3 张）",
   "note": "2021 套 Passage 6 Origins of Earth's Salty Oceans 的 6-3（共 3 段里的第 3 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-04（17:02 的截图）。截图录入问题，T 里还原：Co2 改为 CO2。corrosive 共 2 个 token（sulfur dioxide 句里高亮 1 处，acid rain 句里没高亮 1 处，按同一词元计生词）；evaporate 共 2 个 token（evaporates 高亮，evaporated fresh water 没高亮，同样计 2 个生词）。volcanic 再次高亮按生词计（2020 26-1 是生词）。sulfur、sodium、chloride、pit(pitted)、mildly、onward、basin 按生词。熟词僻义：weathering（风化；常见义天气；2020 25-3、25-4 沿用熟词僻义；weather 名词“天气”的 1 个 token 因同词元一并归入熟词僻义，不影响识词率）、smoothed（被磨平；smooth 常见义光滑）、fresh（fresh volcanic rocks：刚形成、未风化的；2020 29-2 同样按熟词僻义）、table（table salt 食盐；常见义桌子）、store（储量；常见义商店、储存）。高亮了但按已会处理（短语，没计入）：broken up、held in、have for ages been the end station for。没有高亮的 accumulation/accumulated（2020 29-3 是生词）、dissolve、ion、limestone、groundwater、carbon、transport 等按已知算。"
+ },
+ {
+  "date": "2026-12-05",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "7-1",
+  "title": "Regulation of Body Temperature",
+  "kind": "日常",
+  "topic": "生物",
+  "tokens": 129,
+  "unknown": 14,
+  "polysemy": 2,
+  "rate": 10.9,
+  "unclear_rate": 12.4,
+  "content_types": 91,
+  "unknown_types": 13,
+  "polysemy_types": 2,
+  "high": 95.1,
+  "mid": 78.9,
+  "low": 27.3,
+  "band_types": {
+   "high": 61,
+   "mid": 19,
+   "low": 11
+  },
+  "words": "amphibian, caterpillar(手动 1 token，被标成专名), fatal, formation, limit, normally, outpouring, reptile, rupture, thaw(×3 token), turtle, woolly",
+  "poly_words": "block, breakdown",
+  "unknown_lemmas": [
+   "amphibian",
+   "caterpillar(手动 1 token，被标成专名)",
+   "fatal",
+   "formation",
+   "limit",
+   "normally",
+   "outpouring",
+   "reptile",
+   "rupture",
+   "thaw(×3 token)",
+   "turtle",
+   "woolly"
+  ],
+  "poly_lemmas": [
+   "block",
+   "breakdown"
+  ],
+  "text": "Most animals have an upper limit of body temperature at which they can survive. In humans, for example, a body temperature of 41 degrees Celsius causes loss of protein function and breakdown of the nervous system, and a body temperature of 42 to 43 degrees Celsius is fatal. Birds, which have slightly higher resting body temperatures than mammals (approximately 40 to 41 degrees Celsius compared with 35 to 38 degrees Celsius for most mammals), cannot survive at body temperatures above 46 to 47 degrees Celsius. At environmental temperatures greater than 50 degrees Celsius, nearly all animals die. At the other end of the temperature spectrum, though, extreme cold is better tolerated. For example, some animals can freeze and survive after thawing. Freezing/thawing is normally dangerous because ice crystals form inside cells and rupture membranes. However, many insects, such as the woolly caterpillar, a few species of amphibian such as the wood frog, and a very small number of reptiles such as the painted turtle, can block crystal formation in their cells. They do this by responding to ice on their skin surfaces with an enormous outpouring of glucose from the liver. The glucose stored in the liver enters the blood and the cells, lowering their freezing point so that the cells do not freeze solid. These animals can have 65 percent or more of their bodies completely frozen for long periods, only to thaw during warm periods without harmful effects.",
+  "method_version": 1,
+  "source": "截图 2026-12-05 12:58",
+  "note": "2021 套 Passage 7 Regulation of Body Temperature 的 7-1（Passage 7 的第 1 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-05（12:58 的截图）。最上面的 Passage 7 标号被工具栏挡住一部分，标题 Regulation of Body Temperature 看得清；段落编号按笔记里的 7-1 记。harmful 截图里是选中状态（黄色选区），按她要高亮处理；harmful 是基础词，按已会处理，没计入。thaw 共 3 个 token：thawing（高亮）、Freezing/thawing 里的 thawing、最后一句的 thaw，按同一词元计生词（6-2 已经是生词）。再次高亮按生词计：normally（2020 24-5）、limit（upper limit 里的 limit，2020 18-1 是生词）。formation（block crystal formation 里；2020 20-4 是生词）按生词，crystal 按已会（ice crystals 在文中出现 2 次，没标）。caterpillar 被词性标注标成专名，手动补 +1 词 +1 生词。woolly 被标成副词，仍计为生词。painted turtle 是物种名（锦龟），painted 按已会，turtle 按生词。熟词僻义：breakdown（衰竭、崩溃；常见义故障）、block（阻止；常见义街区、积木）。高亮了但按已会处理（短语，没计入）：upper limit 整体按短语，其中 limit 因为是再次高亮按生词计（见上）。"
  }
 ]
