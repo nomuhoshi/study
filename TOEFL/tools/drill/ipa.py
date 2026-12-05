@@ -6,6 +6,8 @@ V = {'AA':'ɑ','AE':'æ','AH':'ə','AO':'ɔ','AW':'aʊ','AY':'aɪ','EH':'ɛ','ER
 K = {'B':'b','CH':'tʃ','D':'d','DH':'ð','F':'f','G':'ɡ','HH':'h','JH':'dʒ','K':'k','L':'l','M':'m','N':'n','NG':'ŋ','P':'p','R':'r','S':'s','SH':'ʃ','T':'t','TH':'θ','V':'v','W':'w','Y':'j','Z':'z','ZH':'ʒ'}
 ONSETS = {'pl','pr','bl','br','tr','dr','kl','kr','ɡl','ɡr','fl','fr','θr','ʃr','sp','st','sk','sm','sn','sl','sw','tw','kw','ɡw','spl','spr','str','skr','skw','sf','hj','kj','pj','bj','fj','mj','nj','vj','tj','dj','sj','lj','θj','zj'}
 MANUAL = {
+ 'arousal':'əˈraʊzəl','misleading':'mɪsˈlidɪŋ',
+ 'ectotherms':'ˈɛktəˌθɝmz','endotherms':'ˈɛndoʊˌθɝmz','heterotherms':'ˈhɛtəroʊˌθɝmz','homeotherms':'ˈhoʊmiəˌθɝmz','hibernating':'ˈhaɪbɚˌneɪtɪŋ','metabolically':'ˌmɛtəˈbɑlɪkli',
  'choreographically':'ˌkɔriəˈɡræfɪkli','condensers':'kənˈdɛnsɚz','cottonseeds':'ˈkɑtnˌsidz','danseur':'dɑ̃ˈsɝ',
  'digestibility':'daɪˌdʒɛstəˈbɪləti','fixity':'ˈfɪksəti','giornata':'dʒɔrˈnɑtə','indeterminacy':'ˌɪndɪˈtɝmɪnəsi',
  'indigestible':'ˌɪndaɪˈdʒɛstəbəl','mechanizing':'ˈmɛkəˌnaɪzɪŋ','micronutrients':'ˌmaɪkroʊˈnutriənts','molars':'ˈmoʊlɚz',
