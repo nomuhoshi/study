@@ -5639,5 +5639,51 @@
   "note": "2021 套 Passage 7 Regulation of Body Temperature 的 7-2（Passage 7 的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-05（17:25 的截图，7-1 是 12:58 记的，同一天两段）。截图录入问题，T 里还原：她高亮的 heterotherrms 是笔记里多打了一个 r，原文是 heterotherms。截图下半部分是 7-3 的开头，只露出前几行、没有高亮，没算。classify 共 3 个 token：were classified（高亮）、classify（高亮）、neatly classified（高亮），三处都高亮了。ectotherm 共 2 个 token：Ectotherms（高亮）、an ectotherm（鱼那句，没高亮，按同一词元计生词）；endotherm 共 2 个 token：endotherms（高亮）、Hibernating mammals…are endotherms（没高亮，同一词元）；heterotherm 共 2 个 token：heterotherms（高亮）、Hibernators behave like heterotherms（没高亮，同一词元）。homeotherm 1 个 token（Homeotherms，高亮）。没有高亮的形容词 endothermic、homeothermic、ectothermic、heterothermic（共 9 个 token）是不同词元，按规则算已知，没计入生词；如果把它们也算不认识，识词率会降到约 82.6%。conserve 再次高亮按生词计（2020 16-5、2021 3-2 都是生词）。arousal 和 2020 30-1 的 arouse 是同一词族，不同词元，按生词计。metabolically 的词根 metabolic 在 2020 23-1 是生词；metabolism（没高亮）按已知。高亮了但按已会处理（短语，没计入）：as warm as that of。没有熟词僻义。词性标注：Ectotherms、Homeotherms、Hibernating 开头大写，标注没有出错，没有手动调整。 17:35 她补发了释义（见 own_meanings）：heterotherms 她写成 hetetotherms（拼错，已订正）；homeotherms 写“恒温”，应为“恒温动物”；neatly、metabolically 是副词，应带“地”；conserve 应为“节约、保存”。漏写 classify、homeo-。",
   "own_meanings": "Classified 被分类; misleading 误导的; skeletal 骨骼的; as warm as 和 x 一样温暖; that of 后者的(指代前面的 body temperature，即“……的体温”); ecto-外面; ectotherms 靠外界热源取暖动物(应为“外温动物”); therm 热; endo-内部; endotherms 内温动物; metabolically 通过新陈代谢(副词，应为“通过新陈代谢地”); homeotherms 恒温(应为“恒温动物”); heteros 另一个，不同(词根应写 hetero-); hetetotherms(应为 heterotherms) 变温动物; vertebrates 脊椎动物; invertebrates 无脊椎动物; neatly 干净利落(副词，应为“干净利落地、清清楚楚地”); hibernating 冬眠的; conserve 保存节约(应为“节约、保存”); arousal 苏醒; fluctuating 上下波动的。漏写：classify（把……分类；你只写了被动形式 Classified，高亮了 3 次）；homeo-（相似、同样）；neatly classified 整体（清清楚楚地被分类）。",
   "own_meanings_source": "截图 2026-12-05 17:35（笔记写于 2026-12-05 17:25 到 17:35 之间）"
+ },
+ {
+  "date": "2026-12-06",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "7-3",
+  "title": "Regulation of Body Temperature",
+  "kind": "日常",
+  "topic": "生物",
+  "tokens": 122,
+  "unknown": 11,
+  "polysemy": 1,
+  "rate": 9.0,
+  "unclear_rate": 9.8,
+  "content_types": 96,
+  "unknown_types": 10,
+  "polysemy_types": 1,
+  "high": 100.0,
+  "mid": 83.3,
+  "low": 36.4,
+  "band_types": {
+   "high": 61,
+   "mid": 24,
+   "low": 11
+  },
+  "words": "awaken, comparably, deprive, endothermic, flee, homeotherm, impose, optimal, reptile(×2 token), shrew",
+  "poly_words": "mercy",
+  "unknown_lemmas": [
+   "awaken",
+   "comparably",
+   "deprive",
+   "endothermic",
+   "flee",
+   "homeotherm",
+   "impose",
+   "optimal",
+   "reptile(×2 token)",
+   "shrew"
+  ],
+  "poly_lemmas": [
+   "mercy"
+  ],
+  "text": "Even endothermic homeotherms do not have truly constant body temperatures but rather a narrow range of body temperatures within which slight increases and decreases occur in extreme climates, during exercise, or even during sleep. The important feature is that birds and mammals can quickly adjust the body's mechanisms for retaining or releasing heat such that body temperature remains relatively stable. This provides the advantage that the body's chemical reactions are at optimal levels even when the environment imposes extreme challenges. The metabolic rate of a resting mammal, for example, is roughly six times greater than that of a comparably sized reptile. A suddenly awakened mammal is capable of intense activity even on a winter day, but an icy-cold reptile could be at the mercy of a predator because of the time required to warm itself and flee. Endothermy does have two major disadvantages, however. First, to produce sufficient heat by metabolic processes, endotherms must consume larger amounts of food. Small endotherms, such as shrews, must eat almost continually and may die if deprived of food for as little as a day. By contrast, many ectotherms, such as snakes, can go for weeks without eating. Second, endotherms run the risk of overheating during periods of intense activity, even in cold weather.",
+  "method_version": 1,
+  "source": "截图 2026-12-06 20:48（共 2 张）",
+  "note": "2021 套 Passage 7 Regulation of Body Temperature 的 7-3（Passage 7 的第 3 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-06（20:48 的截图，手机截的）。这段有两种高亮颜色：紫色（endothermic homeotherms、optimal levels、imposes）和青绿色（comparably、reptile、awakened、capable、mercy、flee、shrews、deprived、as little as a day）。颜色含义不明，我都当作她标过的词处理，已向她确认。截图录入问题，T 里还原：optimal levels 的高亮只盖到 optimal level，s 没盖到，按原文 optimal levels 取词；两张截图的最后部分重叠，已合并成完整段。reptile 共 2 个 token：comparably sized reptile（高亮）、icy-cold reptile（没高亮，同一词元，计生词）；reptile 在 7-1 已经是生词，再次高亮算一次。再次高亮按生词计：impose（2020 24-3、2021 4-3）、flee（2020 28-4）、optimal（2021 3-3）、homeotherm（7-2）、reptile（7-1）。endothermic 是新的高亮词形（7-2 的 endotherm 是生词，这里高亮的是形容词形式 endothermic），按生词计；没高亮的 Endothermy、endotherms（共 4 个 token）按已知，不计入。熟词僻义：mercy（at the mercy of 任……摆布；常见义怜悯）。高亮了但按已会处理（没计入）：capable（基础词）、as little as a day（短语）、optimal levels 里的 level。词性标注：Endothermy 被标成专名，没计入，按已知，对结果没有影响；flee 被标成名词，仍计为生词。"
  }
 ]
