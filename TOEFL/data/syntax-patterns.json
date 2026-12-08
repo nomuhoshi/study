@@ -20,7 +20,7 @@
   },
   {
    "id": "not-but",
-   "name": "not A but (rather) B",
+   "name": "not A but (rather) B / not only A but (also) B",
    "formula": "S do not have A but rather B：不是 A，而是 B",
    "how": "看到 not，往后找 but；but 后面才是作者想说的；A 和 B 是同一个位置的两项",
    "examples": [
@@ -28,6 +28,11 @@
      "passage": "2021 7-3",
      "sentence": "Even endothermic homeotherms do not have truly constant body temperatures｜ but rather a narrow range of body temperatures｜ within which slight increases and decreases occur｜ in extreme climates,｜ during exercise,｜ or even during sleep.",
      "skeleton": "homeotherms | do not have | A: truly constant body temperatures | but rather | B: a narrow range of body temperatures（后面 within which 修饰 range；in…, during…, or even during… 并列三个场合）"
+    },
+    {
+     "passage": "2021 8-3",
+     "sentence": "These major trends in the political and economic history of Latin America in the period extending from about 1820 to 1900｜ were accompanied by other changes｜ in the Latin American way of life and culture—｜notably,｜ the development of a powerful literature｜ that often sought｜ not only to mirror Latin American society｜ but to change it.",
+     "skeleton": "主干：These major trends | were accompanied by | other changes（in the … 说明哪方面的变化）；破折号后 notably 举出最突出的一个：the development of a powerful literature；that often sought 是定语从句，sought 后面 not only to mirror … but to change it 两个 to 动词并列，重点在 but 后面"
     }
    ]
   },
