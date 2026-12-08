@@ -221,6 +221,24 @@
      "skeleton": "the caudillo | ruled | with the aid of a coalition of lesser caudillos；each supreme in his region = 每个小考迪罗在自己地区里都是最高的"
     }
    ]
+  },
+  {
+   "id": "with-absolute",
+   "name": "with + 名词 + 分词（with 独立结构）",
+   "formula": "，with + 名词 + V-ing / V-ed：补充一个同时发生的情况或结果，名词是这个情况的“主语”",
+   "how": "逗号后出现 with，先找 with 后面的名词，再看它后面紧跟的 V-ing / V-ed：名词和分词之间是“主谓”关系（名词在做 / 被做那件事）；整块是补充说明，不影响主句",
+   "examples": [
+    {
+     "passage": "2021 8-3",
+     "sentence": "Thus,｜ by 1900｜ a new structure of dependency, or colonialism,｜ had arisen,｜ called neocolonialism,｜ with Great Britain and, later, the United States｜ replacing Spain and Portugal｜ as the dominant powers in the area.",
+     "skeleton": "主干：a new structure of dependency | had arisen（called neocolonialism 是过去分词，说它叫新殖民主义）；with + Great Britain and the United States（并列的名词）+ replacing Spain and Portugal（它们在取代西班牙和葡萄牙）+ as the dominant powers（作为主导势力）"
+    },
+    {
+     "passage": "2020 29-2",
+     "sentence": "The incredible scale of the task required him to execute each scene in patchwork,｜ with about five square meters worth of wet plaster applied per giornata, or \"day's work.\"",
+     "skeleton": "主干：scale | required | him to execute each scene；with + five square meters worth of wet plaster + applied（被涂上）per giornata：每个“一天工作量”涂约五平方米的湿灰泥"
+    }
+   ]
   }
  ]
 }
