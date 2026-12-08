@@ -5809,5 +5809,46 @@
   "note": "2021 套 Passage 8 Latin America in the Nineteenth Century 的 8-2（Passage 8 的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-08（11:56 的截图）。截图下半部分是 8-3 的开头，只露出前几行、没有高亮，没算；截图最上面残留了她 8-1 笔记里的 “interregional 地区之间的”，再次高亮按生词计：aid（2020 16-2）、constitution（2020 16-3 constitute）、seek（sought，2020 28-5）、retain（2021 6-1）、advocate（2020 18-3）、liberalism（2021 4-3）、facility（2020 24-1、27-7、2021 4-2 的 facilitate 是同一词族）。手动调整：caudillo 共 4 个 token（the caudillo、the caudillo、lesser caudillos、the caudillos），最后一个被标成专名，手动补 +1；Liberalism 被标成专名，手动补 +1 词 +1 生词；Conservatism 被标成专名，手动补 +1 词（已知，按“conservatives、conservative 她没标”处理）。熟词僻义：factor（因素；2020 18-2）、display（displayed some regard for 表现出；共 2 个 token，第二处 Neither party displayed 没高亮，同一词元）、bear（bearing such labels 带有；2020 18-3）、draw（drew support 获得；2020 12-5、12-6、28-3）、arrangement（social arrangements 制度、安排；2021 4-2）、favor（favored 支持；2020 21-1、2021 6-2）、lay（lay control 非宗教的，标成 lie 的动词形式，也计 1 个）、pace（速度；8-1 里她在 sluggish pace 里标过，当时按已会，这里单独高亮，按熟词僻义）。高亮了但按已会处理（没计入）：from、Latin、violence（基础词）、conservatives（conservative 她没标）、used to、and an end（短语）、social。 她 14:25 补发了释义（见 own_meanings）：dictatorship 写“独裁者”不准确，应为“独裁统治”；liberal 是形容词，应为“自由主义的、自由派的”；favored 只取句中“支持”；adverse 写成“不利地”不准确；and an end 应为“以及……的终结”；facilities 拼错（facilityies）。漏写 Latin、from、caudillo。",
   "own_meanings": "adverse factors 不利的因素(adverse 单独写成“不利地”不准确，它是形容词，意思是“不利的”); violence 暴力; dictatorship 独裁者(应为“独裁统治”，独裁者是 dictator); constitution 宪法; with the aid of 在……的帮助下; coalition 联盟; supreme 最高的; displayed 表现出; ideology 意识形态; bearing 带有; Liberalism 自由主义; liberal 自由主义(应为“自由主义的、自由派的”，liberal 是形容词，自由主义是 liberalism); drew 获得; allies 盟友; provincial 外省的; conservatives 保守派; sought to do→sought 试图做; retain 保留; social arrangements 社会制度; advocated 提倡; favored 支持偏好(应为“支持”，句中只取这一个意思); federal form 联邦制的形式; lay 世俗的; and an end 并且终结(应为“以及……的终结”，原文是 and an end to special privileges…); clergy 神职人员; peasantry 农民阶级; tempo 速度; used to 被用来; facilities needed(原写 facilityies) 所需要的设施; modernize 使现代化; pace 速度。漏写：Latin（拉丁美洲的，Latin American）、from（from about 1820 to about 1870 = 从约 1820 年到约 1870 年）、caudillo（考迪罗，拉美的军事强人，文中括号 strongman）。多写：liber（自由，liberal 的词根）、peasant（农民）不是高亮词，没有收进题库。",
   "own_meanings_source": "截图 2026-12-08 14:22（14:25 发来）"
+ },
+ {
+  "date": "2026-12-08",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "8-3",
+  "title": "Latin America in the Nineteenth Century",
+  "kind": "日常",
+  "topic": "历史",
+  "tokens": 127,
+  "unknown": 5,
+  "polysemy": 2,
+  "rate": 3.9,
+  "unclear_rate": 5.5,
+  "content_types": 109,
+  "unknown_types": 5,
+  "polysemy_types": 1,
+  "high": 97.4,
+  "mid": 95.7,
+  "low": 62.5,
+  "band_types": {
+   "high": 78,
+   "mid": 23,
+   "low": 8
+  },
+  "words": "fluctuation, sector, sidedness(one-sidedness 合并成 1 个 token), stagnant, vulnerable",
+  "poly_words": "order(×2 token)",
+  "unknown_lemmas": [
+   "fluctuation",
+   "sector",
+   "sidedness(one-sidedness 合并成 1 个 token)",
+   "stagnant",
+   "vulnerable"
+  ],
+  "poly_lemmas": [
+   "order(×2 token)"
+  ],
+  "text": "Extreme one-sidedness was a feature of the new economic order in which one or two products became the basis of each country's prosperity, making these commodities highly vulnerable to fluctuations in world demand and price while other sectors of the economy remained stagnant. The late nineteenth-century expansion was accompanied by a steady growth of foreign control over the natural and human-made resources of the region. Thus, by 1900 a new structure of dependency, or colonialism, had arisen, called neocolonialism, with Great Britain and, later, the United States replacing Spain and Portugal as the dominant powers in the area. The new economic order demanded peace and continuity in government, and after 1870 political conditions in Latin America did, in fact, grow more stable. Old party lines dissolved as conservatives adopted the dogma of science and progress, while liberals abandoned their concern with constitutional methods and civil liberties (protections for individuals against unjust government interference) in favor of an interest in material prosperity. The cycle of dictatorship and revolution continued in many lands, but the revolutions became less frequent and less devastating. These major trends in the political and economic history of Latin America in the period extending from about 1820 to 1900 were accompanied by other changes in the Latin American way of life and culture—notably, the development of a powerful literature that often sought not only to mirror Latin American society but to change it.",
+  "method_version": 1,
+  "source": "截图 2026-12-08 14:26",
+  "note": "2021 套 Passage 8 Latin America in the Nineteenth Century 的 8-3（Passage 8 的第 3 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-08（14:26 的截图，只截了第一句，整段只有这一句有高亮；14:24 的整段截图没有高亮）。注意：识别率 96.1% 明显高于她平时，可能还没标完，她如果再补标，我再更新。再次高亮按生词计：sector（2021 5-3）、stagnant（stagnated 在 2021 8-1 是生词，这里是形容词形式，词元不同，按新高亮计）、vulnerable（2020 14-2）、fluctuation（2021 7-2）。one-sidedness 被 spaCy 拆成 one、-、sidedness，手动合并成 1 个 token，按生词。熟词僻义：order（new economic order 经济体系、秩序；2020 28-5、2021 4-2、5-2；共 2 个 token，第二处 The new economic order 没高亮，同一词元）。没高亮的难词（dogma、devastating、neocolonialism、dependency 等）按已会处理，不计入。"
  }
 ]

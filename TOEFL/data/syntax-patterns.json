@@ -69,6 +69,11 @@
    "how": "把 which 换回前面的名词，放进从句里还原：within which slight increases occur = slight increases occur within the range",
    "examples": [
     {
+     "passage": "2021 8-3",
+     "sentence": "Extreme one-sidedness was a feature of the new economic order｜ in which one or two products became the basis of each country's prosperity,｜ making these commodities highly vulnerable to fluctuations in world demand and price｜ while other sectors of the economy remained stagnant.",
+     "skeleton": "主干：one-sidedness | was | a feature of the new economic order；in which 从句 = one or two products became the basis … in that order（在这种体系里，一两种产品成为各国繁荣的基础）；making … 是分词补充结果；while 对比其他部门"
+    },
+    {
      "passage": "2021 7-1",
      "sentence": "Most animals have an upper limit of body temperature｜ at which they can survive.",
      "skeleton": "Most animals | have | an upper limit…；at which they can survive = they can survive at that limit"
