@@ -3,12 +3,6 @@
   "parallel"
  ],
  "next_index": 1,
- "pending_exercise": {
-  "pattern": "parallel",
-  "passage": "2021 7-1",
-  "sentence": "However,｜ many insects,｜ such as the woolly caterpillar,｜ a few species of amphibian｜ such as the wood frog,｜ and a very small number of reptiles｜ such as the painted turtle,｜ can block crystal formation｜ in their cells.",
-  "question": "① 找出主干（主语、谓语、宾语）；② 并列的是哪三项；③ such as 引出的是什么",
-  "answer": "主语是并列的三项：many insects（such as the woolly caterpillar）、a few species of amphibian（such as the wood frog）、a very small number of reptiles（such as the painted turtle）；谓语 can block；宾语 crystal formation；in their cells 说明地点。三个主语都靠 and 前的逗号并列；such as … 引出的是各类里的具体例子，可以先跳过"
- },
- "note": "每次新段落拆解后：先公布上次练习答案，再讲下一个结构（按 next_index 顺序，讲完一轮后随机），再出一道新练习。"
+ "pending_exercise": null,
+ "note": "2026-12-08 她说不要练习：以后只讲结构，不出练习题，也不用公布答案。每次新段落拆解后，在最后那条回复里（复习块之后、英文纠正之前）讲下一个结构（按 next_index 顺序，讲完一轮后随机；这段新拆解里正好有的结构优先），用她读过的原文做例句。"
 }
