@@ -1,0 +1,221 @@
+{
+ "patterns": [
+  {
+   "id": "parallel",
+   "name": "并列 / 排比（A, B, and C）",
+   "formula": "动词或介词后面跟着 A, B, C, and D，几项结构一样，做同一个成分",
+   "how": "先找最后一个 and 和前面的逗号，往回数出所有同类项；括号和 such as 是插入，先跳过；再看它们共同依附的那个词（动词或介词）",
+   "examples": [
+    {
+     "passage": "2021 8-2",
+     "sentence": "Liberals usually advocated｜ a federal form of government (in which power is distributed between a central government and regional authorities),｜ guarantees of individual rights,｜ lay (nonreligious) control of education,｜ and an end to special privileges for the clergy and military.",
+     "skeleton": "Liberals | advocated | ① a federal form of government ② guarantees of individual rights ③ lay control of education ④ an end to special privileges…（四个宾语并列，括号只是解释 ①）"
+    },
+    {
+     "passage": "2021 8-1",
+     "sentence": "The sluggish pace of economic activity and the relative absence of interregional trade and true national markets｜ encouraged｜ local self-sufficiency,｜ isolation,｜ political instability,｜ and even chaos.",
+     "skeleton": "主语 = pace … and absence …（两个名词并列）| encouraged | 四个宾语并列：self-sufficiency, isolation, instability, chaos（and even = 甚至，递进到最强的一项）"
+    }
+   ]
+  },
+  {
+   "id": "not-but",
+   "name": "not A but (rather) B",
+   "formula": "S do not have A but rather B：不是 A，而是 B",
+   "how": "看到 not，往后找 but；but 后面才是作者想说的；A 和 B 是同一个位置的两项",
+   "examples": [
+    {
+     "passage": "2021 7-3",
+     "sentence": "Even endothermic homeotherms do not have truly constant body temperatures｜ but rather a narrow range of body temperatures｜ within which slight increases and decreases occur｜ in extreme climates,｜ during exercise,｜ or even during sleep.",
+     "skeleton": "homeotherms | do not have | A: truly constant body temperatures | but rather | B: a narrow range of body temperatures（后面 within which 修饰 range；in…, during…, or even during… 并列三个场合）"
+    }
+   ]
+  },
+  {
+   "id": "far-from",
+   "name": "Far from V-ing, S actually …（远非……反而……）",
+   "formula": "Far from + 名词/V-ing，S 反而……：和预期相反",
+   "how": "Far from 开头的部分是反预期，逗号后面才是真正的主句，常带 actually / in fact",
+   "examples": [
+    {
+     "passage": "2021 8-1",
+     "sentence": "Far from diminishing,｜ the influence of the landed aristocracy (established upper social class)｜ actually increased.",
+     "skeleton": "Far from diminishing（远没有减弱）, | the influence of the aristocracy | actually increased（反而增强）"
+    }
+   ]
+  },
+  {
+   "id": "such-that",
+   "name": "such that / so that（以致、使得）",
+   "formula": "……，such that/so that + 从句：前面的动作导致后面的结果",
+   "how": "such that 前面是方式或原因，后面是结果；so that 同理，也可表目的",
+   "examples": [
+    {
+     "passage": "2021 7-3",
+     "sentence": "The important feature is that birds and mammals can quickly adjust the body's mechanisms for retaining or releasing heat｜ such that body temperature remains relatively stable.",
+     "skeleton": "The important feature | is | that 从句（主句：birds and mammals can quickly adjust the mechanisms）+ such that 结果（所以体温保持稳定）；retaining or releasing 是并列"
+    },
+    {
+     "passage": "2021 7-1",
+     "sentence": "The glucose stored in the liver enters the blood and the cells,｜ lowering their freezing point｜ so that the cells do not freeze solid.",
+     "skeleton": "The glucose | enters | the blood and the cells（并列），lowering … 是分词表伴随结果，so that 引出最终结果"
+    }
+   ]
+  },
+  {
+   "id": "prep-which",
+   "name": "介词 + which 的定语从句",
+   "formula": "名词 + in/at/within/by + which + 完整句：which 指代前面的名词，介词属于后面的动词",
+   "how": "把 which 换回前面的名词，放进从句里还原：within which slight increases occur = slight increases occur within the range",
+   "examples": [
+    {
+     "passage": "2021 7-1",
+     "sentence": "Most animals have an upper limit of body temperature｜ at which they can survive.",
+     "skeleton": "Most animals | have | an upper limit…；at which they can survive = they can survive at that limit"
+    },
+    {
+     "passage": "2021 8-2",
+     "sentence": "…a federal form of government (in which power is distributed between a central government and regional authorities)…",
+     "skeleton": "in which power is distributed… = power is distributed in that form of government"
+    }
+   ]
+  },
+  {
+   "id": "while",
+   "name": "while / whereas 对比",
+   "formula": "A 做什么，while B 做什么：两边结构对称，用来对比",
+   "how": "先看 while 两边的主语是不是一对对立的词，再看谓语是否对应：A-depend on，B-use",
+   "examples": [
+    {
+     "passage": "2021 7-2",
+     "sentence": "Ectotherms depend on external heat sources｜ to warm their bodies,｜ while endotherms use their own metabolically generated heat｜ to warm themselves.",
+     "skeleton": "Ectotherms | depend on | external heat sources（外部）|| while || endotherms | use | their own heat（内部）；两边都带 to warm…"
+    }
+   ]
+  },
+  {
+   "id": "for-because",
+   "name": "for 引导原因句（因为）",
+   "formula": "主句，for + 完整句：这里的 for 是连词，相当于 because，前面有逗号",
+   "how": "看到逗号 + for + 主语 + 谓语，就是 for 当“因为”用；原因句里可能还有并列的 and",
+   "examples": [
+    {
+     "passage": "2021 8-1",
+     "sentence": "Economic life stagnated,｜ for the anticipated large-scale influx of foreign capital did not materialize,｜ and the European demand for Latin American staples｜ remained far below expectations.",
+     "skeleton": "主句：Economic life stagnated | for（因为）| ① the influx … did not materialize ② and the demand … remained far below expectations（两个原因并列）"
+    },
+    {
+     "passage": "2021 8-1",
+     "sentence": "They faced immense obstacles,｜ for independence was not accompanied by economic and social changes｜ that could spur rapid progress.",
+     "skeleton": "They faced immense obstacles | for（因为）independence was not accompanied by changes | that could spur…（定语从句修饰 changes）"
+    }
+   ]
+  },
+  {
+   "id": "participle",
+   "name": "分词短语作状语 / 后置修饰",
+   "formula": "V-ing / V-ed + …，放在句首、句中或句末，补充伴随、结果或修饰名词",
+   "how": "先找真正的谓语动词，没有 and/but 连接又冒出来的 V-ing，通常就是分词；它的逻辑主语一般是主句主语",
+   "examples": [
+    {
+     "passage": "2021 8-2",
+     "sentence": "Political parties,｜ bearing such labels as \"conservative\" and \"liberal,\"｜ were active in most of the new states.",
+     "skeleton": "Political parties | were active（主干）；bearing such labels… 是插入的分词短语，说明 parties 带着什么名号"
+    },
+    {
+     "passage": "2021 7-1",
+     "sentence": "The glucose stored in the liver enters the blood and the cells,｜ lowering their freezing point…",
+     "skeleton": "stored in the liver 是过去分词，修饰 glucose；lowering… 是现在分词，表伴随结果"
+    }
+   ]
+  },
+  {
+   "id": "no-matter",
+   "name": "no matter what / Whatever（无论……）",
+   "formula": "no matter what/how/which + 句子；Whatever + 名词 + 句子，主句：让步",
+   "how": "先把让步部分整块拿掉，剩下的就是主句；让步部分常常自己带一个完整句子",
+   "examples": [
+    {
+     "passage": "2021 8-2",
+     "sentence": "Its symbol was the caudillo (strongman),｜ whose power was always based on force,｜ no matter what kind of constitution the country had.",
+     "skeleton": "Its symbol | was | the caudillo；whose power… 修饰 caudillo；no matter what kind of constitution the country had = 无论国家有什么样的宪法"
+    },
+    {
+     "passage": "2021 8-2",
+     "sentence": "Whatever their methods,｜ the caudillos generally displayed some regard｜ for republican (representative government) ideology and institutions.",
+     "skeleton": "Whatever their methods（不管他们用什么手段）, | the caudillos | displayed | some regard for … ideology and institutions（ideology 和 institutions 并列）"
+    }
+   ]
+  },
+  {
+   "id": "that-of",
+   "name": "that of / those of（代指前面的名词，避免重复）",
+   "formula": "A is greater than that of B：that = 前面出现过的 the + 名词，of B 是它的限定",
+   "how": "看 that 前面的比较对象，回头找 that 代指的是哪个名词，把它还原出来",
+   "examples": [
+    {
+     "passage": "2021 7-3",
+     "sentence": "The metabolic rate of a resting mammal,｜ for example,｜ is roughly six times greater｜ than that of a comparably sized reptile.",
+     "skeleton": "The metabolic rate of a resting mammal | is six times greater than | that (= the metabolic rate) of a comparably sized reptile"
+    },
+    {
+     "passage": "2021 7-2",
+     "sentence": "…a body temperature｜ during daylight hours｜ that is at least as warm as that of warm-blooded animals｜ like birds and mammals.",
+     "skeleton": "as warm as that of warm-blooded animals：that = the body temperature"
+    }
+   ]
+  },
+  {
+   "id": "double-by",
+   "name": "被动句里的两个 by（别搞混）",
+   "formula": "was V-ed by A by B：第一个 by 引出动作的原因，后一个 by 引出施动者",
+   "how": "先找 was + 过去分词，再看每个 by 后面是什么：by the destruction = 被这个破坏所抵消；by goods = 破坏是由这些货物造成的",
+   "examples": [
+    {
+     "passage": "2021 8-1",
+     "sentence": "Free trade brought increased commercial activity to the coasts,｜ but this increase was offset｜ by the near destruction of some local craft industries｜ by cheap, factory-made European goods.",
+     "skeleton": "this increase | was offset | by the near destruction of local craft industries（抵消它的力量）| by cheap European goods（破坏是由这些货物造成的）"
+    }
+   ]
+  },
+  {
+   "id": "part-neg",
+   "name": "Not all … can be …（部分否定）",
+   "formula": "Not all + 名词 + 谓语：不是所有都……（意思是有些是，有些不是）",
+   "how": "not 和 all 放在一起，是“不是全都”；不要翻成“所有都不”",
+   "examples": [
+    {
+     "passage": "2021 7-2",
+     "sentence": "Not all animals,｜ however,｜ can be neatly classified｜ into two categories｜ at all times.",
+     "skeleton": "Not all animals | can be neatly classified into two categories | at all times（有些动物不能总被干净地分成两类）"
+    }
+   ]
+  },
+  {
+   "id": "if-ellipsis",
+   "name": "if / when + 过去分词（省略主语和 be）",
+   "formula": "……may die if deprived of food = if they are deprived of food",
+   "how": "从句里没有主语也没有 be，只有 if/when/although + 过去分词或形容词，主语和主句主语相同",
+   "examples": [
+    {
+     "passage": "2021 7-3",
+     "sentence": "Small endotherms,｜ such as shrews,｜ must eat almost continually｜ and may die｜ if deprived of food｜ for as little as a day.",
+     "skeleton": "Small endotherms | must eat … and may die（两个谓语并列）| if (they are) deprived of food | for as little as a day"
+    }
+   ]
+  },
+  {
+   "id": "each-adj",
+   "name": "名词, each + 形容词短语（附带说明）",
+   "formula": "……of lesser caudillos, each supreme in his region：每一个……",
+   "how": "逗号后面 each + 形容词/介词短语，没有动词，是对前面复数名词的补充说明（独立结构）",
+   "examples": [
+    {
+     "passage": "2021 8-2",
+     "sentence": "Usually,｜ the caudillo ruled with the aid of a coalition of lesser caudillos,｜ each supreme in his region.",
+     "skeleton": "the caudillo | ruled | with the aid of a coalition of lesser caudillos；each supreme in his region = 每个小考迪罗在自己地区里都是最高的"
+    }
+   ]
+  }
+ ]
+}
