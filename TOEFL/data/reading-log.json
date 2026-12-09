@@ -5869,5 +5869,53 @@
   "note": "2021 套 Passage 8 Latin America in the Nineteenth Century 的 8-3（Passage 8 的第 3 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-08。她分四次标：14:26 标了第一句（one-sidedness、order、vulnerable to fluctuations、sectors、stagnant），14:31 标了第二、三句（over the、human-made、dependency、colonialism、arisen、neocolonialism、Portugal），14:36 标了第四、五句（demanded、continuity、party lines dissolved as conservatives、dogma、progress、concern、constitutional methods、civil liberties、unjust）；14:37 标了第六、七句（dictatorship、extending、way of life and culture—notably,、literature、mirror），整段到此标完。14:24 的整段截图当时没有高亮。再次高亮按生词计：sector（2021 5-3）、stagnant（stagnated 在 2021 8-1 是生词，这里是形容词形式，词元不同，按新高亮计）、vulnerable（2020 14-2）、fluctuation（2021 7-2）。constitutional（8-2 的 constitution 是生词，这里是新高亮的形容词形式，按 7-3 endothermic 的规则按生词计）。liberty（liberties 在 civil liberties 里，词根 liber 她在 8-2 写过，但 liberty 本身没标过，按生词）。复合词合并：one-sidedness 被 spaCy 拆成 one、-、sidedness，手动合并成 1 个 token；human-made 被拆成 human、-、made，合并成 1 个 token（实词数比自动结果少 1），都按生词。熟词僻义：order（new economic order 经济体系、秩序；2020 28-5、2021 4-2、5-2；共 2 个 token，第二处 The new economic order 没高亮，同一词元）；demand（demanded peace 要求；2020 18-1；共 2 个 token，world demand 没高亮，同一词元）；dissolve（party lines dissolved 消解，常见义是溶解；6-3 里 dissolved in water 没标按已知）；concern（concern with 关注；2020 16-4）。高亮了但按已会处理（没计入）：over the（control over the… 固定搭配，基础词）、Portugal（专有名词）、progress（基础词，8-1 里也出现过）、civil（基础词）、methods（基础词）、conservatives（8-2 里已按已知）、party lines。没高亮的难词（devastating 等）按已会处理，不计入。 第六、七句：dictatorship（2021 8-2）、notably（2021 6-1）再次高亮按生词计；extend（extending from … to … 延续，常见义延长）、mirror（动词，反映；常见义镜子）按熟词僻义；literature、way of life 高亮了但按已会处理（基础词，没计入）。",
   "own_meanings": "control over X→control over 对 X 的控制; human-made 人造的; dependency 依附(也可以说“依附关系”); colonialism 殖民主义; arisen 出现; neo-新; neocolonialism 新殖民主义; Portugal 葡萄牙。她 14:36 的截图顶部被遮住，只看到这几行；上面几行（大约是 one-sidedness、order、vulnerable to fluctuations、sectors、stagnant 的释义）没截到，第四、五句的释义还没写。",
   "own_meanings_source": "截图 2026-12-08 14:36（不完整）"
+ },
+ {
+  "date": "2026-12-09",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "9-1",
+  "title": "The Meaning of Upper Paleolithic Art",
+  "kind": "日常",
+  "topic": "考古",
+  "tokens": 150,
+  "unknown": 16,
+  "polysemy": 0,
+  "rate": 10.7,
+  "unclear_rate": 10.7,
+  "content_types": 113,
+  "unknown_types": 14,
+  "polysemy_types": 0,
+  "high": 97.4,
+  "mid": 85.2,
+  "low": 20.0,
+  "band_types": {
+   "high": 76,
+   "mid": 27,
+   "low": 10
+  },
+  "words": "anthropologist, archaeological, carve, engrave, figurine, influx, intruder, magnificent, paleolithic(×2 token，其中 1 个被标成专名，手动补), region(×2 token), rightful, sacred, unmoved, witness",
+  "poly_words": "",
+  "unknown_lemmas": [
+   "anthropologist(被标成专名，手动补 1 token)",
+   "archaeological",
+   "carve",
+   "engrave",
+   "figurine",
+   "influx",
+   "intruder",
+   "magnificent",
+   "paleolithic(×2 token，其中 1 个被标成专名，手动补)",
+   "region(×2 token)",
+   "rightful",
+   "sacred",
+   "unmoved",
+   "witness"
+  ],
+  "poly_lemmas": [],
+  "text": "The period beginning 40,000 years ago (the Upper Paleolithic) witnessed a marked increase in human artistic and symbolic expression. At about this time, a large number of statues carved from bone or stone begin to appear in the archaeological record, as do magnificent paintings of animals that were hunted and animals that were not, as well as other images on cave walls and ceilings. It is difficult for modern viewers to remain unmoved by these images, but what did these works mean to their creators and why did they create them? Some researchers regard Paleolithic artwork as part of a system of communication of ideas—a system that uses animals and geometric patterns as symbols, the specific meaning of which may be lost forever. Anthropologist Meg Conkey views the 1,200 bones engraved with abstract geometric patterns at Altamira Cave, Spain, as the identifying symbols—the \"flags\"—of different groups of people who came together at the cave during certain periods. Archaeologist Michael Joachim views the cave paintings of northern Spain and southern France (the so-called Franco-Cantabrian region) as symbols marking territory. Social stresses that accompanied the population influx into the region during the period beginning 25,000 years ago may have resulted in the need to mark territory with symbols of ownership. Painting animals—probably the most important resources of a territory—within a sacred place in the territory, like a cave, might have served to announce to intruders the rightful ownership of the surrounding lands. Archaeologist Clive Gamble views the small stone statues of female figures, known as Venus figurines, as a symbolic social glue, helping to maintain social connections between geographically distant groups through a common religion and art style.",
+  "method_version": 1,
+  "source": "截图 2026-12-09 12:09",
+  "note": "2021 套 Passage 9 The Meaning of Upper Paleolithic Art 的 9-1（Passage 9 的第 1 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-09（12:09 的截图，整段 9-1 都已标完；9-2 刚露出开头没有高亮）。标题里的 Upper Paleolithic 也高亮了，标题不算正文，但正文里 Paleolithic 出现 2 次（(the Upper Paleolithic)、Paleolithic artwork），按同一词元各计 1 个生词。再次高亮按生词计：witness（2020 29-3）、carve（2020 21-2）、influx（2021 8-1）、region（2021 8-1，共 2 个 token，Franco-Cantabrian region 和 the region 同一词元）、paleolithic（2021 1-1）。手动调整（spaCy 标成专名）：Paleolithic 第一处（(the Upper Paleolithic)）+1 词 +1 生词；Anthropologist 句首 +1 词 +1 生词；Archaeologist 共 2 处 +2 词（没高亮，按已知）；Upper 也是专名没计入。高亮了但按已会处理（没计入）：statues（statue，mid 词但不像生词，只有 carved 是生词）、record（基础词）、cave walls（基础词）、as do（倒装结构）、resulted in（基础短语）、Venus（专名）。这段没有熟词僻义；witnessed 在 2020 29-3 已是生词，这里主语是“一个时期”，仍按生词。"
  }
 ]
