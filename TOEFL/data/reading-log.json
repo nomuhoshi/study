@@ -5917,5 +5917,53 @@
   "method_version": 1,
   "source": "截图 2026-12-09 12:09",
   "note": "2021 套 Passage 9 The Meaning of Upper Paleolithic Art 的 9-1（Passage 9 的第 1 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-09（12:09 的截图，整段 9-1 都已标完；9-2 刚露出开头没有高亮）。标题里的 Upper Paleolithic 也高亮了，标题不算正文，但正文里 Paleolithic 出现 2 次（(the Upper Paleolithic)、Paleolithic artwork），按同一词元各计 1 个生词。再次高亮按生词计：witness（2020 29-3）、carve（2020 21-2）、influx（2021 8-1）、region（2021 8-1，共 2 个 token，Franco-Cantabrian region 和 the region 同一词元）、paleolithic（2021 1-1）。手动调整（spaCy 标成专名）：Paleolithic 第一处（(the Upper Paleolithic)）+1 词 +1 生词；Anthropologist 句首 +1 词 +1 生词；Archaeologist 共 2 处 +2 词（没高亮，按已知）；Upper 也是专名没计入。高亮了但按已会处理（没计入）：statues（statue，mid 词但不像生词，只有 carved 是生词）、record（基础词）、cave walls（基础词）、as do（倒装结构）、resulted in（基础短语）、Venus（专名）。这段没有熟词僻义；witnessed 在 2020 29-3 已是生词，这里主语是“一个时期”，仍按生词。"
+ },
+ {
+  "date": "2026-12-10",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "9-2",
+  "title": "The Meaning of Upper Paleolithic Art",
+  "kind": "日常",
+  "topic": "考古",
+  "tokens": 95,
+  "unknown": 13,
+  "polysemy": 2,
+  "rate": 13.7,
+  "unclear_rate": 15.8,
+  "content_types": 73,
+  "unknown_types": 12,
+  "polysemy_types": 1,
+  "high": 95.6,
+  "mid": 75.0,
+  "low": 25.0,
+  "band_types": {
+   "high": 45,
+   "mid": 20,
+   "low": 8
+  },
+  "words": "aggressive, carnivore, contradict, depict(×2 token), exploit, panther, perspective, proportion, reindeer, rhinoceros, stunning, woolly",
+  "poly_words": "remain(remains ×2 token，其中 1 个被标成助动词，手动补)",
+  "unknown_lemmas": [
+   "aggressive",
+   "carnivore",
+   "contradict",
+   "depict(×2 token)",
+   "exploit",
+   "panther",
+   "perspective",
+   "proportion",
+   "reindeer",
+   "rhinoceros",
+   "stunning",
+   "woolly"
+  ],
+  "poly_lemmas": [
+   "remain(remains ×2 token，其中 1 个被标成助动词，手动补)"
+  ],
+  "text": "More recently, researchers Patricia Rice and Ann Paterson have returned to a more economic perspective. Their statistical analysis of the numbers and kinds of animals seen on cave walls in the European Upper Paleolithic shows interesting correlations with the collections of animal remains found at habitation sites in Spain and France. Small, non-aggressive animals such as reindeer and red deer were important in the diet of the cave painters and seem to have been depicted on cave walls in proportion to their economic importance. In addition, animals whose remains are found less often at archaeological sites, but that were impressive, dangerous, and produced large quantities of meat when they were successfully hunted, were commonly included in the artwork as well. So it would appear that cave painters wanted to depict animals that were important food sources. However, the relatively recently discovered Chauvet Cave contradicts this pattern, with its stunning depictions of animals not known to have been exploited for food by Paleolithic Europeans, including carnivores like lions, bears, and panthers, as well as woolly rhinoceroses.",
+  "method_version": 1,
+  "source": "截图 2026-12-10 16:40（两张，上下衔接）",
+  "note": "2021 套 Passage 9 The Meaning of Upper Paleolithic Art 的 9-2（Passage 9 的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-10（16:40 的两张截图，手机截的，下半张接上上半张，整段都已标完；两张的中间部分重叠，已合并）。距离 9-1（12-09）隔了一天。再次高亮按生词计：depict（2020 28-2，depicted 和 wanted to depict 共 2 个 token，同一词元）、proportion（2020 22-1）、contradict（2020 12-8）、stun（2021 2-3，这里是形容词 stunning，词元不同，按新高亮计）、exploit（2020 18-1、2021 8-1）、woolly（2021 7-1，被标成副词，仍计 1 个生词）。手动调整：第一处 animal remains 被 spaCy 标成助动词，没计入，手动补 +1 词 +1 熟词僻义；Paleolithic、Upper 是专名没计入，这段里 Paleolithic 没高亮，按已知。熟词僻义：remain（remains 作名词“遗骸”，2020 15-5、17-4、18-1、23-4、2021 1-3 都按熟词僻义；共 2 个 token，两处都是名词，第二处 whose remains 没高亮，同一词元）。高亮了但按已会处理（没计入）：non-（non-aggressive 的前缀，aggressive 本身计生词）、known 等基础词。没高亮的 habitation、correlations、statistical、impressive 等按已会处理，不计入。"
  }
 ]
