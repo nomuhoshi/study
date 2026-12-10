@@ -6,6 +6,7 @@ V = {'AA':'ɑ','AE':'æ','AH':'ə','AO':'ɔ','AW':'aʊ','AY':'aɪ','EH':'ɛ','ER
 K = {'B':'b','CH':'tʃ','D':'d','DH':'ð','F':'f','G':'ɡ','HH':'h','JH':'dʒ','K':'k','L':'l','M':'m','N':'n','NG':'ŋ','P':'p','R':'r','S':'s','SH':'ʃ','T':'t','TH':'θ','V':'v','W':'w','Y':'j','Z':'z','ZH':'ʒ'}
 ONSETS = {'pl','pr','bl','br','tr','dr','kl','kr','ɡl','ɡr','fl','fr','θr','ʃr','sp','st','sk','sm','sn','sl','sw','tw','kw','ɡw','spl','spr','str','skr','skw','sf','hj','kj','pj','bj','fj','mj','nj','vj','tj','dj','sj','lj','θj','zj'}
 MANUAL = {
+ 'neocolonialism':'ˌnioʊkəˈloʊniəˌlɪzəm','rhinoceroses':'raɪˈnɑsərəsɪz','one-sidedness':'ˌwənˈsaɪdɪdnəs',
  'outpouring':'ˈaʊtˌpɔrɪŋ',
  'arousal':'əˈraʊzəl','misleading':'mɪsˈlidɪŋ',
  'ectotherms':'ˈɛktəˌθɝmz','endotherms':'ˈɛndoʊˌθɝmz','heterotherms':'ˈhɛtəroʊˌθɝmz','homeotherms':'ˈhoʊmiəˌθɝmz','hibernating':'ˈhaɪbɚˌneɪtɪŋ','metabolically':'ˌmɛtəˈbɑlɪkli',
@@ -49,7 +50,7 @@ def _word(w):
             out += ''.join(cons[:len(cons) - k]) + mark + ''.join(cons[len(cons) - k:])
         out += s[1]; cons = []
     return out + ''.join(cons)
-WEAK = {'a':'ə','an':'ən','of':'əv','the':'ðə','to':'tə','in':'ɪn','on':'ɑn','at':'æt','as':'æz','and':'ən','for':'fɚ','with':'wɪð','by':'baɪ','from':'frəm','or':'ɚ'}
+WEAK = {'a':'ə','an':'ən','of':'əv','the':'ðə','to':'tə','in':'ɪn','on':'ɑn','at':'æt','as':'æz','and':'ən','for':'fɚ','with':'wɪð','by':'baɪ','from':'frəm','or':'ɚ','have':'həv','been':'bɪn','not':'nɑt','known':'noʊn'}
 def ipa(text):
     ws = re.findall(r"[A-Za-z']+", text)
     if len(ws) == 1: return _word(ws[0])
