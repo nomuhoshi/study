@@ -6069,6 +6069,55 @@
   "text": "England was the first nation in Europe to develop a social structure that strongly supported the innovation and economic growth we associate with modern times. England's advantages were many, some of them deeply rooted in geography and history. This comparatively small realm contained an excellent balance of resources. The plain to the south and east, where traditional centers of English settlement concentrated, was fertile and productive. The uplands to the north and west possessed rich deposits of coal and iron, and their streams had powered flour mills for hundreds of years. Proximity to the sea was another natural advantage. No part of the island kingdom was distant from the coast. At a time when water transport offered the sole economical means for moving commodities, the sea brought coal close to iron, raw materials close to factories, and products close to markets. Above all, the sea gave Britain's merchants access to the much wider world beyond their shores.",
   "method_version": 1,
   "source": "截图 2026-12-13 02:31（按“06:00 前算前一天”记为 12-12）",
-  "note": "2021 套 Passage 10 The Roots of Economic Transformation in England 的 10-1（Passage 10 的第 1 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-12（截图时间是 12-13 02:31，06:00 前算前一天）。这段只有青绿色高亮，10-2 刚露出前面一段、没有高亮。她标的 “Ron” 原文应该是 iron（后面一句有 coal close to iron），可能是手误；iron 是基础词，高亮了但按已会处理（没计入）。正文里按原文 iron 存。再次高亮按生词计：productive（2020 15-1、24-4）、upland（2020 18-1，这里是 uplands）、flour（2020 24-5、2021 1-1、1-2）、mill（2021 1-2，这里是 mills）。新生词：fertile、proximity。熟词僻义：plain（名词“平原”，常见义是形容词朴素、简单）、power（powered 作动词“驱动”，常见义是名词力量）、sole（形容词“唯一的”，常见义是名词鞋底）。高亮了但按已会处理（没计入）：iron（基础词，她标成 Ron）、powered flour mills 里的 powered 按熟词僻义计，flour、mills 按生词计，没有额外的已会词。没高亮的 settlement、deposits、commodities 等按已会处理，不计入。"
+  "note": "2021 套 Passage 10 The Roots of Economic Transformation in England 的 10-1（Passage 10 的第 1 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-12（截图时间是 12-13 02:31，06:00 前算前一天）。这段只有青绿色高亮，10-2 刚露出前面一段、没有高亮。她标的 “Ron” 原文应该是 iron（后面一句有 coal close to iron），可能是手误；iron 是基础词，高亮了但按已会处理（没计入）。正文里按原文 iron 存。再次高亮按生词计：productive（2020 15-1、24-4）、upland（2020 18-1，这里是 uplands）、flour（2020 24-5、2021 1-1、1-2）、mill（2021 1-2，这里是 mills）。新生词：fertile、proximity。熟词僻义：plain（名词“平原”，常见义是形容词朴素、简单）、power（powered 作动词“驱动”，常见义是名词力量）、sole（形容词“唯一的”，常见义是名词鞋底）。高亮了但按已会处理（没计入）：iron（基础词，她标成 Ron）、powered flour mills 里的 powered 按熟词僻义计，flour、mills 按生词计，没有额外的已会词。没高亮的 settlement、deposits、commodities 等按已会处理，不计入。 她 02:44 发了释义（见 own_meanings），可见的 8 条都对；顶部被遮住，plain、iron 的释义没看到。她说“还是10-1”，指这串释义是 10-1 的。",
+  "own_meanings": "fertile 肥沃的; productive 高产的; uplands 高地; powered 驱动; flour 面粉; mills 磨坊; Proximity 邻近; sole 唯一的。截图顶部被遮住，只看到这几行；上面应该还有 plain（只露出“pl”）和 iron 的释义，没截到。",
+  "own_meanings_source": "截图 2026-12-13 02:44（顶部被遮住，不完整）"
+ },
+ {
+  "date": "2026-12-12",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "10-2",
+  "title": "The Roots of Economic Transformation in England",
+  "kind": "日常",
+  "topic": "经济史",
+  "tokens": 79,
+  "unknown": 9,
+  "polysemy": 4,
+  "rate": 11.4,
+  "unclear_rate": 16.5,
+  "content_types": 72,
+  "unknown_types": 8,
+  "polysemy_types": 4,
+  "high": 92.5,
+  "mid": 61.5,
+  "low": 50.0,
+  "band_types": {
+   "high": 53,
+   "mid": 13,
+   "low": 6
+  },
+  "words": "canal(×2 token), institutional, monarchy, obstruction, prerevolutionary, sarcastically, turnpike, witness",
+  "poly_words": "affair, code, coach, count",
+  "unknown_lemmas": [
+   "canal(×2 token)",
+   "institutional",
+   "monarchy",
+   "obstruction",
+   "prerevolutionary",
+   "sarcastically",
+   "turnpike",
+   "witness"
+  ],
+  "poly_lemmas": [
+   "affair",
+   "code",
+   "coach",
+   "count"
+  ],
+  "text": "Efficiency of transport was critical in setting the size of markets. During the eighteenth century, Britain witnessed a boom in the building of canals and turnpikes (roads that could be traveled for a fee). By 1815 the country possessed some 2,600 miles of canals linking rivers, ports, and other towns. In addition, few institutional obstructions to the movement of goods existed. United under a strong monarchy, Britain was free of internal tariffs (payments for goods transported across a border), unlike prerevolutionary France, Germany, or Italy. English merchants everywhere counted in the same money, measured their goods by the same standards, and conducted their affairs under the protection of the common law. By contrast, in France local regions differed in their legal codes and in weights and measures, which complicated and slowed exchange. As the writer Voltaire sarcastically remarked, the traveler crossing France by coach changed laws as frequently as horses.",
+  "method_version": 1,
+  "source": "截图 2026-12-13 02:44（06:00 前算前一天，记为 12-12）",
+  "note": "2021 套 Passage 10 The Roots of Economic Transformation in England 的 10-2（Passage 10 的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-12（截图时间是 12-13 02:44，06:00 前算前一天）。她这条消息只写了“还是10-1”，我理解为截图上面的释义列表是 10-1 的，下面有高亮的这一段（Efficiency of transport…）是 10-2，所以两样都处理；这一段没有标号，我按 10-2 的原文记。这段只有青绿色高亮，整段都已标完。再次高亮按生词计：witness（2020 29-3、2021 9-1）、turnpike（2021 4-2）。新生词：canal（共 2 个 token，miles of canals 没高亮，同一词元）、institutional、obstruction、monarchy、prerevolutionary、sarcastically。熟词僻义：count（counted in the same money 用……计价，常见义数数）、affair（conducted their affairs 事务，常见义事件；2020 27-4）、code（legal codes 法典，常见义密码；一直没出现过）、coach（马车，常见义教练；2021 4-2）。高亮了但按已会处理（没计入）：fee（基础词）、ports（基础词）、United（专名/基础词）、transported across a border（括号里解释 tariffs，基础词）、legal（legal codes 里的基础词）、remarked（sarcastically remarked 里的基础词）。没高亮的 tariffs、merchants、exchange 等按已会处理，不计入。原文里 “everywhere” 她的笔记里是 “every where”（手误，原文是 everywhere），正文按 everywhere 存。"
  }
 ]
