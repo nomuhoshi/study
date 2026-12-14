@@ -6132,5 +6132,60 @@
   "method_version": 1,
   "source": "截图 2026-12-13 20:17（手机截的）",
   "note": "2021 套 Passage 10 The Roots of Economic Transformation in England 的 10-2（Passage 10 的第 2 段）。她没写意思，生词/熟词僻义是我按词义判断。学习日 12-13（20:17 的截图），整段都已标完，只有青绿色高亮；10-3 刚露出开头，没有高亮。再次高亮按生词计：stratified（2021 5-2）、aristocracy（2021 8-1）、inherit（2020 21-2）、commerce（2020 18-1）。新生词：primogeniture、eldest、aristocratic、venture。eldest 的词元被标成 eld，和没高亮的 elder brothers 里的 elder 是同一词元，elder 也计 1 个生词（共 2 个 token）。熟词僻义：capital（资本，常见义首都）、pool（a pool of potential businessmen 一批备选的人才，2020 24-5）、landed（landed fathers 有地产的，常见义是 land 的降落）、walk（walks of life 行业，常见义走路）、deny（denied careers in government 被拒绝给予，常见义是否认）。land 的词元还匹配了没高亮的 land、lands 的名词，熟词僻义的 token 数按她高亮的 5 个计。高亮了但按已会处理（没计入）：status（基础词）、turned toward commerce 里的 turned（基础词，只有 commerce 是生词）、minorities（基础词）。没高亮的 Calvinists、Quakers 等专名和 consumer、manufactured 等按已会处理，不计入。"
+ },
+ {
+  "date": "2026-12-14",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "10-3",
+  "title": "The Roots of Economic Transformation in England",
+  "kind": "日常",
+  "topic": "经济史/金融",
+  "tokens": 140,
+  "unknown": 16,
+  "polysemy": 11,
+  "rate": 11.4,
+  "unclear_rate": 19.3,
+  "content_types": 106,
+  "unknown_types": 13,
+  "polysemy_types": 7,
+  "high": 90.1,
+  "mid": 63.2,
+  "low": 16.7,
+  "band_types": {
+   "high": 81,
+   "mid": 19,
+   "low": 6
+  },
+  "words": "banknote, deposit, enterprise, extensive, facilitate(×2 token), founding, goldsmith, loan, recruitment, reinvestment(×2 token), sector, skillful, stability(×2 token)",
+  "poly_words": "class, confidence(×2 token), extend(extended loans), faithfully, hold(held down), interest(×3 token), meet(×2 token)",
+  "unknown_lemmas": [
+   "banknote",
+   "deposit",
+   "enterprise",
+   "extensive",
+   "facilitate(×2 token)",
+   "founding",
+   "goldsmith",
+   "loan",
+   "recruitment",
+   "reinvestment(×2 token)",
+   "sector",
+   "skillful",
+   "stability(×2 token)"
+  ],
+  "poly_lemmas": [
+   "class",
+   "confidence(×2 token)",
+   "extend(extended loans)",
+   "faithfully",
+   "hold(held down)",
+   "interest(×3 token)",
+   "meet(×2 token)"
+  ],
+  "text": "A high rate of reinvestment is very important to industrialization; reinvestment, in turn, depends on the skillful management of money by both individuals and public institutions. Here again, Britain enjoyed advantages. Early industrial enterprises could rely on Britain's growing banking system to meet their capital needs, a system which in the seventeenth century was taken over by the goldsmiths of London, who accepted and guarded deposits, extended loans, and provided other financial services. In the eighteenth century, banking services became available beyond London; the number of regional banks rose from 300 in 1780 to more than 700 by 1810. English businessmen were familiar with banknotes and other forms of commercial papers, and their confidence in paper money facilitated the recruitment and flow of capital. The founding of the Bank of England in 1694 marked a distinctive period in the history of European finance. The bank took responsibility for managing England's public debt, sold shares to the public, and faithfully met the interest payments due to the shareholders with the help of government revenue, such as the customs duties efficiently collected on Britain's extensive foreign trade. When the government needed to borrow, it could turn to the Bank of England for assistance. This stability in government finances ensured a measure of stability for the entire money market and, most important, held down interest rates in both the public and private sectors. In general, since the late seventeenth century, England's government was sensitive to the interests of the business classes, who in turn had confidence in the government. Such close ties between money and power facilitated economic investment.",
+  "method_version": 1,
+  "source": "截图 2026-12-14 14:05（iPad 备忘录）",
+  "note": "2021 套 Passage 10 The Roots of Economic Transformation in England 的 10-3（Passage 10 的第 3 段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-14（14:05 的截图），整段已标完，只有青绿色高亮。 再次高亮按生词计：reinvestment（2021 4-2）、skillful（2020 28-2）、deposit（2020 23-4）、facilitate（2020 24-1、27-7、2021 4-2，这是第 4 次）、extensive（2021 5-3）、stability（2020 13-6、2021 8-1）、sector（2021 5-3、8-3）。新生词：enterprise、goldsmith、loan、banknote、recruitment、founding。 词元按 token 计：reinvestment 在原文里出现 2 次（她只标了第二次）、stability 出现 2 次（只标第一次）、facilitated 出现 2 次（都标了），所以生词 token 数大于她标出的数量。 熟词僻义：extended（extended loans 发放贷款）、confidence（信任，2020 4-2 标过；原文出现 2 次）、faithfully（如约地，2020 28-1 标过）、met（meet payments 履行；另外 “to meet their capital needs” 的 meet 没标，按同词元也算 1 个 token）、interest（利息/利率，另有没标的 interests of the business classes 利益，共 3 个 token）、held down（压低）、classes（阶层，2020 23-1 标过）、due to（payments due to the shareholders 应付给；due 被 spaCy 标成介词，没计入 token）。 高亮了但按已会处理（没计入）：in turn（出现 2 次）、Here again、taken over、guarded（保管）、with the、such as the、who in turn had、foreign trade。没高亮的 debt、shareholders、revenue、customs duties、efficiently、regional、commercial、distinctive、sensitive 等按已会处理，不计入。 她笔记里 “facilitated he recruitment” 少了个 t，正文按原文 the 存。"
  }
 ]
