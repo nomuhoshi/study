@@ -6248,5 +6248,56 @@
   "method_version": 1,
   "source": "截图 2026-12-15 19:25（iPad 备忘录，紫色高亮）",
   "note": "2021 套 Passage 11 Understanding Insects through Fossils 的 11-1（Passage 11 的第 1 段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-15（19:25 的截图），整段已标完，只有紫色高亮；11-2 刚露出开头，没有高亮。 再次高亮按生词计：proportion（2020 22-1、2021 9-2，第 3 次）、foremost（2021 2-1）、preservation（2020 23-4）、bark（2020 20-1）、transparent（2020 20-1）。新生词：poorly、specimen、exceptional、sporadically、distribute、describe、await、amber、resin、ooze、trap、surround、harden、initially、routine、redeposit（deposit 本身 2020 23-4、2021 10-3 标过，这里没标）。 词元按 token 计：amber 出现 4 次（她标了 ambers，Amber is…、orange amber、for amber 没标）、resin 出现 2 次（只标第一次），所以生词 token 数大于她标出的数量。spaCy 把句首 Amber 和 orange amber、for amber 标成专名，分析时改成普通名词（只改分析副本，正文按原文存）。 熟词僻义：account（account for 占，不是账户/考虑）、take（take up 花费时间）、wash（washed out 冲走；2020 25-4 标过）。 高亮了但按已会处理（没计入）：Oozing out 里的 out、as it hardened 里的 as it（harden 计生词）。没高亮的 amberization、fossilized、species、fossil、organic、decay、buried、represented 等按已会处理，不计入。"
+ },
+ {
+  "date": "2026-12-16",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "11-2",
+  "title": "Understanding Insects through Fossils",
+  "kind": "日常",
+  "topic": "古生物/昆虫分类",
+  "tokens": 120,
+  "unknown": 17,
+  "polysemy": 1,
+  "rate": 14.2,
+  "unclear_rate": 15.0,
+  "content_types": 91,
+  "unknown_types": 15,
+  "polysemy_types": 1,
+  "high": 98.1,
+  "mid": 68.8,
+  "low": 52.4,
+  "band_types": {
+   "high": 54,
+   "mid": 16,
+   "low": 21
+  },
+  "words": "categorization, clay, comprise(×2 token), dragonfly(×2 token), fine-grained, fragment, freshwater, locust, multiplicity, primitive, sedimentary, silt, sluggish, springtail, wasp",
+  "poly_words": "case(wing cases 翅鞘)",
+  "unknown_lemmas": [
+   "categorization",
+   "clay",
+   "comprise(×2 token)",
+   "dragonfly(×2 token)",
+   "fine-grained",
+   "fragment",
+   "freshwater",
+   "locust",
+   "multiplicity",
+   "primitive",
+   "sedimentary",
+   "silt",
+   "sluggish",
+   "springtail",
+   "wasp"
+  ],
+  "poly_lemmas": [
+   "case(wing cases 翅鞘)"
+  ],
+  "text": "Although the oldest amber comes from the Carboniferous period (360-290 million years ago), the great majority of amber deposits were formed between the start of the Cretaceous period (146 million years ago) and the present. They provide priceless windows on the insects and other small animals living at the time in the forests where amber-producing trees grew. Elsewhere in the fossil record, insects can be found in fine-grained sedimentary rocks, such as clays and silts deposited in freshwater lakes and sluggish rivers. Unlike the insects in amber, these fossils generally comprise only fragments, particularly of wings or wing cases, although more complete examples can be found, such as the dragonflies of the famous Jurassic Solnhofen Limestone of Bavaria. The fossil record describes a multiplicity of insects that scientists have grouped according to their features. The most basic categorization of insects is into a primitive group without wings, called the Apterygota, and the winged Pterygota. Surviving apterygotes include the springtails and silverfish. They are now relatively rare, comprising less than 1 percent of all insect species. Pterygotes are divided into those with wings that cannot be folded, which are called the Palaeoptera, and a larger, more advanced group, the Neoptera, capable of folding their wings close to the body. Mayflies, dragonflies and damselflies are all palaeopteran insects, while the neopterans include locusts, butterflies, and wasps.",
+  "method_version": 1,
+  "source": "截图 2026-12-16 18:02（iPad 备忘录，紫色高亮）",
+  "note": "2021 套 Passage 11 Understanding Insects through Fossils 的 11-2（Passage 11 的第 2 段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-16（18:02 的截图），整段已标完，只有紫色高亮；11-3 刚露出开头，没有高亮。 再次高亮按生词计：sedimentary（2020 23-1）、sluggish（2021 8-1）、fragment（2020 25-1、25-2）、primitive（2020 23-1、2021 8-1，第 3 次）。新生词：clay、silt、freshwater、comprise、dragonfly、multiplicity、categorization、springtail、locust、wasp、fine-grained。 词元按 token 计：comprise 出现 2 次（comprise、comprising 都标了）；dragonfly 出现 2 次（只标第一次，Mayflies, dragonflies and damselflies 里的没标）。fine-grained 被 spaCy 拆成两个词，分析时合并成 1 个形容词（只改分析副本，正文按原文存）。 熟词僻义：case（wing cases 翅鞘，不是“情况”）。 高亮了但按已会处理（没计入）：Carboniferous、Cretaceous、famous Jurassic Solnhofen Limestone of Bavaria（地质时期和地名专名）、forests、Elsewhere、rocks（基础词）、divided into、butterflies。没高亮的 Mayflies、damselflies、silverfish、apterygotes、neopterans、palaeopteran 等按已会处理，不计入。"
  }
 ]
