@@ -6356,12 +6356,12 @@
   "topic": "天文/行星间生命传播",
   "tokens": 164,
   "unknown": 34,
-  "polysemy": 0,
+  "polysemy": 1,
   "rate": 20.7,
-  "unclear_rate": 20.7,
+  "unclear_rate": 21.3,
   "content_types": 105,
   "unknown_types": 20,
-  "polysemy_types": 0,
+  "polysemy_types": 1,
   "high": 96.9,
   "mid": 56.0,
   "low": 56.2,
@@ -6371,7 +6371,7 @@
    "low": 16
   },
   "words": "binocular, blast(×2 token), crater(×2 token), debris, dozen, eject(×7 token), fallback, formerly, glance, hemisphere, microbe(×2 token), microbial, modify, ray(×3 token), relatively, severely(×2 token), shock-melt, streak, terrestrial(×2 token), trace",
-  "poly_words": "",
+  "poly_words": "little(little expectation 几乎没有)",
   "unknown_lemmas": [
    "binocular",
    "blast(×2 token)",
@@ -6394,10 +6394,14 @@
    "terrestrial(×2 token)",
    "trace"
   ],
-  "poly_lemmas": [],
+  "poly_lemmas": [
+   "little(little expectation 几乎没有)"
+  ],
   "text": "Some scientists believe that microbial life may be distributed across terrestrial planets by interplanetary rocks. Rocks are capable of carrying microbes from the surface of one planet, across hundreds of millions of miles of space, to neighboring planets. Each year, Earth is impacted by half a dozen half-kilogram or larger rocks from Mars. These rocks were blasted off Mars by large impacts and found their way to orbits that cross Earth's path, where they eventually collided with Earth as meteorites. Nearly 10 percent of the rocks blasted into space from Mars end up on Earth. All planets are impacted by interplanetary objects large and small over their entire lifetimes, and the larger impacts actually eject rocks into space and into orbit about the Sun. A glance at the full Moon with binoculars shows long streaks, or rays, radiating from the crater Tycho, located near the bottom of the Moon as seen by observers in the Northern Hemisphere. The rays are produced by the fallback of impact debris (impact material) ejected from the crater, which is 100 kilometers in diameter. The rays can be traced nearly across the full observable side of the Moon, and such long \"airborne\" flight is evidence that some ejecta (ejected materials) were accelerated to near-orbital speed. Debris ejected to speeds higher than the escape speed (2.2 kilometers per second) did not fall back but flew into space. It has long been appreciated that material could be ejected from the Moon by impacts, but only in the relatively recent past have we realized that whole rocks greater than 10 kilograms in mass could be ejected from terrestrial planets and not be severely modified by the process. It was formerly believed that the launch process would shock-melt or at least severely heat the ejected material. There was little expectation that rocks capable of carrying living microbes from planet to planet would survive the great violence of the launch. The discovery of lunar (Moon) rocks in Antarctica showed that this is possible.",
   "method_version": 1,
   "source": "截图 2026-12-17 15:17（iPad 备忘录，青绿色高亮）",
-  "note": "2021 套 Passage 12 Interplanetary Seeding 的 12-1（Passage 12 的第 1 段）。她没写意思，生词是我按句中义判断。学习日 12-17（15:17 的截图），只有青绿色高亮；标题里的 Seeding 她也标了，只讲不计入。截图在 “The discovery of lunar (Moon) rocks in Antarctica showed that this is possible.” 处被截断，先按这是 12-1 的结尾存，如果后面还有句子，等她再发。 再次高亮按生词计：microbial（2020 26-3）、microbe（2020 22-2、26-1、26-4）、dozen（2020 19-4、26-2）、blast（2020 26-2、26-4）、streak（2020 22-4）、debris（2020 25-3）、relatively（2020 29-2）、modify（2020 24-1）。新生词：terrestrial、eject、glance、binocular、ray、crater、hemisphere、fallback、trace、formerly、severely、shock-melt。 词元按 token 计：eject 全段出现 7 次（她只标了第一个 eject，后面 ejected 都没标）、ray 3 次、terrestrial 2 次、microbe 2 次、blast 2 次、crater 2 次、severely 2 次（两处都标了），所以生词 token 数（34）远大于她标出的词数。 spaCy 修正（只改分析副本，正文按原文存）：shock-melt、half-kilogram 拆成两个词，合并成 1 个 token；Northern Hemisphere 里的 Hemisphere、句首的 Debris 被标成专名，改成普通名词。 高亮了但按已会处理（没计入）：half a dozen 里的 half、blasted off 里的 off、as seen by、fall back（fall 已会）、relatively recent past 里的 recent、past、severely modified by the process 里的 process。没高亮的 impact、meteorite、orbit、diameter、accelerated、ejecta、escape、appreciated、lunar 等按已会处理，不计入。 她选中了 little expectation（黄色选区，不是高亮），没计入。"
+  "note": "2021 套 Passage 12 Interplanetary Seeding 的 12-1（Passage 12 的第 1 段）。她没写意思，生词是我按句中义判断。学习日 12-17（15:17 的截图），只有青绿色高亮；标题里的 Seeding 她也标了，只讲不计入。截图在 “The discovery of lunar (Moon) rocks in Antarctica showed that this is possible.” 处被截断，先按这是 12-1 的结尾存，如果后面还有句子，等她再发。 再次高亮按生词计：microbial（2020 26-3）、microbe（2020 22-2、26-1、26-4）、dozen（2020 19-4、26-2）、blast（2020 26-2、26-4）、streak（2020 22-4）、debris（2020 25-3）、relatively（2020 29-2）、modify（2020 24-1）。新生词：terrestrial、eject、glance、binocular、ray、crater、hemisphere、fallback、trace、formerly、severely、shock-melt。 词元按 token 计：eject 全段出现 7 次（她只标了第一个 eject，后面 ejected 都没标）、ray 3 次、terrestrial 2 次、microbe 2 次、blast 2 次、crater 2 次、severely 2 次（两处都标了），所以生词 token 数（34）远大于她标出的词数。 spaCy 修正（只改分析副本，正文按原文存）：shock-melt、half-kilogram 拆成两个词，合并成 1 个 token；Northern Hemisphere 里的 Hemisphere、句首的 Debris 被标成专名，改成普通名词。 高亮了但按已会处理（没计入）：half a dozen 里的 half、blasted off 里的 off、as seen by、fall back（fall 已会）、relatively recent past 里的 recent、past、severely modified by the process 里的 process。没高亮的 impact、meteorite、orbit、diameter、accelerated、ejecta、escape、appreciated、lunar 等按已会处理，不计入。 15:26 她补标了 little expectation（第一次发截图时只是黄色选区，后来涂成了青绿色）：little 在这里是“几乎没有”，不是“小”，记 1 个熟词僻义；expectation 按已会处理。unclear_rate 随之从 20.7 改成 21.3，识别率不变。",
+  "own_meanings": "seeding 播种; microbial 微生物的(她写“微生物”，microbial 是形容词，应为“微生物的”); terrestrial 类地的; terr- 土地; microbes 微生物; half a dozen 六个; blasted off 被炸飞; eject 抛出; glance 一瞥; bi- 二; binoculars 双筒望远镜; streaks 条纹; rays 辐射纹; crater 环形山; as seen by 在x看来; hemisphere 半球(她写成 hemissphere，多了一个 s); hemi- 半; sphere- 球; fallback 回落; debris 碎屑; traced 被追踪; fall back 落回; relatively recent past 相对较近的过去(她写成 pasts，多了一个 s); formerly 从前; shock-melt 因冲击而融化; severely 严重地(她写“严重的”，severely 是副词，应为“严重地”); modified 改变。漏写：little expectation（几乎没有人指望；她补标得晚，清单里还没有）。她把 seeding 也写了（标题里的词，不进题库）。",
+  "own_meanings_source": "截图 2026-12-17 15:26"
  }
 ]
