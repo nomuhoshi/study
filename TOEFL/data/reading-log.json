@@ -6299,5 +6299,49 @@
   "method_version": 1,
   "source": "截图 2026-12-16 18:02（iPad 备忘录，紫色高亮）",
   "note": "2021 套 Passage 11 Understanding Insects through Fossils 的 11-2（Passage 11 的第 2 段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-16（18:02 的截图），整段已标完，只有紫色高亮；11-3 刚露出开头，没有高亮。 再次高亮按生词计：sedimentary（2020 23-1）、sluggish（2021 8-1）、fragment（2020 25-1、25-2）、primitive（2020 23-1、2021 8-1，第 3 次）。新生词：clay、silt、freshwater、comprise、dragonfly、multiplicity、categorization、springtail、locust、wasp、fine-grained。 词元按 token 计：comprise 出现 2 次（comprise、comprising 都标了）；dragonfly 出现 2 次（只标第一次，Mayflies, dragonflies and damselflies 里的没标）。fine-grained 被 spaCy 拆成两个词，分析时合并成 1 个形容词（只改分析副本，正文按原文存）。 熟词僻义：case（wing cases 翅鞘，不是“情况”）。 高亮了但按已会处理（没计入）：Carboniferous、Cretaceous、famous Jurassic Solnhofen Limestone of Bavaria（地质时期和地名专名）、forests、Elsewhere、rocks（基础词）、divided into、butterflies。没高亮的 Mayflies、damselflies、silverfish、apterygotes、neopterans、palaeopteran 等按已会处理，不计入。"
+ },
+ {
+  "date": "2026-12-17",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "11-3",
+  "title": "Understanding Insects through Fossils",
+  "kind": "日常",
+  "topic": "古生物/昆虫起源",
+  "tokens": 139,
+  "unknown": 7,
+  "polysemy": 2,
+  "rate": 5.0,
+  "unclear_rate": 6.5,
+  "content_types": 105,
+  "unknown_types": 7,
+  "polysemy_types": 2,
+  "high": 98.5,
+  "mid": 92.0,
+  "low": 60.0,
+  "band_types": {
+   "high": 65,
+   "mid": 25,
+   "low": 15
+  },
+  "words": "diversification, fragmentary, imperfection, inhabitant, sinter, wingspan, winged",
+  "poly_words": "shed(sheds light on), spring(hot water spring 泉)",
+  "unknown_lemmas": [
+   "diversification",
+   "fragmentary",
+   "imperfection",
+   "inhabitant",
+   "sinter",
+   "wingspan",
+   "winged"
+  ],
+  "poly_lemmas": [
+   "shed(sheds light on)",
+   "spring(hot water spring 泉)"
+  ],
+  "text": "In spite of its imperfection, the fossil record holds a lot of useful information about the times of origination of insect groups that are alive today. Primitive wingless insects—the apterygotes—appear to have undergone an initial diversification during the Devonian period (416-359 million years ago), possibly even the Silurian period (444-416 million years ago). Unfortunately, however, relatively few fossil insects of this age are known and there is a great need for further discoveries. The oldest known fossil insect is currently Rhyniognatha hirsti from the early Devonian fossils in Scotland. However, this species, preserved in sinter (mineral sediment) from an ancient hot water spring that was active between 400 and 412 million years ago, exhibits some advanced characteristics, implying that there are more primitive, older insects still to be discovered. Fossil insects with preserved wings (Pterygota) first occur in the mid Carboniferous. The evolution of wings was accompanied by an increase in maximum body size. A remarkable dragonfly called Meganeura with a wingspan approaching 70 cm has been described from the late Carboniferous. This inhabitant of the forests is one of the largest insects ever to have lived. The huge size of Meganeura has led to speculations about the composition of the atmosphere at the time, the powered flight of such a large insect perhaps demanding an atmosphere containing higher levels of oxygen than that of the present day. Unfortunately, the fragmentary insect fossil record sheds little light on the origin of flight, as the oldest winged insects already had fully formed wings.",
+  "method_version": 1,
+  "source": "截图 2026-12-17 12:03（iPad 备忘录，紫色高亮）",
+  "note": "2021 套 Passage 11 Understanding Insects through Fossils 的 11-3（Passage 11 的第 3 段，最后一段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-17（12:03 的截图），整段已标完，只有紫色高亮；下面露出 Passage 12 的标题，没有高亮。 再次高亮按生词计：inhabitant（2020 18-4、24-5，inhabit 2020 16-3）。fragmentary 的词根 fragment 在 2020 25-1、25-2 和 2021 11-2 标过，但 fragmentary 本身是新标的派生词，按新生词计。新生词：imperfection、diversification、sinter、wingspan、winged（wing 的派生形容词）。 熟词僻义：spring（hot water spring 泉，不是春天）、shed（sheds little light on 投射，不是脱落）。 spaCy 的修正（只改分析副本，正文按原文存）：sinter 被标成专名，改成普通名词；winged 的词元被还原成 wing，会把所有 wing/wings 都算成生词，所以分析时用同类形容词替换，只计这 1 个 token。 她笔记里 “some advanced characteristic” 少了个 s，正文按 characteristics 存。没高亮的 Devonian、Silurian、Carboniferous、Rhyniognatha hirsti、Meganeura、Pterygota、apterygotes、wingless、speculations、composition、atmosphere 等按已会处理（专名或学术名），不计入。"
  }
 ]
