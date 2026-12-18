@@ -6411,5 +6411,90 @@
   "note": "2021 套 Passage 12 Interplanetary Seeding 的 12-1（Passage 12 的第 1 段）。她没写意思，生词是我按句中义判断。学习日 12-17（15:17 的截图），只有青绿色高亮；标题里的 Seeding 她也标了，只讲不计入。截图在 “The discovery of lunar (Moon) rocks in Antarctica showed that this is possible.” 处被截断，先按这是 12-1 的结尾存，如果后面还有句子，等她再发。 再次高亮按生词计：microbial（2020 26-3）、microbe（2020 22-2、26-1、26-4）、dozen（2020 19-4、26-2）、blast（2020 26-2、26-4）、streak（2020 22-4）、debris（2020 25-3）、relatively（2020 29-2）、modify（2020 24-1）。新生词：terrestrial、eject、glance、binocular、ray、crater、hemisphere、fallback、trace、formerly、severely、shock-melt。 词元按 token 计：eject 全段出现 7 次（她只标了第一个 eject，后面 ejected 都没标）、ray 3 次、terrestrial 2 次、microbe 2 次、blast 2 次、crater 2 次、severely 2 次（两处都标了），所以生词 token 数（34）远大于她标出的词数。 spaCy 修正（只改分析副本，正文按原文存）：shock-melt、half-kilogram 拆成两个词，合并成 1 个 token；Northern Hemisphere 里的 Hemisphere、句首的 Debris 被标成专名，改成普通名词。 高亮了但按已会处理（没计入）：half a dozen 里的 half、blasted off 里的 off、as seen by、fall back（fall 已会）、relatively recent past 里的 recent、past、severely modified by the process 里的 process。没高亮的 impact、meteorite、orbit、diameter、accelerated、ejecta、escape、appreciated、lunar 等按已会处理，不计入。 15:26 她补标了 little expectation（第一次发截图时只是黄色选区，后来涂成了青绿色）：little 在这里是“几乎没有”，不是“小”，记 1 个熟词僻义；expectation 按已会处理。unclear_rate 随之从 20.7 改成 21.3，识别率不变。",
   "own_meanings": "seeding 播种; microbial 微生物的(她写“微生物”，microbial 是形容词，应为“微生物的”); terrestrial 类地的; terr- 土地; microbes 微生物; half a dozen 六个; blasted off 被炸飞; eject 抛出; glance 一瞥; bi- 二; binoculars 双筒望远镜; streaks 条纹; rays 辐射纹; crater 环形山; as seen by 在x看来; hemisphere 半球(她写成 hemissphere，多了一个 s); hemi- 半; sphere- 球; fallback 回落; debris 碎屑; traced 被追踪; fall back 落回; relatively recent past 相对较近的过去(她写成 pasts，多了一个 s); formerly 从前; shock-melt 因冲击而融化; severely 严重地(她写“严重的”，severely 是副词，应为“严重地”); modified 改变。漏写：little expectation（几乎没有人指望；她补标得晚，清单里还没有）。她把 seeding 也写了（标题里的词，不进题库）。",
   "own_meanings_source": "截图 2026-12-17 15:26"
+ },
+ {
+  "date": "2026-12-18",
+  "date_estimated": false,
+  "set": "2021",
+  "title": "Interplanetary Seeding",
+  "kind": "日常",
+  "topic": "天文/行星间生命传播",
+  "method_version": 1,
+  "source": "截图 2026-12-18 19:02（iPad 备忘录，紫色高亮，一张截图里同时有 12-2 和 12-3）",
+  "passage": "12-2",
+  "tokens": 98,
+  "unknown": 8,
+  "polysemy": 1,
+  "rate": 8.2,
+  "unclear_rate": 9.2,
+  "content_types": 79,
+  "unknown_types": 8,
+  "polysemy_types": 1,
+  "high": 97.8,
+  "mid": 76.9,
+  "low": 71.4,
+  "band_types": {
+   "high": 46,
+   "mid": 26,
+   "low": 7
+  },
+  "words": "adequate, asteroid, basalt, derive, launch, mechanism, retrieve, skepticism",
+  "poly_words": "greet(was greeted with)",
+  "unknown_lemmas": [
+   "adequate",
+   "asteroid",
+   "basalt",
+   "derive",
+   "launch",
+   "mechanism",
+   "retrieve",
+   "skepticism"
+  ],
+  "poly_lemmas": [
+   "greet(was greeted with)"
+  ],
+  "text": "There is also rare class of meteorites called SNCs, or \"Martian meteorites,\" that are widely believed to be from Mars. The first suggestion that these odd meteorites might be Martian was greeted with considerable skepticism. The discovery of lunar meteorites changed this by proving that there actually was an adequate natural launch mechanism. The lunar meteorites could be positively identified because rocks retrieved by the Apollo program, which brought astronauts to the Moon, showed that lunar samples have distinctive properties that distinguish them from terrestrial rocks and normal meteorites derived from asteroids (rocky objects that orbit the Sun and are smaller than planets). Positive linking of the SNC meteorites with a Martian origin was a more complex process. It included showing that gas trapped in glass in the meteorite matched the composition of the Martian atmosphere, as measured by the Viking spacecraft that landed on Mars in 1976. The general properties of the SNC meteorites revealed that they were basalts (dark-colored volcanic rocks) formed on a large, geologically active body that was definitely neither Earth nor the Moon. Because the atmosphere of Venus is too thick and its surface too young, Venus was also ruled out as a source.",
+  "note": "2021 套 Passage 12 Interplanetary Seeding 的 12-2（Passage 12 的第 2 段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-18（19:02 的截图），整段已标完，只有紫色高亮。 再次高亮按生词计：adequate（2020 24-4）、retrieve（2020 14-4，日期是估算的）、derive（2020 30-5、2021 5-2）、asteroid（2020 25-1）、launch（2020 BB-letter，日期不详；这次标的是 launch mechanism）。新生词：skepticism、mechanism、basalt。 熟词僻义：greet（was greeted with 受到…的回应，不是“打招呼”）。 高亮了但按已会处理（没计入）：ruled out（rule out 排除）。没高亮的 meteorites、lunar、terrestrial、composition、atmosphere、spacecraft、volcanic、geologically 等按已会处理，不计入。 她笔记第一句 “There is also rare class” 少了个 a（原文应为 also a rare class），正文先按笔记原样存。"
+ },
+ {
+  "date": "2026-12-18",
+  "date_estimated": false,
+  "set": "2021",
+  "title": "Interplanetary Seeding",
+  "kind": "日常",
+  "topic": "天文/行星间生命传播",
+  "method_version": 1,
+  "source": "截图 2026-12-18 19:02（iPad 备忘录，紫色高亮，一张截图里同时有 12-2 和 12-3）",
+  "passage": "12-3",
+  "tokens": 86,
+  "unknown": 5,
+  "polysemy": 1,
+  "rate": 5.8,
+  "unclear_rate": 7.0,
+  "content_types": 72,
+  "unknown_types": 5,
+  "polysemy_types": 1,
+  "high": 100.0,
+  "mid": 76.5,
+  "low": 81.8,
+  "band_types": {
+   "high": 44,
+   "mid": 17,
+   "low": 11
+  },
+  "words": "astounding, gently, implication, profound, sterilize",
+  "poly_words": "palm(palms 棕榈树)",
+  "unknown_lemmas": [
+   "astounding",
+   "gently",
+   "implication",
+   "profound",
+   "sterilize"
+  ],
+  "poly_lemmas": [
+   "palm(palms 棕榈树)"
+  ],
+  "text": "The astounding discovery that meteorites from the Moon and Mars reach Earth has profound implications for the transport of life from one planet to another. Over Earth's lifetime, billions of football-size Martian rocks have landed on its surface. Some were sterilized by the heat of launch or by their long transit time in space, but some were not. Some Martian ejecta are only gently heated and reach Earth in only few months. This interplanetary transporter is capable of carrying microbial life from planet to planet. Like plants releasing seeds into the wind, or palms dropping coconuts into the ocean, planets with life could seed their neighbors. Perhaps, then, nearby terrestrial planets might contain microbial life with common origins. The seeding process would be most efficient for planets that have small velocities of escape (the minimum speed needed for an object to break free from a planet's gravitational attraction) and thin atmospheres. In this regard, Mars would be a more likely source than Earth or Venus.",
+  "note": "2021 套 Passage 12 Interplanetary Seeding 的 12-3（Passage 12 的第 3 段，最后一段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-18（19:02 的截图），整段已标完，只有紫色高亮。 新生词：astounding、profound、implication（profound implications 她两个词都标了）、sterilize、gently，这段没有再次高亮的词。 熟词僻义：palm（palms dropping coconuts 棕榈树，不是“手掌”）。 没高亮的 interplanetary、transporter、ejecta、microbial、terrestrial、velocities、gravitational、attraction 等按已会处理，不计入（其中 microbial 2021 12-1 标过，terrestrial 12-1 标过，这里没标）。 她笔记里 “in only few months” 可能少了个 a（原文应为 in only a few months），正文先按笔记原样存。"
  }
 ]
