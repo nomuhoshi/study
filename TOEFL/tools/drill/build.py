@@ -46,7 +46,7 @@ def parse1(om):
         out.append(dict(c=cands,m=tail.strip(' ;。'),fix=fix,note=note))
     return out
 def wpat(w):
-    if len(w)>3 and w[-1] in 'ey': st=w[:-1]; return re.escape(st)+r'[a-z]{0,4}'
+    if len(w)>3 and w[-1] in 'ey' and '-' not in w: st=w[:-1]; return re.escape(st)+r'[a-z]{0,4}'
     return re.escape(w)+r'[a-z]{0,3}'
 def mkpat(c):
     ws=c.split()
