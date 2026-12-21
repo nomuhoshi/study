@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | 2026-10-23 | 连续时间力学系（dynamical system）：$\dot{\mathbf{x}} = \mathbf{f}(t,\mathbf{x})$、状态向量、线性系 $\dot{\mathbf{x}} = A\mathbf{x}$、非线性系；二阶方程化为一阶方程组（弹簧、单摆） | 课程讲义 slide「連続時間力学系とは」 | 初学，看不懂 → 已讲解 | 10-24, 10-26, 10-30, 11-06 |
 | 2026-12-15 | 晶体管三端电流：发射极电流（エミッタ電流）$I_E = I_B + I_C$，$I_C = \beta I_B$ | 用户提问 | 问术语含义 → 已讲解，未做题检验 | 12-16, 12-18, 12-22, 12-29 |
+| 2026-12-21 | 复变函数：用留数定理算实积分（$\int f(x)\cos x\,dx$、$\int_0^\infty f(x)\log x\,dx$，偶函数 $f$） | 複素関数論演習 第13回 | 只要了答案，未独立做题，掌握未确认 | 12-22, 12-24, 12-28, 2027-01-04 |
 
 ## 知识点笔记
 
@@ -24,3 +25,14 @@
 - 电荷守恒：$I_E = I_B + I_C$。放大区：$I_C = \beta I_B$，$I_E = (\beta+1)I_B$，$\alpha = I_C/I_E = \beta/(\beta+1)$。
 - 常规电流方向：NPN 从发射极流出，PNP 从发射极流入。
 - 自测题：$I_B = 20\,\mu$A，$I_C = 1.98$ mA，求 $I_E,\ \beta,\ \alpha$。
+
+### 2026-12-21 留数定理算实积分（複素関数論演習 第13回）
+- 结果 3-1：$\int_{-\infty}^{\infty} f(x)\cos x\,dx = -2\pi\,\mathrm{Im}\sum_{上半平面}\mathrm{Res}[f(z)e^{iz}]$
+- 结果 4-1（$f$ 为偶函数）：$\int_0^\infty f(x)\log x\,dx = -\pi\,\mathrm{Im}\sum_{上半平面}\mathrm{Res}[f(z)\log z]$
+- 1 阶极点：$\mathrm{Res}[P/Q, a] = P(a)/Q'(a)$；2 阶极点：$\mathrm{Res}[g, a] = \lim_{z\to a}\frac{d}{dz}\{(z-a)^2 g(z)\}$
+- 自测（原题）：
+  1. $\int_{-\infty}^{\infty}\frac{\cos x}{x^2+\pi^2}dx$
+  2. $\int_{-\infty}^{\infty}\frac{\cos x}{(x^2+9)^2}dx$
+  3. $\int_0^\infty\frac{(-x^2+80)\log x}{(x^2+16)(x^2+64)}dx$
+  4. $\int_0^\infty\frac{x^2\log x}{x^4+4}dx$
+- 答案：(1) $e^{-\pi}$ (2) $2\pi/(27e^3)$ (3) $-\pi\log 2/16$ (4) $\pi(\pi+2\log 2)/16$
