@@ -6683,5 +6683,59 @@
   "note": "2021 套 Passage 13（Development of Mass Transportation in the United States）的 13-3（最后一段）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-21（备忘录 22:33）。 再次高亮按生词计：associate（2020 17-3）、ridership（2021 13-2，20261220；本段 ridership 出现 3 次，按词计数各算一次）、soot（2020 29-3、2020 29-5）、dirt（2020 29-3，在 a dirt road amid cornfields 里）、estate（2021 8-1）、dispersal（2020 17-1、2021 3-1）。 新生词：trolley（本段共出现 4 次，按词计数各算一次）、practicality、overhead、troller（集电杆）、frenzy、conversion、generous、franchise、flat-fee、electrify（electrified 第二次出现没高亮，仍算一次）、cornfield、avenue、fountain、lure、prospective、suburban。 熟词僻义：spring（弹簧，2021 11-3 也标过熟词僻义）、rolled（rolled along 行驶，2020 19-1）、ran out（ran out to 延伸到，run：2020 24-4 P）、laid out（规划修建，lay：2020 13-6 P、2020 25-2 P、2021 4-2 P、2021 8-2 P）。 高亮了但按已会处理（没计入）：as（连词，因为）、amid（介词，词类不计入）。amid 她高亮在 a dirt road amid cornfields 里。 笔记里 Passage 14 标题 Spider Web Decorations 和 14-1 下面还没有高亮，等她标完。截图里 dispersal 带黄色选中框，下面仍是紫色高亮，按高亮算。",
   "own_meanings": "mass transportation 大众运输(这是标题里的词，不在 13-3 原文里，不进题库); trolley 有轨电车; troll- 滚动(词根); associate 合作者; practicality 可行性; overhead 架空的; troller 集电杆; frenzy 狂热; conversion 改造; as 因为; generous 优厚的; franchises 特许经营权; franc- 自由(词根); rolled along 一路行驶; flat-fee 统一收费(应为“统一收费的”，flat-fee 在 fares 前面做形容词，要写“…的”); ridership 乘客量; soot 煤烟; electrified 电气化(应为“电气化的”，electrified track 里是形容词，要写“…的”); ran out 延伸; dirt 土地(应为“泥土”，“土地”更像 land，dirt 是泥土，dirt road 是土路); amid 在x中间; cornfields 玉米地(她写成 conrnfield，拼写错了); avenue 大道(她写成 avenve，拼写错了); lay out 布局规划; laid out 规划修建; fountains 喷泉吧(应为“喷泉”，多写了“吧”); lure 诱惑; lure prospective 吸引潜在的; suburban 郊区(应为“郊区的”，suburban 是形容词，要写“…的”); estate 地产; dispersal 分散。漏写：spring（弹簧，spring device 弹簧装置，熟词僻义）。她最后单独写了 prospective，是在问这个词。",
   "own_meanings_source": "文字消息 2026-12-21 22:47（前面几条是被打断的半成品，最后一条是完整清单）"
+ },
+ {
+  "date": "2026-12-22",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "14-1",
+  "title": "Spider Web Decorations",
+  "kind": "日常",
+  "topic": "动物行为/蜘蛛网装饰",
+  "tokens": 147,
+  "unknown": 19,
+  "polysemy": 5,
+  "rate": 12.9,
+  "unclear_rate": 16.3,
+  "content_types": 93,
+  "unknown_types": 15,
+  "polysemy_types": 4,
+  "high": 94.4,
+  "mid": 66.7,
+  "low": 41.7,
+  "band_types": {
+   "high": 54,
+   "mid": 27,
+   "low": 12
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-22 23:11（备忘录，青绿色高亮，含标题高亮）",
+  "words": "puzzle, orb-weaving, weaver, incorporate, zigzag, ultraviolet, alert, nectar, constitute, ornament, correlation, evaluate, invest, deprive, well-fed",
+  "poly_words": "give(Given that 考虑到), pose(danger posed by 构成), addition(additions 蛛网上添加的装饰), take(taking nectar 摄取)",
+  "unknown_lemmas": [
+   "puzzle",
+   "orb-weaving",
+   "weaver",
+   "incorporate",
+   "zigzag",
+   "ultraviolet",
+   "alert",
+   "nectar",
+   "constitute",
+   "ornament",
+   "correlation",
+   "evaluate",
+   "invest",
+   "deprive",
+   "well-fed"
+  ],
+  "poly_lemmas": [
+   "give(given that 考虑到)",
+   "pose(posed by 构成)",
+   "addition(additions 添加物)",
+   "take(taking nectar 摄取)"
+  ],
+  "text": "An evolutionary puzzle is provided by orb-weaving spiders (weavers of round webs) that incorporate impressive zigzag lines of white ultraviolet silk into their webs, which would seem to make the trap more obvious to the prey that the spider needs to catch. Given that many insects can see ultraviolet light, one wonders how orb weavers could gain by alerting potential victims to the danger posed by their webs. But perhaps these web additions actually attract ultraviolet-reflecting bees that specialize in taking nectar from ultraviolet-reflecting flowers. The fact that bees constitute the large majority of prey of some spiders with ornamented webs supports this hypothesis. On the other hand, it could be that spiders that have been catching many prey, simply because their webs are in a good spot, are the spiders that tend to add decorations to their webs. If this is true, then the correlation between web decorations and higher rates of prey capture need not mean that the decorations cause the increase in prey capture. Instead, perhaps high feeding rates provide the extra energy that the spiders need to spin their web decorations, which they do for some purpose other than prey attraction. This hypothesis can be evaluated by testing the prediction that spiders given an abundance of food should invest more in web decorations than spiders deprived of food. Indeed, in two species of orb-weaving spiders, females that received more food made significantly larger decorations, and in one species, well-ed females were more likely to add decorations to their webs than were food-deprived individuals.",
+  "note": "2021 套 Passage 14 Spider Web Decorations 的 14-1。这一段是青绿色高亮（前面 12、13 是紫色）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-22（23:11）。 标题 Spider Web Decorations 也高亮了，只解释不计数（decoration：2020 28-3 P）。 再次高亮按生词计：incorporate（2021 6-2）、zigzag（2021 9-3）、constitute（2020 16-3，日期是估算的）、invest（2020 14-5、2020 17-1）、deprive（2021 7-3）；orb-weaving 里 weaving 之前 2020 30-5 标过，按一个复合词计一次。 新生词：puzzle、orb-weaving、weaver（weavers 全段出现 2 次，按词计数各算一次）、ultraviolet（全段出现 2 次，按词计数各算一次）、alert、nectar、ornament、correlation、evaluate、well-fed。 熟词僻义：given（Given that 考虑到，2020 25-1 P；spiders given an abundance 里的 given 按词计数再算一次）、pose（danger posed by 构成，2020 24-1 P）、addition（additions 蛛网上添加的装饰，2020 27-7 P）、take（taking nectar 摄取，2021 11-1 P）。 高亮了但按已会处理（没计入）：impressive、lines、danger、food-deprived individuals 里的 individuals，以及 it could be that、need not mean that、other than 这三个短语。food-deprived 里的 deprived 按词计数又算了一次（deprive 前面已标过）。 笔记里 “well-ed” 应为 well-fed，正文先按笔记原样存。zigzag 被分析软件判成专有名词，分析副本里换成普通形容词才计数，正文没改。"
  }
 ]
