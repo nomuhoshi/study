@@ -6737,5 +6737,49 @@
   ],
   "text": "An evolutionary puzzle is provided by orb-weaving spiders (weavers of round webs) that incorporate impressive zigzag lines of white ultraviolet silk into their webs, which would seem to make the trap more obvious to the prey that the spider needs to catch. Given that many insects can see ultraviolet light, one wonders how orb weavers could gain by alerting potential victims to the danger posed by their webs. But perhaps these web additions actually attract ultraviolet-reflecting bees that specialize in taking nectar from ultraviolet-reflecting flowers. The fact that bees constitute the large majority of prey of some spiders with ornamented webs supports this hypothesis. On the other hand, it could be that spiders that have been catching many prey, simply because their webs are in a good spot, are the spiders that tend to add decorations to their webs. If this is true, then the correlation between web decorations and higher rates of prey capture need not mean that the decorations cause the increase in prey capture. Instead, perhaps high feeding rates provide the extra energy that the spiders need to spin their web decorations, which they do for some purpose other than prey attraction. This hypothesis can be evaluated by testing the prediction that spiders given an abundance of food should invest more in web decorations than spiders deprived of food. Indeed, in two species of orb-weaving spiders, females that received more food made significantly larger decorations, and in one species, well-ed females were more likely to add decorations to their webs than were food-deprived individuals.",
   "note": "2021 套 Passage 14 Spider Web Decorations 的 14-1。这一段是青绿色高亮（前面 12、13 是紫色）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-22（23:11）。 标题 Spider Web Decorations 也高亮了，只解释不计数（decoration：2020 28-3 P）。 再次高亮按生词计：incorporate（2021 6-2）、zigzag（2021 9-3）、constitute（2020 16-3，日期是估算的）、invest（2020 14-5、2020 17-1）、deprive（2021 7-3）；orb-weaving 里 weaving 之前 2020 30-5 标过，按一个复合词计一次。 新生词：puzzle、orb-weaving、weaver（weavers 全段出现 2 次，按词计数各算一次）、ultraviolet（全段出现 2 次，按词计数各算一次）、alert、nectar、ornament、correlation、evaluate、well-fed。 熟词僻义：given（Given that 考虑到，2020 25-1 P；spiders given an abundance 里的 given 按词计数再算一次）、pose（danger posed by 构成，2020 24-1 P）、addition（additions 蛛网上添加的装饰，2020 27-7 P）、take（taking nectar 摄取，2021 11-1 P）。 高亮了但按已会处理（没计入）：impressive、lines、danger、food-deprived individuals 里的 individuals，以及 it could be that、need not mean that、other than 这三个短语。food-deprived 里的 deprived 按词计数又算了一次（deprive 前面已标过）。 笔记里 “well-ed” 应为 well-fed，正文先按笔记原样存。zigzag 被分析软件判成专有名词，分析副本里换成普通形容词才计数，正文没改。"
+ },
+ {
+  "date": "2026-12-23",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "14-2",
+  "title": "Spider Web Decorations",
+  "kind": "日常",
+  "topic": "动物行为/蜘蛛网装饰实验",
+  "tokens": 122,
+  "unknown": 7,
+  "polysemy": 2,
+  "rate": 5.7,
+  "unclear_rate": 7.4,
+  "content_types": 85,
+  "unknown_types": 7,
+  "polysemy_types": 2,
+  "high": 96.6,
+  "mid": 80.0,
+  "low": 63.6,
+  "band_types": {
+   "high": 59,
+   "mid": 15,
+   "low": 11
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-23 16:36（备忘录，紫色高亮）",
+  "words": "ornament, accomplish, productivity, forage, counterbalance, swerve, sticky",
+  "poly_words": "above(the experiment above 上述的), keep(keep away 远离)",
+  "unknown_lemmas": [
+   "ornament",
+   "accomplish",
+   "productivity",
+   "forage",
+   "counterbalance",
+   "swerve",
+   "sticky"
+  ],
+  "poly_lemmas": [
+   "above(上述的)",
+   "keep(keep away 远离)"
+  ],
+  "text": "If one places an orb-weaving spider in a wooden frame and lets it build a web there, so that the web can be moved to a site chosen by the experimenter, then one can put two such webs side by side in a field. In this way, one can compare the rate of prey capture in an ornamented web with that in another web in the same spot whose decorations have been removed—something that can be easily accomplished by cutting out the two web lines that support the decoration (two web lines are also cut from the other web, but not those that hold the decoration). Such an experiment controls for the effects of site productivity. Under these conditions, the decorated web catches about a third less prey than the undecorated one. Thus, web decorations involve a cost to foraging (obtaining food), not a benefit, under some conditions. If it is true that decorating one's web carries a cost in lost calories, what counterbalancing benefit exists for this behavior? One possibility is that when passing birds see the bright decorations, they swerve to avoid colliding with the web and getting covered in sticky silk. If this is true, then in the experiment above, webs with decorations should have been less often damaged by birds than webs without any \"keep away\" signals. And in fact, the actual results from the experiment matched the predicted ones, with decorated webs damaged by birds 45 percent less often than undecorated ones.",
+  "note": "2021 套 Passage 14 Spider Web Decorations 的 14-2（14-3 截图里还没有高亮，等她标完）。这一段是紫色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-23（16:36）。 再次高亮按生词计：ornament（2021 14-1，20261222）。新生词：accomplish、productivity、forage、counterbalance、swerve、sticky。 熟词僻义：above（the experiment above 上述的，不是“在上面”）、keep（keep away 远离，keep：2020 30-6 P）。 高亮了但按已会处理（没计入）：wooden frame（frame：2020 30-4 P，这里是基本义“木框”）、side by side（side：2020 30-4 P）、two web lines are also cut from the other web（基础词组成的从句，cut：2020 13-1、18-3、18-4 都是 P，这里是基本义“剪”）、site productivity 里的 site（2020 19-4 P，这里是基本义“地点”，只计 productivity）、ones（代词，不是内容词，不计入）。 一个提示：frame、side、site、cut 以前都标过熟词僻义，这次是基本义，所以没有再计。"
  }
 ]
