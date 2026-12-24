@@ -23,8 +23,10 @@ def lookup(words, exclude=None):
                 continue
             for lst, tag in ((r.get("unknown_lemmas") or [], ""), (r.get("poly_lemmas") or [], "P")):
                 if any(norm(x) in keys for x in lst):
-                    d = r["date"].replace("-", "")
-                    if r.get("date_estimated"):
+                    d = (r.get("date") or "").replace("-", "")
+                    if not d:
+                        d = "日期不详"
+                    elif r.get("date_estimated"):
                         d = "约" + d
                     hits.append(f'{r["set"]} {r["passage"]}（{d}）{tag}')
                     break
