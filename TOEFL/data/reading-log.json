@@ -6832,7 +6832,59 @@
   "poly_lemmas": [],
   "text": "Another benefit of web decorations might come from having the added silk camouflage (hide) the body of the web builder, making the spider less vulnerable to attack from its predators. Evidence in support of this explanation comes from a set of spiders whose females regularly incorporate a silky egg sac into their webs. The spider perches (sits) on this moderately conspicuous vertical tube of silk, eggs, and debris in ways that make her much less visible to human observers, especially because the spider's color pattern matches that of the egg sac so closely. Moreover, when the egg sac is experimentally removed, the spider replaces it with a vertical strip composed entirely of silk, on which she perches as if it were an eggs sac. Given that the egg sac seems to be used as a concealment aid, its replacement can be assumed to serve the same function. More data on this point come from a study in which orb-weaving spiders that had built webs with or without extra silk decorations in an enclosed area were exposed to wasps, which hunt spiders and feed them to their offspring. In one experiment, only 32 percent of the spiders with web decorations were captured, as opposed to 68 percent of those without.",
   "note": "2021 套 Passage 14 Spider Web Decorations 的 14-3（最后一段）。紫色高亮。她没写意思，生词是我按句中义判断。学习日 12-24（14:58）。 再次高亮按生词计：camouflage（2020 20-1、2020 20-3）、incorporate（2021 6-2、2021 14-1）、perch（2020 29-2）、conspicuous（2020 20-1）、vertical（2020 24-3；本段 vertical 出现 2 次）、debris（2020 25-3、2021 12-1）、compose（2020 19-3）、aid（2020 16-2、2021 8-2）、wasp（2021 11-2）、offspring（2020 17-3）。moderately 是 moderate 的派生形，moderate 2020 26-1 标过；experimentally 是 experimental 的派生形，experimental 2021 9-3 标过，都按生词计。 新生词：silky（silk 的派生形，按生词计）、sac（全段出现 5 次，按词计数各算一次）、tube、concealment、assume。perch 全段出现 2 次，按词计数各算一次。 没有熟词僻义。 高亮了但按已会处理（没计入）：as if、as opposed（phrase，as opposed to 而不是）、vertical strip composed 里的 strip（只计 vertical 和 composed）、tube of silk 里的 silk。 笔记里 “an eggs sac” 应为 an egg sac，正文先按笔记原样存；括号里的 (hide)、(sits) 是她自己加的注释，已在正文里保留。debris 被分析软件判成专有名词，分析副本里换成普通名词才计数，正文没改。 截图里 as opposed 带黄色选中框，下面仍是紫色高亮，按高亮算。Passage 15 The Beginning of Planet Formation 的标题还没有高亮，等她标完。",
-  "own_meanings": "camouflage 伪装; incorporate 并入; silky 丝绸材质(应为“丝质的”，silky 是形容词，要写“…的”；这里的 silk 是蛛丝，不是丝绸); egg sac 卵囊; perches 栖息; vertical 竖直的; conspicuous 显眼(应为“显眼的”，conspicuous 是形容词，要写“…的”); debris 碎屑; strip 带状物; compose 组成(原文是 composed，composed of 由…组成); as if 好像; ceal- 藏(词根); concealment 隐蔽的(应为“隐蔽”，concealment 是名词，不要写成“…的”); assumed 被认为; wasps 黄蜂; offspring 后代; as opposed 与…相对。漏写：tube（管）、experimentally（通过实验手段地）。她最后单独写了 aid 和 moderately，是在问这两个词。",
-  "own_meanings_source": "文字消息 2026-12-24 18:26"
+  "own_meanings": "camouflage 伪装; incorporate 并入; silky 丝绸材质(应为“丝质的”，silky 是形容词，要写“…的”；这里的 silk 是蛛丝，不是丝绸); egg sac 卵囊; perches 栖息; vertical 竖直的; conspicuous 显眼(应为“显眼的”，conspicuous 是形容词，要写“…的”); debris 碎屑; strip 带状物; compose 组成(原文是 composed，composed of 由…组成); as if 好像; ceal- 藏(词根); concealment 隐蔽的(应为“隐蔽”，concealment 是名词，不要写成“…的”); assumed 被认为; wasps 黄蜂; offspring 后代; as opposed 与…相对; aid 辅助物; moderately 适度的(应为“适度地”，moderately 是副词，要写“…地”)。漏写：tube（管）、experimentally（通过实验手段地）。",
+  "own_meanings_source": "文字消息 2026-12-24 18:26；aid、moderately 是 2026-12-25 17:19 在截图里补的"
+ },
+ {
+  "date": "2026-12-25",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "15-1",
+  "title": "The Beginning of Planet Formation",
+  "kind": "日常",
+  "topic": "天文/行星形成",
+  "tokens": 124,
+  "unknown": 15,
+  "polysemy": 7,
+  "rate": 12.1,
+  "unclear_rate": 17.7,
+  "content_types": 89,
+  "unknown_types": 13,
+  "polysemy_types": 4,
+  "high": 93.0,
+  "mid": 66.7,
+  "low": 37.5,
+  "band_types": {
+   "high": 57,
+   "mid": 24,
+   "low": 8
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-25 17:19（手机，青绿色高亮，两张截图拼成一整段）",
+  "words": "innermost, terrestrial, leftover, settle, protoplanetary, bump, gently, head-on, rub, ceiling, sweater, turbulence, swirl",
+  "poly_words": "trace(a trace of 微量), fine(fine as 细小的), stick(stick to 粘住), round(going round 绕着)",
+  "unknown_lemmas": [
+   "innermost",
+   "terrestrial",
+   "leftover",
+   "settle",
+   "protoplanetary",
+   "bump",
+   "gently",
+   "head-on",
+   "rub",
+   "ceiling",
+   "sweater",
+   "turbulence",
+   "swirl"
+  ],
+  "poly_lemmas": [
+   "trace(微量)",
+   "fine(细小的)",
+   "stick(粘住)",
+   "round(绕着)"
+  ],
+  "text": "The four innermost planets of our solar system—Mercury, Venus, Earth, and Mars—are terrestrial, or rocky, planets. The beginning of their creation process occurred when the cloud of leftover material from the formation of the Sun settled into disc around the young star. Most of the material in the cloud, like the material of the Sun itself, was in the form of hydrogen and helium. But there was a trace of dust, no more than 2 percent of the original material, in the form of particles as fine as the particles in smoke. Heat from the young Sun blew much of the gas away, but the rotation of the original cloud ensured that the dust settled into a disc around the young Sun—a pro to planetary disc like the ones seen around young stars today. Within the disc, all the particles were moving in the same direction around the Sun, like runners going round a track. This meant that when they bumped into one another, they did so relatively gently, not in head-on collisions, giving the particles a chance to stick to one another. The tendency to stick may have been helped by electric forces produced by particles rubbing against one another, in the same way that you can make a child's balloon stick to the ceiling after rubbing it on a woolen sweater. Another important factor was turbulence in the gas, creating swirling structures like whirlwinds which gathered pieces of material together and gave them a chance to interact. Computer simulations show how objects as big as Ceres can form in this way—provided the particles can stick together.",
+  "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-1。青绿色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-25（17:19，手机截图）。 再次高亮按生词计：terrestrial（2021 12-1）、gently（2021 12-3）、ceiling（2020 29-2）、turbulence（2020 24-1）。 新生词：innermost（inner 的派生形，按生词计）、leftover、settle（settled 全段出现 2 次，按词计数各算一次；disc 按已会处理）、protoplanetary（她高亮的是 pro，笔记把 protoplanetary 拆成了 pro to planetary，按一个词计）、bump、head-on、rub（rubbing 出现 2 次，按词计数各算一次）、sweater、swirl。 熟词僻义：trace（a trace of 微量，不是“痕迹”；2021 12-1 标过 trace，那次是另一个用法）、fine（fine as 细小的）、stick（stick to 粘住，2020 18-3 P；全段出现 4 次，按词计数各算一次）、round（going round 绕着，介词用法，分析软件判成副词）。 高亮了但按已会处理（没计入）：blew（blow 的过去式，吹走，基础动词）、Ceres（谷神星，专有名词）、in the form of particles as fine as the particles in smoke（长短语，只计 fine）。 笔记里 “settled into disc” 少了 a，“pro to planetary” 应为 protoplanetary，正文先按笔记原样存。leftover 被分析软件判成专有名词，分析副本里换成 remaining 才计数（频段统计因此略偏高），正文没改。"
  }
 ]
