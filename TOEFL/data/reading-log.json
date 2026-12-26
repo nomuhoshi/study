@@ -6886,5 +6886,53 @@
   ],
   "text": "The four innermost planets of our solar system—Mercury, Venus, Earth, and Mars—are terrestrial, or rocky, planets. The beginning of their creation process occurred when the cloud of leftover material from the formation of the Sun settled into disc around the young star. Most of the material in the cloud, like the material of the Sun itself, was in the form of hydrogen and helium. But there was a trace of dust, no more than 2 percent of the original material, in the form of particles as fine as the particles in smoke. Heat from the young Sun blew much of the gas away, but the rotation of the original cloud ensured that the dust settled into a disc around the young Sun—a pro to planetary disc like the ones seen around young stars today. Within the disc, all the particles were moving in the same direction around the Sun, like runners going round a track. This meant that when they bumped into one another, they did so relatively gently, not in head-on collisions, giving the particles a chance to stick to one another. The tendency to stick may have been helped by electric forces produced by particles rubbing against one another, in the same way that you can make a child's balloon stick to the ceiling after rubbing it on a woolen sweater. Another important factor was turbulence in the gas, creating swirling structures like whirlwinds which gathered pieces of material together and gave them a chance to interact. Computer simulations show how objects as big as Ceres can form in this way—provided the particles can stick together.",
   "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-1。青绿色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-25（17:19，手机截图）。 再次高亮按生词计：terrestrial（2021 12-1）、gently（2021 12-3）、ceiling（2020 29-2）、turbulence（2020 24-1）。 新生词：innermost（inner 的派生形，按生词计）、leftover、settle（settled 全段出现 2 次，按词计数各算一次；disc 按已会处理）、protoplanetary（她高亮的是 pro，笔记把 protoplanetary 拆成了 pro to planetary，按一个词计）、bump、head-on、rub（rubbing 出现 2 次，按词计数各算一次）、sweater、swirl。 熟词僻义：trace（a trace of 微量，不是“痕迹”；2021 12-1 标过 trace，那次是另一个用法）、fine（fine as 细小的）、stick（stick to 粘住，2020 18-3 P；全段出现 4 次，按词计数各算一次）、round（going round 绕着，介词用法，分析软件判成副词）。 高亮了但按已会处理（没计入）：blew（blow 的过去式，吹走，基础动词）、Ceres（谷神星，专有名词）、in the form of particles as fine as the particles in smoke（长短语，只计 fine）。 笔记里 “settled into disc” 少了 a，“pro to planetary” 应为 protoplanetary，正文先按笔记原样存。leftover 被分析软件判成专有名词，分析副本里换成 remaining 才计数（频段统计因此略偏高），正文没改。"
+ },
+ {
+  "date": "2026-12-26",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "15-2",
+  "title": "The Beginning of Planet Formation",
+  "kind": "日常",
+  "topic": "天文/行星形成与放射性元素",
+  "tokens": 148,
+  "unknown": 14,
+  "polysemy": 1,
+  "rate": 9.5,
+  "unclear_rate": 10.1,
+  "content_types": 115,
+  "unknown_types": 12,
+  "polysemy_types": 1,
+  "high": 100.0,
+  "mid": 76.9,
+  "low": 22.2,
+  "band_types": {
+   "high": 80,
+   "mid": 26,
+   "low": 9
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-26 17:29（备忘录，紫色高亮）",
+  "words": "globule, chondrule, centigrade, molten, blob, buildup, lump, spray, blast, proportion, isotope, fate",
+  "poly_words": "pulse(a pulse of 一阵)",
+  "unknown_lemmas": [
+   "globule",
+   "chondrule",
+   "centigrade",
+   "molten",
+   "blob",
+   "buildup",
+   "lump",
+   "spray",
+   "blast",
+   "proportion",
+   "isotope",
+   "fate"
+  ],
+  "poly_lemmas": [
+   "pulse(一阵)"
+  ],
+  "text": "Something else may also have helped the particles to stick together—something else that is special about the solar system. Studies of pieces of rock from meteorites show that the dusty disc around the young Sun contained tiny globules of material, known as chondrules, formed by melting at temperatures between 1,200 degrees Centigrade and 1,600 degrees centigrade. Molten, or partly molten, blobs would be more sticky and encourage the buildup of larger lumps of stuff in the disc. But how did they get so hot? The most likely explanation is that the heat was released by radioactive elements that had been sprayed by a nearby star in the process of dying into the gas cloud from which the planets formed. One possibility is that a supernova occurred close to the cloud that became the Sun just before the Sun formed; it is even possible that the blast wave from this explosion triggered the collapse of the gas cloud that became the Sun and solar system. Supporting evidence for this idea comes from measurements of the proportions of various isotopes (different forms of an element) found in meteorites. Radioactive aluminium-26 seems to have been present in the proto-solar system from the beginning, but a pulse of iron-60 arrived about million years later. This matches what we know about the fate of a very large star, with more than 30 times as much mass as the Sun. In the late stages of its life, the star first blows away much of the outer layers of material, which by then is relatively rich in aluminium-26, in a wind easily strong enough to cause any nearby gas cloud to collapse. The star only explodes at the very end of its life, showering the neighborhood with elements including iron-60.",
+  "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-2（15-3 截图里还没有高亮，等她标完）。紫色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-26（17:29）。 再次高亮按生词计：spray（2020 22-5）、blast（2020 26-2、26-4、2021 12-1）、proportion（2020 22-1、2021 9-2、2021 11-1，这是第四次标）、isotope（2021 6-2）。 新生词：globule、chondrule、centigrade（Centigrade 全段出现 2 次，molten 出现 2 次，按词计数各算一次）、molten、blob、buildup、lump、fate。 熟词僻义：pulse（a pulse of iron-60 一阵，不是“脉搏”）。 高亮了但按已会处理（没计入）：blows away（blow away，基础短语；blow 前一段 blew 也按已会处理）、blast wave 里的 wave（2020 24-1 P，这里是基本义“波”，只计 blast）。 笔记里 “about million years later” 可能少了 a。Centigrade 首字母大写被分析软件判成专有名词，分析副本里改成小写才计数，正文没改。 她另外写了 Ceres 谷神星（小行星里最大的物体），是 15-1 的释义，没写在这里。"
  }
 ]
