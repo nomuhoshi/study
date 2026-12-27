@@ -6938,5 +6938,43 @@
   "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-2（15-3 截图里还没有高亮，等她标完）。紫色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-26（17:29）。 再次高亮按生词计：spray（2020 22-5）、blast（2020 26-2、26-4、2021 12-1）、proportion（2020 22-1、2021 9-2、2021 11-1，这是第四次标）、isotope（2021 6-2）。 新生词：globule、chondrule、centigrade（Centigrade 全段出现 2 次，molten 出现 2 次，按词计数各算一次）、molten、blob、buildup、lump、fate。 熟词僻义：pulse（a pulse of iron-60 一阵，不是“脉搏”）。 高亮了但按已会处理（没计入）：blows away（blow away，基础短语；blow 前一段 blew 也按已会处理）、blast wave 里的 wave（2020 24-1 P，这里是基本义“波”，只计 blast）。 笔记里 “about million years later” 可能少了 a。Centigrade 首字母大写被分析软件判成专有名词，分析副本里改成小写才计数，正文没改。 她另外写了 Ceres 谷神星（小行星里最大的物体），是 15-1 的释义，没写在这里。",
   "own_meanings": "Globules 小颗粒(应为“小球粒”，glob 就是“球”，小颗粒丢了“球”的意思); glob- 球(词根); chondrules 陨石球粒; chondr- 颗粒(词根); Centigrade 摄氏度; Molten 融化了(应为“熔融的”，molten 是形容词，“融化了”是动词短语); blobs 一小团; buildup 堆积; lumps 团块; sprayed 喷洒; blast wave 冲击波; blast 爆炸; proportion 比例; isotopes 同位素; pulse 一阵; fate 结局; blows away 吹散。",
   "own_meanings_source": "文字消息 2026-12-26 18:02"
+ },
+ {
+  "date": "2026-12-27",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "15-3",
+  "title": "The Beginning of Planet Formation",
+  "kind": "日常",
+  "topic": "天文/行星形成与放射性元素",
+  "tokens": 46,
+  "unknown": 1,
+  "polysemy": 2,
+  "rate": 2.2,
+  "unclear_rate": 6.5,
+  "content_types": 38,
+  "unknown_types": 1,
+  "polysemy_types": 2,
+  "high": 93.3,
+  "mid": 83.3,
+  "low": 100.0,
+  "band_types": {
+   "high": 30,
+   "mid": 6,
+   "low": 2
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-27 23:26（紫色高亮）",
+  "words": "rival",
+  "poly_words": "fed(fed into 被输入), speaking(statistically speaking 就统计而言)",
+  "unknown_lemmas": [
+   "rival"
+  ],
+  "poly_lemmas": [
+   "feed(被输入)",
+   "speak(…speaking 就…而言)"
+  ],
+  "text": "There is a rival idea, developed in Barcelona by Josep Trigo-Rodriguez and colleagues, which suggests that the radioactive material was fed into the solar system as it was forming from much less massive star which came much closer to the Sun. The right proportion of isotopes could have come in the wind of material being blown away from a star with only six times as much mass as our Sun in the last stage s of its life. But the star would have to be very close to the Sun for this to happen—closer than 10 light-years—which makes such an event unlikely, statistically speaking.",
+  "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-3。紫色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-27（23:26）。 再次高亮按生词计：rival（2020 17-4、2021 4-3，这是第三次标）。 熟词僻义：fed into（feed into 被输入，2020 15-3 标过 fed，也是 P）、speaking（statistically speaking 就统计而言，“…speaking”固定用法）。 高亮了但按已会处理（没计入）：Barcelona（专有名词，巴塞罗那）、as it（as 当…的同时，基础搭配）、came much closer（much 加强比较级 closer，基础搭配）、being blown away（blow away 被吹走，基础短语；15-1 的 blew、15-2 的 blows away 也同样按已会处理）。 这段 isotopes、proportion 出现但这次没高亮，按已会计。 笔记原文 “from much less massive star” 少了 a，“last stage s” 多了空格，正文按截图原样存；分析副本里 stage s 改成 stages、Trigo-Rodriguez 与 light-years 去连字符并成一个词。 这段没有她写的释义。"
  }
 ]
