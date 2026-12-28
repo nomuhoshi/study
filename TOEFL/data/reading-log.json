@@ -6978,5 +6978,52 @@
   "note": "2021 套 Passage 15 The Beginning of Planet Formation 的 15-3。紫色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-27（23:26）。 再次高亮按生词计：rival（2020 17-4、2021 4-3，这是第三次标）。 熟词僻义：fed into（feed into 被输入，2020 15-3 标过 fed，也是 P）、speaking（statistically speaking 就统计而言，“…speaking”固定用法）。 高亮了但按已会处理（没计入）：Barcelona（专有名词，巴塞罗那）、as it（as 当…的同时，基础搭配）、came much closer（much 加强比较级 closer，基础搭配）、being blown away（blow away 被吹走，基础短语；15-1 的 blew、15-2 的 blows away 也同样按已会处理）。 这段 isotopes、proportion 出现但这次没高亮，按已会计。 笔记原文 “from much less massive star” 少了 a，“last stage s” 多了空格，正文按截图原样存；分析副本里 stage s 改成 stages、Trigo-Rodriguez 与 light-years 去连字符并成一个词。 这段没有她写的释义。 她读不懂第一句的后半（fed into … as it was forming from much less massive star which came much closer），已讲：from 接 was fed 不接 forming；much less massive 对比 15-2 的 30 倍太阳质量的大恒星。释义 7 项全写，came much closer 的“的”应为“得”。",
   "own_meanings": "rival 对立的; Barcelona 巴塞罗那; fed into 被送入; as it was forming 当它正在形成的时候(她写的比高亮的 as it 长，是整个从句的意思); came much closer 靠近得多(她写的是“靠近的多”，“的”是笔误，程度补语用“得”); being blown away 被吹走; speaking 就…而言(她写“就x而言”，x 是占位符；statistically speaking 就统计而言)。",
   "own_meanings_source": "文字消息 2026-12-27 23:29"
+ },
+ {
+  "date": "2026-12-28",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "16-1",
+  "title": "Species Competition",
+  "kind": "日常",
+  "topic": "生物/种间竞争与竞争排斥原理",
+  "tokens": 126,
+  "unknown": 13,
+  "polysemy": 1,
+  "rate": 10.3,
+  "unclear_rate": 11.1,
+  "content_types": 87,
+  "unknown_types": 11,
+  "polysemy_types": 1,
+  "high": 100.0,
+  "mid": 73.9,
+  "low": 50.0,
+  "band_types": {
+   "high": 52,
+   "mid": 23,
+   "low": 12
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-28 13:48（手机截图，青绿色高亮）",
+  "words": "interspecific, devise, elegant, displace, postulate, exclusion, acre, planktonic, algae, suspend, contradict",
+  "poly_words": "formal(formal understanding 严谨系统的)",
+  "unknown_lemmas": [
+   "interspecific",
+   "devise",
+   "elegant",
+   "displace",
+   "postulate",
+   "exclusion",
+   "acre",
+   "planktonic",
+   "algae",
+   "suspend",
+   "contradict"
+  ],
+  "poly_lemmas": [
+   "formal(严谨系统的)"
+  ],
+  "text": "Interspecific competition occurs when two or more species seek the same limited resource. In the 1930s, Russian biologist G. F. Gause devised a set of elegant laboratory experiments that provide the basis for our formal understanding of competition. Gause grew two different species of the single-celled Paramecium—P. aurelia and P. caudatum—separately and together. Populations of both species always increased more rapidly when they were grown alone. When grown together, populations of both species grew more slowly. Eventually, P. aurelia totally displaced P. caudatum. The results of his experiments with Paramecium species, along with similar experiments he performed on other organisms, led Gause to form this postulate: two species that directly compete for essential resources cannot coexist; one species will eventually displace the other. This postulate has come to be known as the competitive exclusion principle. An acre of tropical forest may include over 100 species of trees, all of which depend on the same soil, water, and nutrients. Freshwater lakes may have dozens of species of fish, all of which feed on the planktonic algae and animals suspended in the water. Indeed, two or more species of Paramecium may be found in the same lake. These and many other examples from ecological communities in nature seem to contradict Gause's principle. If two competing species cannot coexist in the laboratory, how are they able to coexist in natural settings? This question has been the basis for hundreds of ecological studies.",
+  "note": "2021 套 Passage 16 Species Competition 的 16-1。青绿色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-28（13:48，手机截图，两张拼成整段）。 再次高亮按生词计：devise（2021 2-1）、displace（2020 17-6）、algae（2020 19-3、24-4）、suspend（2020 14-2，这次是“悬浮”，仍按生词计）、contradict（2021 9-2）。 新生词：interspecific（inter- + specific，技术词）、elegant、postulate（全段出现 2 次，按词计数各算一次）、exclusion（取自 competitive exclusion principle，只计 exclusion，competitive 与 principle 按已会）、acre、planktonic。displace 全段出现 2 次（第二次 displace the other 没高亮），按词计数各算一次。 熟词僻义：formal（formal understanding 严谨系统的，不是“正式的”）。 高亮了但按已会处理（没计入）：Paramecium（草履虫属名，按专有名词）、along with（基础搭配）。 这段 P. aurelia、P. caudatum 是专有名词，不计。分析副本里 single-celled 去连字符并成一个词，正文没改。 这段没有她写的释义。"
  }
 ]
