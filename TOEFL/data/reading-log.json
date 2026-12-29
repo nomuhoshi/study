@@ -7027,5 +7027,54 @@
   "note": "2021 套 Passage 16 Species Competition 的 16-1。青绿色高亮。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-28（13:48，手机截图，两张拼成整段）。 再次高亮按生词计：devise（2021 2-1）、displace（2020 17-6）、algae（2020 19-3、24-4）、suspend（2020 14-2，这次是“悬浮”，仍按生词计）、contradict（2021 9-2）。 新生词：interspecific（inter- + specific，技术词）、elegant、postulate（全段出现 2 次，按词计数各算一次）、exclusion（取自 competitive exclusion principle，只计 exclusion，competitive 与 principle 按已会）、acre、planktonic。displace 全段出现 2 次（第二次 displace the other 没高亮），按词计数各算一次。 熟词僻义：formal（formal understanding 严谨系统的，不是“正式的”）。 高亮了但按已会处理（没计入）：Paramecium（草履虫属名，按专有名词）、along with（基础搭配）。 这段 P. aurelia、P. caudatum 是专有名词，不计。分析副本里 single-celled 去连字符并成一个词，正文没改。 这段没有她写的释义。",
   "own_meanings": "interspecific 物种间的; devised 设计出; elegant 巧妙的; formal 严谨的(她写“严谨正式”，句中义是严谨系统的，“正式”不是这里的意思); Paramecium 草履虫; displaced 取代; along with 连同; postulate 假说; exclusion 排斥(高亮的是整个术语 competitive exclusion principle 竞争排斥原理，她只写了 exclusion); acre 英亩(她补写的“20m的平方”数值不对，一英亩约 4047 平方米，约 64 米×64 米); planktonic 浮游的(她写的是名词 plankton 浮游生物，原文是形容词 planktonic); algae 藻类; suspended 悬浮着的; contradict 与…矛盾(她写“与x矛盾”，x 是占位符)。另写：specific 物种(不对，specific 是“具体的、特定的”，物种是 species，不入题)。",
   "own_meanings_source": "文字消息 2026-12-28 18:43"
+ },
+ {
+  "date": "2026-12-29",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "16-2",
+  "title": "Species Competition",
+  "kind": "日常",
+  "topic": "生物/生态位与竞争物种共存",
+  "tokens": 161,
+  "unknown": 16,
+  "polysemy": 7,
+  "rate": 9.9,
+  "unclear_rate": 14.3,
+  "content_types": 102,
+  "unknown_types": 9,
+  "polysemy_types": 5,
+  "high": 96.8,
+  "mid": 71.4,
+  "low": 63.6,
+  "band_types": {
+   "high": 63,
+   "mid": 28,
+   "low": 11
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-30 05:17（备忘录，iPad，前半青绿色后半紫色）",
+  "words": "niche, constraint, overlap, warbler, caterpillar, diverse, herb, prairie, vie",
+  "poly_words": "term(the term X 术语), occur(a species occurs 存在、分布), give(given the constraints 考虑到), grass(grasses), map(a careful mapping 绘制分布图)",
+  "unknown_lemmas": [
+   "niche",
+   "constraint",
+   "overlap",
+   "warbler",
+   "caterpillar",
+   "diverse",
+   "herb",
+   "prairie",
+   "vie"
+  ],
+  "poly_lemmas": [
+   "term(术语)",
+   "occur(存在、分布)",
+   "give(考虑到)",
+   "grass",
+   "mapping(绘制分布图)"
+  ],
+  "text": "Ecologist G. Evelyn Hutchinson provided one of the most important explanations for the coexistence of competing organisms. He proposed that each species has a fundamental niche, the complete range of environmental conditions, such as requirements for temperature, food, and water, over which the species might possibly exist. Hutchinson noted, however, that few species actually grow and reproduce in all parts of this theoretical range. Rather, species usually exist only where they are able to compete effectively against other species. Hutchinson used the term realized niche to describe the range of conditions where a species actually occurs given the constraints of competition. Species whose fundamental niches overlap significantly are potential competitors. Hutchinson suggested that these potential competitors are able to coexist because they divide up the fundamental niche. Hutchinson called this division of resources niche differentiation. Niche differentiation occurs among many different kinds of organisms. For example, five different species of warblers, small insect-eating birds, occur together in the evergreen forests of the United States. During nesting season, the primary food of all the warblers is caterpillars. Careful studies of the birds' feeding behavior reveal that each species competes most effectively in a different part of the forest's highest layer, and that is where each species can be found. The diverse grasses and herbs that grow in native prairies provide another example of niche differentiation. Above ground, these plants appear to be vying for the same space and resources. However, a careful mapping of root systems shows that different species are adapted to exploiting different portions of the soil. In addition, some species compete most effectively when growing in bright light, whereas others compete effectively when growing in the shade of taller plants.",
+  "note": "2021 套 Passage 16 Species Competition 的 16-2。前半青绿色、后半紫色（niche 到 divide up 是青绿色，warblers 到 taller 是紫色）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-29（备忘录时间是 12-30 05:17，没到 06:00，按前一天记）。 再次高亮按生词计：niche（2020 13-6）、caterpillar（2021 7-1）。 新生词：constraint、overlap、warbler（全段出现 2 次，按词计数各算一次）、diverse、herb、prairie、vie。niche 全段出现 7 次（有的没高亮），按词计数各算一次。 熟词僻义：term（the term X 术语，2020 27-2、30-5 也标过 P）、occur（a species occurs 存在、分布，全段 occur/occurs 共 3 次按词计数，另外两处是普通义）、given（given the constraints 考虑到，2020 25-1、2021 14-1 也标过 P）、grass（2021 1-3 标过 P，这次 grasses 仍按 P）、mapping（a careful mapping of root systems 绘制分布图，不是“地图”）。 高亮了但按已会处理（没计入）：complete range、compete effectively、divide up、root systems（简单搭配）、whereas（连接词）、taller（tall 的比较级）。 分析副本里 insect-eating 去连字符并成一个词，正文没改。16-3 的开头出现在截图底部，没有高亮，等她标完。这段没有她写的释义。"
  }
 ]
