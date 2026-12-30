@@ -7078,5 +7078,43 @@
   "note": "2021 套 Passage 16 Species Competition 的 16-2。前半青绿色、后半紫色（niche 到 divide up 是青绿色，warblers 到 taller 是紫色）。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-29（备忘录时间是 12-30 05:17，没到 06:00，按前一天记）。 再次高亮按生词计：niche（2020 13-6）、caterpillar（2021 7-1）。 新生词：constraint、overlap、warbler（全段出现 2 次，按词计数各算一次）、diverse、herb、prairie、vie。niche 全段出现 7 次（有的没高亮），按词计数各算一次。 熟词僻义：term（the term X 术语，2020 27-2、30-5 也标过 P）、occur（a species occurs 存在、分布，全段 occur/occurs 共 3 次按词计数，另外两处是普通义）、given（given the constraints 考虑到，2020 25-1、2021 14-1 也标过 P）、grass（2021 1-3 标过 P，这次 grasses 仍按 P）、mapping（a careful mapping of root systems 绘制分布图，不是“地图”）。 高亮了但按已会处理（没计入）：complete range、compete effectively、divide up、root systems（简单搭配）、whereas（连接词）、taller（tall 的比较级）。 分析副本里 insect-eating 去连字符并成一个词，正文没改。16-3 的开头出现在截图底部，没有高亮，等她标完。这段没有她写的释义。",
   "own_meanings": "niche 生态位; complete range 完整的范围; compete effectively 有效地竞争(她写“有效的竞争”，effectively 是副词，要写“…地”); term 术语; occurs 存在; given 考虑到; constraints 限制(她拼成 constrains，原文是名词 constraints); overlap 重叠; divide up 分开(她拼成 divede up); warblers 小鸟(补充：具体是莺，一种小型食虫鸣禽); caterpillars 毛毛虫; diverse 多样的; grasses 草; herbs 草本植物; prairies 大草原; vying 竞争(补充：vie for 是争夺，比 compete 更强调互相争抢); mapping 绘制分布图; root systems 根系; whereas 然而(她补充：连接两个相对比的情况); taller 更高的。",
   "own_meanings_source": "文字消息 2026-12-30 05:31（学习日 12-29）"
+ },
+ {
+  "date": "2026-12-30",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "16-3",
+  "title": "Species Competition",
+  "kind": "日常",
+  "topic": "生物/环境变化与竞争物种共存",
+  "tokens": 80,
+  "unknown": 2,
+  "polysemy": 2,
+  "rate": 2.5,
+  "unclear_rate": 5.0,
+  "content_types": 61,
+  "unknown_types": 2,
+  "polysemy_types": 1,
+  "high": 97.5,
+  "mid": 86.7,
+  "low": 100.0,
+  "band_types": {
+   "high": 40,
+   "mid": 15,
+   "low": 6
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-30 17:43（iPad 备忘录，waste products、reversed 青绿色，persist 紫色）",
+  "words": "reverse, persist",
+  "poly_words": "waste(waste products 废物)",
+  "unknown_lemmas": [
+   "reverse",
+   "persist"
+  ],
+  "poly_lemmas": [
+   "waste(废物)"
+  ],
+  "text": "Some of Gause's experiments support Hutchinson's niche differentiation hypothesis. Under any specific set of conditions—the same temperature, water availability, food source, etc.—Gause's principle holds true. But if conditions change, competition among species may produce different winners and losers. Indeed, if waste products are periodically removed, the outcome of the competition between P. aurelia and P. caudatum is reversed and P. caudatum wins. Thus, in a complex environment where waste materials are collected in some places and not in others, these two species could coexist. Time is required for one species to competitively displace another, and the competitive exclusion principle presumes that environmental conditions remain constant during that time. In nature, however, environments change from season to season and from year to year, so conditions that are favorable to a particular species may not persist and environments that are constantly changing may allow competing species to coexist.",
+  "note": "2021 套 Passage 16 Species Competition 的 16-3。waste products、reversed 是青绿色，persist 是紫色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-30（17:43，iPad 备忘录截图）。 新生词：reverse（reversed 被逆转）、persist。 熟词僻义：waste（waste products 废物，2020 15-3 标过 P；全段 waste 出现 2 次，第二处 waste materials 按词计数也计入）。 高亮了但没单独计入：waste products 里的 product 按已会。 截图里 “coexist.” 后面换了一行再接 “Time is required…”，我按同一段存。截图底部出现 Passage 17 标题 Origins of the Industrial Revolution，下次再记。这段没有她写的释义。"
  }
 ]
