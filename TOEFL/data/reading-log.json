@@ -7115,6 +7115,65 @@
    "waste(废物)"
   ],
   "text": "Some of Gause's experiments support Hutchinson's niche differentiation hypothesis. Under any specific set of conditions—the same temperature, water availability, food source, etc.—Gause's principle holds true. But if conditions change, competition among species may produce different winners and losers. Indeed, if waste products are periodically removed, the outcome of the competition between P. aurelia and P. caudatum is reversed and P. caudatum wins. Thus, in a complex environment where waste materials are collected in some places and not in others, these two species could coexist. Time is required for one species to competitively displace another, and the competitive exclusion principle presumes that environmental conditions remain constant during that time. In nature, however, environments change from season to season and from year to year, so conditions that are favorable to a particular species may not persist and environments that are constantly changing may allow competing species to coexist.",
-  "note": "2021 套 Passage 16 Species Competition 的 16-3。waste products、reversed 是青绿色，persist 是紫色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-30（17:43，iPad 备忘录截图）。 新生词：reverse（reversed 被逆转）、persist。 熟词僻义：waste（waste products 废物，2020 15-3 标过 P；全段 waste 出现 2 次，第二处 waste materials 按词计数也计入）。 高亮了但没单独计入：waste products 里的 product 按已会。 截图里 “coexist.” 后面换了一行再接 “Time is required…”，我按同一段存。截图底部出现 Passage 17 标题 Origins of the Industrial Revolution，下次再记。这段没有她写的释义。"
+  "note": "2021 套 Passage 16 Species Competition 的 16-3。waste products、reversed 是青绿色，persist 是紫色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-30（17:43，iPad 备忘录截图）。 新生词：reverse（reversed 被逆转）、persist。 熟词僻义：waste（waste products 废物，2020 15-3 标过 P；全段 waste 出现 2 次，第二处 waste materials 按词计数也计入）。 高亮了但没单独计入：waste products 里的 product 按已会。 截图里 “coexist.” 后面换了一行再接 “Time is required…”，我按同一段存。截图底部出现 Passage 17 标题 Origins of the Industrial Revolution，下次再记。这段没有她写的释义。",
+  "own_meanings": "waste products 废物; reversed 被逆转(她写“被逆转的”，句中 is reversed 是谓语，不需要“的”); persist 持续存在。",
+  "own_meanings_source": "截图 2026-12-31 18:01 顶部露出的备忘录（她没单独发文字）"
+ },
+ {
+  "date": "2026-12-31",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "17-1",
+  "title": "Origins of the Industrial Revolution",
+  "kind": "日常",
+  "topic": "历史/工业革命的起源与纺织业",
+  "tokens": 158,
+  "unknown": 22,
+  "polysemy": 4,
+  "rate": 13.9,
+  "unclear_rate": 16.5,
+  "content_types": 127,
+  "unknown_types": 18,
+  "polysemy_types": 4,
+  "high": 95.3,
+  "mid": 56.7,
+  "low": 54.5,
+  "band_types": {
+   "high": 86,
+   "mid": 30,
+   "low": 11
+  },
+  "method_version": 1,
+  "source": "截图 2026-12-31 18:01（手机截图两张，青绿色高亮）",
+  "words": "arise, back-country, cottage, craftspeople, render, obsolete, loom, painstakingly, inanimate, alter, breakthrough, cotton, textile, grain, miller, harness, rural, waterfall",
+  "poly_words": "tender(tenders of machines 看管者), secondary(第二产业), rush(rushing streams 湍急的), plant(textile plants 纺织厂)",
+  "unknown_lemmas": [
+   "arise",
+   "back-country",
+   "cottage",
+   "craftspeople",
+   "render",
+   "obsolete",
+   "loom",
+   "painstakingly",
+   "inanimate",
+   "alter",
+   "breakthrough",
+   "cotton",
+   "textile",
+   "grain",
+   "miller",
+   "harness",
+   "rural",
+   "waterfall"
+  ],
+  "poly_lemmas": [
+   "tender(看管者)",
+   "secondary(第二产业)",
+   "rush(湍急的)",
+   "plant(工厂)"
+  ],
+  "text": "The Industrial Revolution, the wave of technological, economic and social changes that helped produce what we know as modern Europe, arose among back-country English cottage craftspeople in the early 1700s and fundamentally restructured industry. First, human hands were replaced by machines in the fashioning of finished products, rendering the word manufacturing (\"made by hand\") technically obsolete. No longer would the weaver sit at a hand loom and painstakingly produce each piece of cloth. Instead, large mechanical looms were invented to do the job faster and more economically. Second, human power gave way to various forms of inanimate power. The machines were driven by water power, the burning of fossil fuels, and later by hydroelectricity and the energy of the atom. Men and women, once the proud producers of fine handmade goods, became tenders of machines. Within a century and a half of its beginnings, this economic revolution had greatly altered industrial activity. The initial breakthrough came in the secondary, or manufacturing sector. More exactly, it occurred in the British cotton textile industry, centered at that time in the district of Lancashire in western England. At first the changes were modest and on a small scale. Mechanical looms were invented, and flowing water, long used as a source of power by local grain millers, was harnessed to drive the looms. During this stage, manufacturing industries remained largely rural, diffusing to sites where rushing streams could be found, especially waterfalls and rapids. Later in the eighteenth century the invention of the steam engine provided a better source of power, and a shift away from water-powered machines occurred. In the United States, too, the first factories were textile plants.",
+  "note": "2021 套 Passage 17 Origins of the Industrial Revolution 的 17-1。全段青绿色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-31（18:01，两张手机截图拼成整段）。 再次高亮按生词计：arise（2020 14-3、2021 8-3）、render（2020 12-6、28-1 P）、loom（2021 2-3；全段 loom/looms 共 4 次，按词计数各算一次）、painstakingly（2020 29-5）、alter（已标 4 次，这是第五次）、cotton 与 textile（2021 2-3；textile 全段 2 次）、grain（2020 25-3）。 新生词：back-country、cottage、craftspeople（craft 她以前标过，craftspeople 是新词，按生词计）、obsolete、inanimate、breakthrough、miller、harness、rural、waterfall。 熟词僻义：tender（tenders of machines 看管者，不是“温柔的”）、secondary（the secondary sector 第二产业）、rush（rushing streams 湍急的）、plant（textile plants 纺织厂，不是“植物”）。 高亮了但按已会处理（没计入）：shift away（a shift away from，基础搭配）。 分析副本里 back-country、water-powered 去连字符并成一个词，正文没改。Lancashire 是专有名词，没高亮也不计。 她备忘录顶部露出了 16-3 的释义（waste products废物 / reversed被逆转的 / persist持续存在），已记到 16-3。这段没有她写的释义。"
  }
 ]
