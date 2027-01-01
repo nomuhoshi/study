@@ -7177,5 +7177,62 @@
   "note": "2021 套 Passage 17 Origins of the Industrial Revolution 的 17-1。全段青绿色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 12-31（18:01，两张手机截图拼成整段）。 再次高亮按生词计：arise（2020 14-3、2021 8-3）、render（2020 12-6、28-1 P）、loom（2021 2-3；全段 loom/looms 共 4 次，按词计数各算一次）、painstakingly（2020 29-5）、alter（已标 4 次，这是第五次）、cotton 与 textile（2021 2-3；textile 全段 2 次）、grain（2020 25-3）。 新生词：back-country、cottage、craftspeople（craft 她以前标过，craftspeople 是新词，按生词计）、obsolete、inanimate、breakthrough、miller、harness、rural、waterfall。 熟词僻义：tender（tenders of machines 看管者，不是“温柔的”）、secondary（the secondary sector 第二产业）、rush（rushing streams 湍急的）、plant（textile plants 纺织厂，不是“植物”）。 高亮了但按已会处理（没计入）：shift away（a shift away from，基础搭配）。 分析副本里 back-country、water-powered 去连字符并成一个词，正文没改。Lancashire 是专有名词，没高亮也不计。 她备忘录顶部露出了 16-3 的释义（waste products废物 / reversed被逆转的 / persist持续存在），已记到 16-3。这段没有她写的释义。",
   "own_meanings": "arose among 在…中兴起(她写 arise among，原文是过去式 arose); back-country 偏远乡村的(她写“偏远乡村”，形容词要加“的”); cottage 农舍; rendering 使…变得; obsolete 过时的(她写“过时”，形容词要加“的”); loom 织布机; painstakingly 一丝不苟地(她写“一丝不苟的”，副词要写“…地”); inanimate 无生命的; tenders 看管者; altered 改变; breakthrough 突破; secondary 第二产业; cotton 棉花; textile 纺织品; grain 谷物; millers 磨坊工人; harnessed 被利用; rural 乡村的; rushing 湍急的; waterfalls 瀑布; a shift away from 不再用…，转向别的(她写“不再用x而是”，没写完，别用 x 占位); textile plants 纺织厂(她写 textile纺织厂、plant工厂；纺织厂是整个 textile plants，plant 在这里是工厂，不是植物)。漏写：craftspeople（手工艺人，craftsperson 的复数）。",
   "own_meanings_source": "文字消息 2026-12-31 18:11"
+ },
+ {
+  "date": "2027-01-01",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "17-2",
+  "title": "Origins of the Industrial Revolution",
+  "kind": "日常",
+  "topic": "历史/工业革命中的冶金与钢铁业",
+  "tokens": 110,
+  "unknown": 21,
+  "polysemy": 6,
+  "rate": 19.1,
+  "unclear_rate": 24.5,
+  "content_types": 92,
+  "unknown_types": 16,
+  "polysemy_types": 6,
+  "high": 90.2,
+  "mid": 62.5,
+  "low": 44.4,
+  "band_types": {
+   "high": 51,
+   "mid": 32,
+   "low": 9
+  },
+  "method_version": 1,
+  "source": "截图 2027-01-01 19:53（手机截图两张，青绿色高亮）",
+  "words": "metallurgy, rural, forge, fireplace, situate, ore, charcoal, smelting, fuse, mysterious, ritual, superstition, furnace, blast, mill, anvil",
+  "poly_words": "carry(carried on 开展), sweep(swept away 被清除), coke(焦炭), rolling(rolling mills 轧钢), mass(mass production 大规模), result(resulted 随之发生)",
+  "unknown_lemmas": [
+   "metallurgy",
+   "rural",
+   "forge",
+   "fireplace",
+   "situate",
+   "ore",
+   "charcoal",
+   "smelting",
+   "fuse",
+   "mysterious",
+   "ritual",
+   "superstition",
+   "furnace",
+   "blast",
+   "mill",
+   "anvil"
+  ],
+  "poly_lemmas": [
+   "carry(开展)",
+   "sweep(被清除)",
+   "coke(焦炭)",
+   "rolling(轧钢)",
+   "mass(大规模)",
+   "result(随之发生)"
+  ],
+  "text": "Metallurgy was also affected. Traditionally, metal industries had been small-scale, rural enterprises, carried on in small forges (fireplaces where metals were heated and shaped) situated near ore deposits. Forests provided charcoal for the smelting process in which ores were melted and fused. The chemical changes that occurred in the making of steel remained mysterious even to the people who made steel, and much ritual superstition and ceremony were associated with steelmaking. Techniques had changed little in 2,500 years. The Industrial Revolution radically altered all this. In the eighteenth century, a series of inventions by iron makers allowed the old traditions, techniques, and rituals of steelmaking to be swept away and replaced with scientific, large-scale industry. Coke, nearly pure carbon derived from high-grade coal, was substituted for charcoal in the smelting process. Large blast furnaces replaced the forge, and efficient rolling mills took the place of hammer and anvil. Mass production of steel resulted, and the new industrial order was built of steel. Other manufacturing industries made similar transitions and entirely new types arose, such as machine-making.",
+  "note": "2021 套 Passage 17 Origins of the Industrial Revolution 的 17-2。全段青绿色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 2027-01-01（19:53，两张手机截图拼成整段）。 再次高亮按生词计：rural（2021 17-1）、ore（2021 4-2；全段 ore/ores 共 2 次）、fuse（2020 27-4）、ritual（2021 9-3；ritual 与 rituals 共 2 次）、blast（2020 26-2、26-4、2021 12-1、15-2）、mill（2021 10-1）。 新生词：metallurgy、forge（全段 forges/forge 共 2 次）、fireplace、situate、charcoal（全段 2 次）、smelting（全段 2 次）、mysterious、superstition、furnace、anvil。 熟词僻义：carry（carried on 开展，2020 26-3 标过 P）、sweep（swept away 被清除）、coke（焦炭，不是“可乐”）、rolling（rolling mills 轧钢；2020 19-1、2021 13-3 标过）、mass（mass production 大规模，2020 15-1、15-5、24-5 标过 P）、result（resulted 随之发生，2020 22-2、22-4、2021 1-1 标过 P）。 高亮了但按已会处理（没计入）：high-grade（简单复合词）、took the place（基础搭配）。 分析副本里 Metallurgy 换成 Metalworking、Coke 换成 Fuel（软件把这两个词判成专有名词，分别算生词和熟词僻义），small-scale、large-scale、high-grade、machine-making 去连字符并成一个词，正文没改。 17-3 的开头出现在截图底部，没有高亮，等她标完。这段没有她写的释义。"
  }
 ]
