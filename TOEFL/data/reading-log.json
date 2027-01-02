@@ -7236,5 +7236,52 @@
   "note": "2021 套 Passage 17 Origins of the Industrial Revolution 的 17-2。全段青绿色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 2027-01-01（19:53，两张手机截图拼成整段）。 再次高亮按生词计：rural（2021 17-1）、ore（2021 4-2；全段 ore/ores 共 2 次）、fuse（2020 27-4）、ritual（2021 9-3；ritual 与 rituals 共 2 次）、blast（2020 26-2、26-4、2021 12-1、15-2）、mill（2021 10-1）。 新生词：metallurgy、forge（全段 forges/forge 共 2 次）、fireplace、situate、charcoal（全段 2 次）、smelting（全段 2 次）、mysterious、superstition、furnace、anvil。 熟词僻义：carry（carried on 开展，2020 26-3 标过 P）、sweep（swept away 被清除）、coke（焦炭，不是“可乐”）、rolling（rolling mills 轧钢；2020 19-1、2021 13-3 标过）、mass（mass production 大规模，2020 15-1、15-5、24-5 标过 P）、result（resulted 随之发生，2020 22-2、22-4、2021 1-1 标过 P）。 高亮了但按已会处理（没计入）：high-grade（简单复合词）、took the place（基础搭配）。 分析副本里 Metallurgy 换成 Metalworking、Coke 换成 Fuel（软件把这两个词判成专有名词，分别算生词和熟词僻义），small-scale、large-scale、high-grade、machine-making 去连字符并成一个词，正文没改。 17-3 的开头出现在截图底部，没有高亮，等她标完。这段没有她写的释义。 她问 rolling 和 mill 有没有独自的意思：已讲 roll 轧、mill 磨坊/工厂，合起来 rolling mill 轧钢厂。07:45 补写 roll 滚、mill 磨坊（本义），句中义记 轧制的、工厂。",
   "own_meanings": "metallurgy 冶金业; rural 乡村的; carried on 开展经营; forges 铁匠铺(她另写了 forge 铁匠铺，是同一个词，原文还有 replaced the forge，锻造炉); fireplaces 炉灶; situated 位于; ore 矿石; charcoal 木炭; smelting 冶炼(她另写了 smelt 熔炼矿石，是原形，同一个词); fused 熔合在一起; mysterious 神秘的; ritual 仪式性的(原文另一处 rituals 是名词“仪式”，她也写了，两处合在这一题); superstition 迷信; swept 被扫除; coke 焦炭; high-grade 优质的(她写 high grade，原文是连字符); furnaces 炉子(blast furnaces 合起来是高炉); blast 鼓风; anvil 铁砧; mass 大规模的; resulted 随之出现; rolling 轧制的(她写“roll 滚”，是 roll 的本义；这里是金属加工的“轧”); mills 工厂(她写“mill 磨坊”，是本义；rolling mills＝轧钢厂)。漏写：took the place（取代，基础搭配）。",
   "own_meanings_source": "文字消息 2027-01-02 07:44；rolling、mill 另见文字消息 2027-01-02 07:45"
+ },
+ {
+  "date": "2027-01-02",
+  "date_estimated": false,
+  "set": "2021",
+  "passage": "17-3",
+  "title": "Origins of the Industrial Revolution",
+  "kind": "日常",
+  "topic": "历史/工业革命中的采矿与交通",
+  "tokens": 133,
+  "unknown": 11,
+  "polysemy": 1,
+  "rate": 8.3,
+  "unclear_rate": 9.0,
+  "content_types": 106,
+  "unknown_types": 11,
+  "polysemy_types": 1,
+  "high": 100.0,
+  "mid": 70.0,
+  "low": 70.0,
+  "band_types": {
+   "high": 66,
+   "mid": 30,
+   "low": 10
+  },
+  "method_version": 1,
+  "source": "截图 2027-01-02 20:53（手机截图两张，青绿色高亮）",
+  "words": "necessitate, conversion, bulky, flock, coalfield, copper, tertiary, notably, bulk, stimulus, creator",
+  "poly_words": "vessel(steel vessels 船)",
+  "unknown_lemmas": [
+   "necessitate",
+   "conversion",
+   "bulky",
+   "flock",
+   "coalfield",
+   "copper",
+   "tertiary",
+   "notably",
+   "bulk",
+   "stimulus",
+   "creator"
+  ],
+  "poly_lemmas": [
+   "vessel(船)"
+  ],
+  "text": "Primary industries—those that gather or extract raw materials—were also revolutionized. The first to feel the effects of the new technology was coal mining. The adoption of the steam engine necessitated huge amounts of coal to fire the boilers and the conversion to coke in the smelting process further increased the demand for coal. Fortunately, Great Britain had large coal deposits. New mining techniques and tools were invented, so that coal mining became a large-scale, mechanized activity. Coal, heavy and bulky, was difficult to transport. As a result, manufacturing industries began flocking to the coalfields in order to be near the supply. Similar modernization occurred in the mining of iron ore, copper, and other metals needed by rapidly growing industries. The Industrial Revolution also affected the tertiary (service) sector, most notably in the form of rapid bulk transportation. The traditional wooden sailing ships gave way to steel vessels driven by steam engines, canals were built, and the British-invented railroad came on the scene. The principal stimulus that led to these transportation breakthroughs was the need to move raw materials and finished products from one place to another, both cheaply and quickly. The impact of the Industrial Revolution would have been minimized had not the distribution of goods and services also been improved. It is no accident that the British, creators of the Industrial Revolution, also invented the railroad, initiated the first large-scale canal construction and revolutionized the shipbuilding industry.",
+  "note": "2021 套 Passage 17 Origins of the Industrial Revolution 的 17-3。全段青绿色。她没写意思，生词/熟词僻义是我按句中义判断。学习日 2027-01-02（20:53，两张手机截图拼成整段）。 再次高亮按生词计：conversion（2021 13-3）、copper（2020 22-5、2021 4-1，这是第三次）、notably（2021 6-1、8-3，这是第三次）。 新生词：necessitate、bulky、flock、coalfield、tertiary、bulk、stimulus、creator（create 是基础词，creator 是新高亮的派生词，按生词计）。 熟词僻义：vessel（steel vessels 船，不是“容器、血管”）。 高亮了但按已会处理（没计入）：wooden sailing、gave way to、came on the scene、had not the（虚拟倒装，省略 if）。 分析副本里 large-scale、British-invented 去连字符并成一个词，正文没改。Passage 18 的标题出现在截图底部，下次再记。这段没有她写的释义。"
  }
 ]
